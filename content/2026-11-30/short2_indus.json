@@ -1,0 +1,15 @@
+{"format":"short","seed":302,"scenes":[
+{"motif":"seal","heading":"İNDUS YAZISI","lines":[
+ "Bu küçük mühürlerin üzerindeki işaretleri dünyada hiç kimse okuyamıyor.",
+ {"say":"Bugünkü Pakistan ve Hindistan'da, yaklaşık beş bin yıl önce dev bir uygarlık yaşadı: İndus uygarlığı.","show":"Bugünkü Pakistan ve Hindistan'da, yaklaşık 5000 yıl önce dev bir uygarlık yaşadı: İndus uygarlığı."}]},
+{"motif":"ruins","heading":"MOHENCODARO","lines":[
+ "Mohencodaro ve Harappa gibi şehirlerinde düzenli sokaklar ve kanalizasyon vardı.",
+ "Geride binlerce yazıt bıraktılar. Ama yazıtların çoğu sadece birkaç işaretten oluşuyor.",
+ "Çift dilli bir metin, yani bir Rosetta Taşı da hiç bulunamadı."]},
+{"motif":"document","heading":"BİR MİLYON DOLAR","lines":[
+ "Bu yüzden yazının hangi dile ait olduğu bile tartışmalı.",
+ {"say":"İki bin yirmi beşte Hindistan'ın Tamil Nadu eyaleti, yazıyı çözene bir milyon dolar ödül vereceğini açıkladı.","show":"2025'te Hindistan'ın Tamil Nadu eyaleti, yazıyı çözene 1 milyon dolar ödül vereceğini açıkladı."}]},
+{"motif":"question","lines":[
+ "Bazı araştırmacılar bunun gerçek bir yazı bile olmadığını savunuyor.",
+ "Sence İndus yazısı bir gün çözülebilecek mi?"]}
+]}

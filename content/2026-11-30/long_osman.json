@@ -1,0 +1,109 @@
+{
+"format": "long",
+"seed": 304,
+"intro": true,
+"title_card": "Osmanlı Nasıl Kuruldu?",
+"scenes": [
+{
+"motif": "map",
+"params": {
+"x": 0.45
+},
+"heading": "KARANLIK YILLAR",
+"lines": [
+"Altı yüz yıldan uzun yaşayan bir imparatorluğun, kuruluşu hakkında çok az şey biliyoruz.",
+"Osmanlı Devleti'nin kurucusu Osman Bey'in hayatı, büyük ölçüde sonradan yazılmış anlatılara dayanıyor.",
+"Doğum yılı belli değil. Hangi yıl bey olduğu belli değil. Hatta adının ilk hâli bile tartışmalı.",
+"Peki küçük bir uç beyliği nasıl olup da üç kıtaya yayılan bir imparatorluğa dönüştü?"
+]
+},
+{
+"motif": "mountains",
+"params": {
+"tent": true
+},
+"heading": "SÖĞÜT",
+"lines": [
+{
+"say": "On üçüncü yüzyılın sonunda Anadolu parçalanmıştı. Anadolu Selçukluları Moğol baskısıyla zayıflamıştı.",
+"show": "13. yüzyılın sonunda Anadolu parçalanmıştı. Anadolu Selçukluları Moğol baskısıyla zayıflamıştı."
+},
+"Bizans sınırında, irili ufaklı Türkmen beylikleri ortaya çıktı.",
+"Bunlardan biri, Söğüt çevresinde yaşayan Osman Bey'in küçük topluluğuydu.",
+"Rivayete göre Selçuklu sultanı, bu Türkmen topluluğuna Söğüt ve Domaniç çevresini yurt olarak vermişti.",
+"Osmanlı geleneğine göre babası Ertuğrul Gazi'ydi ve aile Oğuzların Kayı boyundan geliyordu.",
+{
+"say": "Ama Kayı soyu bağlantısı, ancak on beşinci yüzyıl kaynaklarında öne çıkıyor.",
+"show": "Ama Kayı soyu bağlantısı, ancak 15. yüzyıl kaynaklarında öne çıkıyor."
+},
+"Bazı tarihçiler bunun sonradan güçlendirilmiş bir soy kütüğü olduğunu düşünüyor."
+]
+},
+{
+"motif": "document",
+"heading": "KAYNAK SORUNU",
+"lines": [
+"Osman'dan bahseden en eski yazar bir Türk değil, Bizanslı tarihçi Georgios Pakhymeres.",
+"Pakhymeres, Osman'ın çağdaşıydı ve ondan Atman ya da Atuman diye söz ediyordu.",
+"Osmanlı tarihçilerinin ilk kronikleri ise Osman'ın ölümünden yaklaşık yüz yıl sonra yazıldı.",
+"Aşıkpaşazade gibi yazarlar sözlü anlatılara ve menkıbelere dayanıyordu.",
+"Osman adına basıldığı düşünülen birkaç sikke bulundu; ama onların okunuşu ve tarihi de tartışmalı.",
+{
+"say": "Tarihi kesin bilinen ilk Osmanlı kitabesi ise bin üç yüz otuz üç yılına, yani Orhan Bey dönemine ait.",
+"show": "Tarihi kesin bilinen ilk Osmanlı kitabesi ise 1333 yılına, yani Orhan Bey dönemine ait."
+}
+]
+},
+{
+"motif": "stars",
+"heading": "OSMAN'IN RÜYASI",
+"lines": [
+"Kronikler, kuruluşu meşhur bir rüyayla anlatır.",
+"Osman, Şeyh Edebali'nin evinde uyurken, şeyhin göğsünden bir ay doğup kendi göğsüne girdiğini görür.",
+"Göğsünden büyüyen bir ağacın gölgesi bütün dünyayı kaplar.",
+"Edebali rüyayı, soyunun cihana hükmedeceği diye yorumlar ve kızını Osman'a verir.",
+"Tarihçilerin çoğu bu rüyayı, sonradan kurulan bir meşruiyet hikâyesi olarak görüyor.",
+"Ama rüya hikâyesi, Osmanlıların kendi geçmişlerini nasıl görmek istediklerini çok iyi gösteriyor."
+]
+},
+{
+"motif": "year",
+"params": {
+"year": "1302"
+},
+"heading": "BAFEUS",
+"lines": [
+{
+"say": "Osman'ın tarih sahnesine çıktığı ilk kesin olay, bin üç yüz iki civarındaki Bafeus Savaşı.",
+"show": "Osman'ın tarih sahnesine çıktığı ilk kesin olay, 1302 civarındaki Bafeus Savaşı."
+},
+"İzmit yakınlarında Osman'ın kuvvetleri, bir Bizans ordusunu yendi.",
+{
+"say": "Savaşın tarihi bile tartışmalı: Kimi tarihçiler bin üç yüz bir, kimileri bin üç yüz iki diyor.",
+"show": "Savaşın tarihi bile tartışmalı: Kimi tarihçiler 1301, kimileri 1302 diyor."
+},
+"Pakhymeres'e göre bu zaferden sonra çevredeki Bizans köylüleri kaçmaya başladı.",
+"Osman'ın ünü yayıldı ve sınır boyundaki savaşçılar onun etrafında toplandı.",
+{
+"say": "Bin üç yüz yirmi altıda ise oğlu Orhan Bursa'yı aldı ve beylik hızla büyüdü.",
+"show": "1326'da ise oğlu Orhan Bursa'yı aldı ve beylik hızla büyüdü."
+}
+]
+},
+{
+"motif": "seal",
+"heading": "GAZA MI, İTTİFAK MI?",
+"lines": [
+{
+"say": "Bin dokuz yüz otuz sekizde tarihçi Paul Wittek, gaza tezini ortaya attı.",
+"show": "1938'de tarihçi Paul Wittek, gaza tezini ortaya attı."
+},
+"Ona göre Osmanlılar, din uğruna savaşan gazilerin kurduğu bir devletti.",
+"Sonraki tarihçiler bu tezi eleştirdi. Osman'ın yanında Köse Mihal gibi Rum asıllı yoldaşlar da vardı.",
+"Cemal Kafadar gibi tarihçiler ise gaza kavramının daha esnek olduğunu, ittifakların ve fırsatların da rol oynadığını gösterdi.",
+"Gerçek muhtemelen tek bir cevapta değil: konum, Bizans'ın zayıflığı ve esnek ittifaklar bir aradaydı.",
+"Sence Osmanlı'yı büyüten neydi: inanç mı, akıllı ittifaklar mı, yoksa doğru zamanda doğru yerde olmak mı? Yorumlara yaz."
+]
+}
+]
+}

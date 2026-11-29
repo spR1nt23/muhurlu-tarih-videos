@@ -1,0 +1,15 @@
+{"format":"short","seed":303,"scenes":[
+{"motif":"ruins","heading":"BAALBEK","lines":[
+ "Lübnan'daki bir taş ocağında, insan eliyle kesilmiş en büyük taş bloklardan biri yatıyor.",
+ "Baalbek'teki Roma tapınağının temelinde, her biri yüzlerce ton gelen üç dev blok var."]},
+{"motif":"mountains","heading":"HAMİLE KADIN TAŞI","lines":[
+ "Yakındaki taş ocağında ise hiç yerinden kaldırılmamış dev bir blok duruyor.",
+ {"say":"Halk ona Hamile Kadın Taşı diyor. Ağırlığının yaklaşık bin ton olduğu tahmin ediliyor.","show":"Halk ona Hamile Kadın Taşı diyor. Ağırlığının yaklaşık 1000 ton olduğu tahmin ediliyor."}]},
+{"motif":"year","params":{"year":"2014"},"heading":"DAHA BÜYÜĞÜ","lines":[
+ {"say":"İki bin on dörtte Alman Arkeoloji Enstitüsü, onun altında daha da büyük bir blok buldu.","show":"2014'te Alman Arkeoloji Enstitüsü, onun altında daha da büyük bir blok buldu."},
+ {"say":"Yaklaşık yirmi metre uzunluğundaki bu taşın bin altı yüz elli ton geldiği hesaplanıyor.","show":"Yaklaşık 20 metre uzunluğundaki bu taşın 1650 ton geldiği hesaplanıyor."},
+ "Araştırmacılara göre taşın kenarındaki kalitesiz kaya yüzünden bu bloklar yerinde bırakıldı."]},
+{"motif":"question","lines":[
+ "Romalıların bu devleri nasıl taşımayı planladığı ise hâlâ tartışılıyor.",
+ "Sence Romalılar bin tonluk bir taşı nasıl yerinden oynatacaktı?"]}
+]}

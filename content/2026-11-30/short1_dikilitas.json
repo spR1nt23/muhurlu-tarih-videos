@@ -1,0 +1,15 @@
+{"format":"short","seed":301,"scenes":[
+{"motif":"pillars","heading":"SULTANAHMET","lines":[
+ "İstanbul'un ortasında, Mısır'dan getirilmiş üç bin beş yüz yıllık bir taş duruyor.",
+ {"say":"Dikilitaş, firavun Üçüncü Thutmose için Karnak Tapınağı'na dikilmişti.","show":"Dikilitaş, firavun III. Thutmose için Karnak Tapınağı'na dikilmişti."}]},
+{"motif":"sea","heading":"NİL'DEN BOĞAZ'A","lines":[
+ "Yekpare granitten oyulan bu dev taş, Nil'den denize, oradan da İstanbul'a taşındı.",
+ {"say":"Ama yıllarca dikilemedi. Ancak üç yüz doksan yılında, İmparator Birinci Theodosius onu Hipodrom'a diktirdi.","show":"Ama yıllarca dikilemedi. Ancak 390 yılında, İmparator I. Theodosius onu Hipodrom'a diktirdi."}]},
+{"motif":"hourglass","heading":"KAYIP PARÇA","lines":[
+ "İşin tuhaf yanı şu: Bugün gördüğümüz, taşın sadece üst kısmı.",
+ {"say":"Asıl dikilitaşın yaklaşık otuz metre olduğu tahmin ediliyor; bugünkü parça yirmi metre civarında.","show":"Asıl dikilitaşın yaklaşık 30 metre olduğu tahmin ediliyor; bugünkü parça 20 metre civarında."},
+ "Alt kısım büyük ihtimalle taşıma sırasında kırıldı ya da kesildi. Nerede kaldığı ise bilinmiyor."]},
+{"motif":"question","lines":[
+ "Kaidedeki kabartmalar, taşın vinçlerle nasıl dikildiğini bile anlatıyor.",
+ "Sence dikilitaşın kayıp alt parçası hâlâ bir yerde toprağın altında mı?"]}
+]}

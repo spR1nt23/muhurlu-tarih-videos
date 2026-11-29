@@ -76,6 +76,10 @@
 | 2026-11-29 | Shorts | Hierapolis Plüton Kapısı / Cehennem Kapısı (Strabon'un serçeleri, D'Andria 2013, karbondioksit, Pfanz) |
 | 2026-11-29 | Shorts | Percy Fawcett'in kaybolması (1925, Jack ve Raleigh Rimell, kayıp şehir Z, 1952 Villas-Bôas kemikleri) |
 | 2026-11-29 | Shorts | Bergama Zeus Sunağı neden Berlin'de? (Carl Humann 1878, Pergamon Müzesi, 2014'ten beri kapalı salon, iade tartışması) |
+| 2026-11-30 | Shorts | Sultanahmet Dikilitaşı'nın kayıp alt parçası (III. Thutmose, Karnak, 390 Theodosius, ~30 m'den ~20 m'ye) |
+| 2026-11-30 | Shorts | İndus yazısı (Mohencodaro/Harappa, kısa yazıtlar, çift dilli metin yok, 2025 Tamil Nadu 1 milyon dolar ödülü) |
+| 2026-11-30 | Uzun | Osmanlı nasıl kuruldu? (Söğüt, Kayı soyu, Pakhymeres, geç kronikler/Aşıkpaşazade, 1333 kitabesi, Edebali rüyası, Bafeus 1301/1302, Wittek gaza tezi, Köse Mihal, Kafadar) |
+| 2026-11-30 | Shorts | Baalbek dev taşları (Hamile Kadın Taşı ~1000 t, 2014 DAI ~1650 t blok, kalitesiz kaya) |
 
 ## Konu havuzu (fikir)
 Sea Peoples (Deniz Kavimleri)
