@@ -1,0 +1,17 @@
+{"format":"short","seed":313,"scenes":[
+{"motif":"seal","heading":"BÜYÜK İSKENDER","lines":[
+ "Dünyanın en ünlü fatihlerinden birinin mezarı kayıp.",
+ {"say":"Büyük İskender, milattan önce üç yüz yirmi üçte Babil'de öldü.","show":"Büyük İskender, MÖ 323'te Babil'de öldü."}]},
+{"motif":"map","params":{"x":0.4},"heading":"ÇALINAN CENAZE","lines":[
+ "Cenaze arabası Makedonya'ya giderken, generali Ptolemaios yolu kesip naaşı Mısır'a götürdü.",
+ "Ceset önce Memfis'e gömüldü, sonra İskenderiye'ye taşındı."]},
+{"motif":"ruins","heading":"SOMA","lines":[
+ "İskenderiye'deki mezar, yüzyıllar boyunca bir ziyaret yeri oldu.",
+ "Sezar ve Augustus da mezarı ziyaret edenler arasındaydı.",
+ {"say":"Bilinen son kesin ziyaret, iki yüz on beşte İmparator Karakalla'nınki.","show":"Bilinen son kesin ziyaret, 215'te İmparator Caracalla'nınki."}]},
+{"motif":"hourglass","heading":"İZ KAYBOLUYOR","lines":[
+ "Birkaç yüzyıl sonra artık kimse mezarın yerini bilmiyordu.",
+ "Deprem, yangın ve şehrin yeniden yapılması izleri silmiş olabilir."]},
+{"motif":"question","lines":[
+ "Sence İskender'in mezarı bir gün bulunacak mı?"]}
+]}

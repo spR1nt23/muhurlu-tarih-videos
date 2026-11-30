@@ -80,6 +80,10 @@
 | 2026-11-30 | Shorts | İndus yazısı (Mohencodaro/Harappa, kısa yazıtlar, çift dilli metin yok, 2025 Tamil Nadu 1 milyon dolar ödülü) |
 | 2026-11-30 | Uzun | Osmanlı nasıl kuruldu? (Söğüt, Kayı soyu, Pakhymeres, geç kronikler/Aşıkpaşazade, 1333 kitabesi, Edebali rüyası, Bafeus 1301/1302, Wittek gaza tezi, Köse Mihal, Kafadar) |
 | 2026-11-30 | Shorts | Baalbek dev taşları (Hamile Kadın Taşı ~1000 t, 2014 DAI ~1650 t blok, kalitesiz kaya) |
+| 2026-12-01 | Shorts | Yenikapı kazıları (2004 Marmaray, Theodosius Limanı, 37 Bizans batığı, ~8000 yıllık Neolitik mezarlar) |
+| 2026-12-01 | Shorts | Babil'in Asma Bahçeleri Ninova'da mıydı? (Nebukadnezar yazıtları, Herodot'un sessizliği, Stephanie Dalley 2013, Sanherib) |
+| 2026-12-01 | Shorts | Büyük İskender'in kayıp mezarı (MÖ 323, Ptolemaios'un naaşı kaçırması, Memfis, İskenderiye Soma, Caracalla 215) |
+| 2026-12-01 | Shorts | Kosta Rika taş küreleri (1930'lar United Fruit, 300+ küre, ~2,5 m, Dikis kültürü, UNESCO 2014) |
 
 ## Konu havuzu (fikir)
 Sea Peoples (Deniz Kavimleri)

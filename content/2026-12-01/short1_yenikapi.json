@@ -1,0 +1,16 @@
+{"format":"short","seed":311,"scenes":[
+{"motif":"sea","heading":"YENİKAPI","lines":[
+ "İstanbul'da bir metro istasyonu kazılırken, toprağın altından bir liman çıktı.",
+ {"say":"İki bin dörtte Marmaray kazıları için Yenikapı'da çalışmalar başladı.","show":"2004'te Marmaray kazıları için Yenikapı'da çalışmalar başladı."}]},
+{"motif":"ruins","heading":"THEODOSİUS LİMANI","lines":[
+ "Kazıcılar, Bizans'ın en büyük limanlarından biri olan Theodosius Limanı'nı buldu.",
+ {"say":"Liman dördüncü yüzyılda kuruldu ve yüzyıllar içinde dolarak karaya dönüştü.","show":"Liman 4. yüzyılda kuruldu ve yüzyıllar içinde dolarak karaya dönüştü."}]},
+{"motif":"document","heading":"37 BATIK","lines":[
+ {"say":"Çamurun içinden otuz yedi Bizans gemisinin kalıntıları çıktı.","show":"Çamurun içinden 37 Bizans gemisinin kalıntıları çıktı."},
+ "Bu, dünyanın en büyük antik gemi koleksiyonlarından biri sayılıyor."]},
+{"motif":"year","params":{"year":"8000"},"heading":"DAHA DERİNDE","lines":[
+ {"say":"Daha aşağıda ise yaklaşık sekiz bin yıllık Neolitik mezarlar bulundu.","show":"Daha aşağıda ise yaklaşık 8000 yıllık Neolitik mezarlar bulundu."},
+ "Yani İstanbul'un geçmişi, sanılandan binlerce yıl daha eskiydi."]},
+{"motif":"question","lines":[
+ "Sence İstanbul'un toprağı altında daha neler saklı?"]}
+]}

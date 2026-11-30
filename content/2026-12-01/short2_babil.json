@@ -1,0 +1,16 @@
+{"format":"short","seed":312,"scenes":[
+{"motif":"pillars","heading":"ASMA BAHÇELER","lines":[
+ "Dünyanın yedi harikasından biri, belki de hiç bilinen yerinde değildi.",
+ "Babil'in Asma Bahçeleri'ni Kral Nebukadnezar'ın yaptırdığı anlatılır."]},
+{"motif":"document","heading":"SESSİZ KAYNAKLAR","lines":[
+ "Ama Nebukadnezar'ın bugüne ulaşan yazıtlarında bahçelerden hiç söz edilmiyor.",
+ "Babil'i ayrıntılı anlatan Herodot da bu bahçelerden bahsetmiyor.",
+ "Babil'de yapılan kazılarda da kesin bir iz bulunamadı."]},
+{"motif":"map","params":{"x":0.55},"heading":"NİNOVA TEZİ","lines":[
+ {"say":"Oksford'dan Asurolog Stefani Dalley, iki bin on üçte yayımladığı kitabında başka bir yeri işaret etti.","show":"Oxford'dan Asurolog Stephanie Dalley, 2013'te yayımladığı kitabında başka bir yeri işaret etti."},
+ "Ona göre bahçeler, Asur kralı Sanherib'in başkenti Ninova'daydı.",
+ "Sanherib'in yazıtları, sarayının yanındaki bahçeyi bütün halklar için bir harika diye anlatıyor."]},
+{"motif":"question","lines":[
+ "Bu görüş hâlâ tartışmalı.",
+ "Sence Asma Bahçeler Babil'de miydi, Ninova'da mı, yoksa hiç var olmadı mı?"]}
+]}

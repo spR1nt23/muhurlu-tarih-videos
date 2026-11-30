@@ -1,0 +1,15 @@
+{"format":"short","seed":314,"scenes":[
+{"motif":"forest","heading":"TAŞ KÜRELER","lines":[
+ "Kosta Rika'nın ormanlarında yüzlerce kusursuza yakın taş küre bulundu.",
+ {"say":"Bin dokuz yüz otuzlarda muz tarlası açan işçiler bu kürelere rastladı.","show":"1930'larda muz tarlası açan işçiler bu kürelere rastladı."}]},
+{"motif":"stars","heading":"DEV BOYUTLAR","lines":[
+ {"say":"Bugüne kadar üç yüzden fazla küre kayda geçti.","show":"Bugüne kadar 300'den fazla küre kayda geçti."},
+ {"say":"En büyükleri iki buçuk metreyi aşan çapa ulaşıyor.","show":"En büyükleri 2,5 metreyi aşan çapa ulaşıyor."},
+ "Bazı küreler, içinde altın aranarak kırıldı."]},
+{"motif":"mountains","heading":"DİKİS KÜLTÜRÜ","lines":[
+ "Arkeologlara göre küreleri, İspanyollardan çok önce bölgede yaşayan Dikis halkı yaptı.",
+ {"say":"İki bin on dörtte küreli yerleşimler UNESCO Dünya Mirası listesine girdi.","show":"2014'te küreli yerleşimler UNESCO Dünya Mirası listesine girdi."},
+ "Ama kürelerin ne işe yaradığı hâlâ kesin olarak bilinmiyor."]},
+{"motif":"question","lines":[
+ "Sence bu küreler bir güç simgesi miydi, yoksa gökyüzünü mü anlatıyordu?"]}
+]}
