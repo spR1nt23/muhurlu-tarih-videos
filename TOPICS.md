@@ -84,6 +84,10 @@
 | 2026-12-01 | Shorts | Babil'in Asma Bahçeleri Ninova'da mıydı? (Nebukadnezar yazıtları, Herodot'un sessizliği, Stephanie Dalley 2013, Sanherib) |
 | 2026-12-01 | Shorts | Büyük İskender'in kayıp mezarı (MÖ 323, Ptolemaios'un naaşı kaçırması, Memfis, İskenderiye Soma, Caracalla 215) |
 | 2026-12-01 | Shorts | Kosta Rika taş küreleri (1930'lar United Fruit, 300+ küre, ~2,5 m, Dikis kültürü, UNESCO 2014) |
+| 2026-12-05 | Shorts | Ayasofya'daki Viking rünleri (Halfdan, güney galeri 1964, Varang Muhafızları, 1975 ikinci yazıt) |
+| 2026-12-05 | Shorts | Uluburun batığı (1982 Mehmet Çakır, MÖ 14. yy sonu, 10+ ton bakır, ~1 ton kalay, Nefertiti skarabesi) |
+| 2026-12-05 | Uzun | Yavuz Sultan Selim neden öldü? (1520 Çorlu, şirpençe, hamam, Hasan Can/Hoca Sadeddin, zehir söylentileri, şarbon/diyabet/deri kanseri yorumları, Piri Mehmed Paşa, Süleyman'ın tahta çıkışı) |
+| 2026-12-05 | Shorts | Tarım mumyaları (Xiaohe, 2021 Nature DNA çalışması, yerel yalıtılmış köken, süt proteinleri) |
 
 ## Konu havuzu (fikir)
 Sea Peoples (Deniz Kavimleri)

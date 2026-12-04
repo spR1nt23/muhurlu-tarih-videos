@@ -1,0 +1,42 @@
+{"format":"long","seed":354,"intro":true,"title_card":"Yavuz Sultan Selim Neden Öldü?","scenes":[
+{"motif":"year","params":{"year":"1520"},"heading":"ANİ BİR SON","lines":[
+ "Sekiz yılda Osmanlı topraklarını büyük ölçüde genişleten bir padişah, yeni bir sefere hazırlanırken öldü.",
+ {"say":"Yavuz Sultan Selim, bin beş yüz yirmi yılının Eylül ayında, Çorlu yakınlarında hayata gözlerini yumdu.","show":"Yavuz Sultan Selim, 1520 yılının Eylül ayında, Çorlu yakınlarında hayata gözlerini yumdu."},
+ "Yaklaşık elli yaşındaydı. Ne bir savaşta yaralanmıştı, ne de uzun süredir hasta olduğu biliniyordu.",
+ "Onu öldüren şey, sırtında çıkan bir çıbandı. Kaynaklar buna şirpençe diyor.",
+ "Peki gerçekten bir çıban mıydı, yoksa söylentilerin dediği gibi başka bir şey mi?"]},
+{"motif":"mountains","params":{"tent":true},"heading":"SEFERLER","lines":[
+ {"say":"Selim, bin beş yüz on iki yılında babası İkinci Bayezid'i tahttan indirerek padişah oldu.","show":"Selim, 1512 yılında babası II. Bayezid'i tahttan indirerek padişah oldu."},
+ {"say":"Bin beş yüz on dörtte Çaldıran'da Safevi hükümdarı Şah İsmail'i yendi.","show":"1514'te Çaldıran'da Safevi hükümdarı Şah İsmail'i yendi."},
+ {"say":"Bin beş yüz on altıda Mercidabık'ta, bin beş yüz on yedide Ridaniye'de Memlükleri bozguna uğrattı.","show":"1516'da Mercidabık'ta, 1517'de Ridaniye'de Memlükleri bozguna uğrattı."},
+ "Suriye, Mısır ve Hicaz Osmanlı'ya bağlandı. Mekke ve Medine'nin hizmeti artık İstanbul'daydı.",
+ "Yorulmak bilmeyen, sert ve hızlı karar veren bir hükümdar olarak tanınıyordu.",
+ "İstanbul'a döndükten sonra, yeni bir sefer için hazırlıklara başladı."]},
+{"motif":"parchment","heading":"ŞİRPENÇE","lines":[
+ "Farsçada şir aslan demek. Şirpençe, aslan pençesi gibi deriyi yiyip büyüyen kötü huylu bir çıbana verilen ad.",
+ {"say":"Kaynaklara göre bin beş yüz yirmi yazında, Selim'in sırtında böyle bir çıban çıktı.","show":"Kaynaklara göre 1520 yazında, Selim'in sırtında böyle bir çıban çıktı."},
+ "Anlatılara göre çıbanı hamamda sıktırıp ovdurdu. Bu, yarayı daha da kötüleştirmiş olabilir.",
+ "Buna rağmen padişah yola çıktı ve atla Edirne'ye doğru ilerlemeye başladı.",
+ "Ama Çorlu yakınlarında daha fazla devam edemedi. Ordugâh kuruldu, hekimler çağrıldı.",
+ "Günler geçtikçe yara büyüdü ve ateş yükseldi."]},
+{"motif":"document","heading":"SON SÖZLER","lines":[
+ "Son günlerinin en ünlü anlatısı, yakın arkadaşı Hasan Can'a dayanıyor.",
+ "Hasan Can'ın oğlu, tarihçi Hoca Sadeddin, bu sahneyi babasından duyduğu şekliyle aktarıyor.",
+ "Rivayete göre Selim, Hasan Can bu ne haldir, diye sordu.",
+ "Hasan Can, hünkârım, Allah ile olma zamanıdır, diye cevap verdi.",
+ "Selim'in cevabı ise meşhur oldu: Ya bunca zaman kiminle idik? Seni bizimle mi gördün?",
+ "Ama bu bir aile anlatısı. Kelimesi kelimesine doğru olup olmadığını bilemiyoruz."]},
+{"motif":"question","heading":"ZEHİR Mİ?","lines":[
+ "Padişahın ani ölümü, kısa sürede söylentileri de beraberinde getirdi.",
+ "Bazı anlatılarda zehirlendiği iddia edildi. Ama bunu destekleyen güvenilir bir belge yok.",
+ "Bugün tarihçiler ve hekimler, kaynaklardaki belirtileri yeniden yorumluyor.",
+ "Bazılarına göre şirpençe, şarbon hastalığının yaptığı bir yaraydı.",
+ "Bazıları ise şeker hastalığına bağlı ağır bir enfeksiyon ya da bir deri kanseri olabileceğini düşünüyor.",
+ "Beş yüz yıl sonra, kesin teşhis koymak mümkün değil."]},
+{"motif":"seal","heading":"GİZLENEN ÖLÜM","lines":[
+ "Ölüm, bir süre ordudan gizlendi. Sadrazam Piri Mehmed Paşa, haberi Manisa'daki şehzadeye ulaştırdı.",
+ {"say":"Tek varis Şehzade Süleyman hızla İstanbul'a geldi ve Eylül sonunda tahta çıktı.","show":"Tek varis Şehzade Süleyman hızla İstanbul'a geldi ve Eylül sonunda tahta çıktı."},
+ "Selim'in naaşı İstanbul'a getirildi. Oğlu, onun adına bugün Yavuz Selim Camii denen külliyeyi yaptırdı.",
+ "Böylece Kanuni dönemi, bir çıbanın açtığı yarayla başlamış oldu.",
+ "Sence Yavuz Sultan Selim birkaç yıl daha yaşasaydı, tarih nasıl değişirdi? Yorumlara yaz."]}
+]}

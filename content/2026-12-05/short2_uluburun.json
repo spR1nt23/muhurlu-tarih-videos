@@ -1,0 +1,14 @@
+{"format":"short","seed":352,"scenes":[
+{"motif":"sea","heading":"KAŞ AÇIKLARI","lines":[
+ {"say":"Bin dokuz yüz seksen iki yazında, genç bir süngerci dalgıç, deniz dibinde kulakları olan metal bisküviler gördüğünü anlattı.","show":"1982 yazında, genç bir süngerci dalgıç, deniz dibinde \"kulaklı metal bisküviler\" gördüğünü anlattı."},
+ "Süngerci Mehmet Çakır'ın gördüğü şey, dünyanın en eski batıklarından biriydi."]},
+{"motif":"year","params":{"year":"MÖ 1300"},"heading":"ULUBURUN","lines":[
+ {"say":"Uluburun batığı, milattan önce on dördüncü yüzyılın sonlarına, yani Tunç Çağı'na tarihleniyor.","show":"Uluburun batığı, MÖ 14. yüzyılın sonlarına, yani Tunç Çağı'na tarihleniyor."},
+ {"say":"Gemide on tondan fazla bakır ve yaklaşık bir ton kalay külçesi vardı. Bu, on bir ton tunç yapmaya yeter.","show":"Gemide 10 tondan fazla bakır ve yaklaşık 1 ton kalay külçesi vardı. Bu, 11 ton tunç yapmaya yeter."},
+ "Cam külçeler, fildişi, Kenan amforaları ve üzerinde Nefertiti'nin adı yazan altın bir bok böceği mührü de çıktı."]},
+{"motif":"map","params":{"x":0.55},"heading":"KİMİN GEMİSİ?","lines":[
+ "Bu kadar değerli yük, sıradan bir tüccara değil, belki bir krala gönderilen hediyeydi.",
+ "Ama geminin kime ait olduğu ve tam olarak nereye gittiği hâlâ tartışılıyor."]},
+{"motif":"question","lines":[
+ "Sence bu hazine, hangi kralın sarayına ulaşamadı?"]}
+]}

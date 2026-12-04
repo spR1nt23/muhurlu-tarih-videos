@@ -1,0 +1,15 @@
+{"format":"short","seed":351,"scenes":[
+{"motif":"pillars","heading":"AYASOFYA","lines":[
+ "Ayasofya'nın mermer korkuluklarında, bir Vikingin adı kazılı.",
+ {"say":"Bin dokuz yüz altmış dört yılında, üst kattaki güney galeride tuhaf işaretler fark edildi.","show":"1964 yılında, üst kattaki güney galeride tuhaf işaretler fark edildi."}]},
+{"motif":"document","heading":"RÜNLER","lines":[
+ "Bunlar İskandinav rün harfleriydi. Yıpranmış yazıdan okunabilen tek şey bir isimdi: Halfdan.",
+ "Uzmanlara göre devamında büyük ihtimalle, bu rünleri Halfdan kazıdı gibi bir kalıp vardı."]},
+{"motif":"sea","heading":"VARANG MUHAFIZLARI","lines":[
+ "Bizans imparatorlarının, Varang Muhafızları denen İskandinav kökenli paralı askerleri vardı.",
+ "Yazıyı onlardan birinin, belki de uzun bir ayin sırasında sıkılıp kazıdığı düşünülüyor.",
+ {"say":"Bin dokuz yüz yetmiş beşte, başka bir galeride ikinci bir rün yazısı daha bulundu.","show":"1975'te, başka bir galeride ikinci bir rün yazısı daha bulundu."}]},
+{"motif":"question","lines":[
+ "Halfdan kimdi, İstanbul'a nasıl geldi, geri dönebildi mi? Bunu hiç bilmiyoruz.",
+ "Sence bin yıl sonra, bizim bıraktığımız izlerden geriye ne kalacak?"]}
+]}

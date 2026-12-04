@@ -1,0 +1,43 @@
+{
+"format": "short",
+"seed": 353,
+"scenes": [
+{
+"motif": "mountains",
+"heading": "TARIM HAVZASI",
+"lines": [
+"Çin'in batısındaki çölde, binlerce yıllık mumyalar, neredeyse dün gömülmüş gibi duruyor.",
+"Açık renkli saçları ve yünlü giysileri yüzünden, onların batıdan gelen göçmenler olduğu düşünüldü."
+]
+},
+{
+"motif": "ruins",
+"heading": "KÜÇÜK NEHİR",
+"lines": [
+{
+"say": "Bazıları, Şiaohe mezarlığında tekne biçimli tabutlarda gömülmüştü.",
+"show": "Bazıları, Xiaohe mezarlığında tekne biçimli tabutlarda gömülmüştü."
+},
+"Yıllarca bu mumyaların Avrupa ya da Orta Asya bozkırlarından geldiği tartışıldı."
+]
+},
+{
+"motif": "seal",
+"heading": "DNA NE DEDİ?",
+"lines": [
+{
+"say": "Ama iki bin yirmi bir yılında Nature dergisinde yayımlanan bir genetik çalışma, şaşırtıcı bir sonuç verdi.",
+"show": "Ama 2021 yılında Nature dergisinde yayımlanan bir genetik çalışma, şaşırtıcı bir sonuç verdi."
+},
+"En eski mumyalar göçmen değil, bölgede uzun süre yalıtılmış yaşamış yerel bir topluluğun torunlarıydı.",
+"Diş taşlarında ise süt proteinleri bulundu. Yani bu insanlar, komşularının hayvancılığını benimsemişti."
+]
+},
+{
+"motif": "question",
+"lines": [
+"Sence genleri yalıtılmış kalan bir topluluk, yeni fikirleri nasıl bu kadar kolay benimsedi?"
+]
+}
+]
+}
