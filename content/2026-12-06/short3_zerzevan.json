@@ -1,0 +1,14 @@
+{"format":"short","seed":363,"scenes":[
+{"motif":"ruins","heading":"ZERZEVAN KALESİ","lines":[
+ "Diyarbakır'da, Roma'nın doğu sınırını bekleyen bir kalenin altında, kayaya oyulmuş gizli bir tapınak var.",
+ {"say":"Çınar ilçesindeki Zerzevan Kalesi'nde, iki bin on yedi yılında yeraltında bir Mitras tapınağı bulundu.","show":"Çınar ilçesindeki Zerzevan Kalesi'nde, 2017 yılında yeraltında bir Mithras tapınağı bulundu."}]},
+{"motif":"stars","heading":"MİTHRAS","lines":[
+ "Mitras kültü, Roma askerleri arasında yayılmış, sırlarını yalnızca inisiye olanlara açan bir inançtı.",
+ "Ayinler, gökyüzünü simgeleyen karanlık mağara benzeri salonlarda yapılırdı.",
+ {"say":"Zerzevan'daki tapınağın yaklaşık bin yedi yüz yıllık olduğu düşünülüyor.","show":"Zerzevan'daki tapınağın yaklaşık 1700 yıllık olduğu düşünülüyor."}]},
+{"motif":"seal","heading":"MÜHÜRLENEN KAPI","lines":[
+ "Girişteki yazıt çözüldüğünde, kazı ekibi ilginç bir sonuca vardı.",
+ "Tapınak, Hristiyanlık yayıldıktan sonra kutsanarak ve mühürlenerek kapatılmıştı."]},
+{"motif":"question","lines":[
+ "Sence bir inancın tapınağını yıkmak yerine mühürlemek, ne anlatıyor?"]}
+]}

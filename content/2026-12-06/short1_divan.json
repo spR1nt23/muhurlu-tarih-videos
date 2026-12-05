@@ -1,0 +1,14 @@
+{"format":"short","seed":361,"scenes":[
+{"motif":"document","heading":"TEK NÜSHA","lines":[
+ "Türkçenin en eski sözlüğü, dünyada yalnızca tek bir el yazmasıyla bugüne ulaştı. Ve o da bir sahafta bulundu.",
+ {"say":"Kaşgarlı Mahmud, Divanü Lügati't-Türk'ü on birinci yüzyılda, Bağdat'ta yazdı.","show":"Kaşgarlı Mahmud, Divanü Lügati't-Türk'ü 11. yüzyılda, Bağdat'ta yazdı."}]},
+{"motif":"parchment","heading":"SÂVELİ MUHAMMED","lines":[
+ {"say":"Elimizdeki tek nüsha, bin iki yüz altmış altı yılında Saveli Muhammed adlı bir kâtip tarafından kopyalandı.","show":"Elimizdeki tek nüsha, 1266 yılında Sâveli Muhammed adlı bir kâtip tarafından kopyalandı."},
+ "Yüzyıllar boyunca nerede olduğu bilinmedi."]},
+{"motif":"seal","heading":"ALİ EMİRÎ EFENDİ","lines":[
+ "Anlatılana göre kitap, eski Maliye Nazırı Nazif Paşa'nın ailesindeydi. Bir kadın akrabası onu sahafa verdi.",
+ {"say":"Bin dokuz yüz on dört yılında kitap meraklısı Ali Emiri Efendi, onu otuz altına satın aldı.","show":"1914 yılında kitap meraklısı Ali Emirî Efendi, onu 30 altına satın aldı."},
+ "Sonradan çok daha yüksek teklifler geldiği anlatılır, ama Ali Emiri kitabı satmadı. Bugün İstanbul'daki Millet Kütüphanesi'nde."]},
+{"motif":"question","lines":[
+ "Sence kaç değerli eser, bir sahaf rafında kimse fark etmeden kayboldu?"]}
+]}

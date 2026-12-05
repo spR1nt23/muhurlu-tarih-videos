@@ -88,6 +88,9 @@
 | 2026-12-05 | Shorts | Uluburun batığı (1982 Mehmet Çakır, MÖ 14. yy sonu, 10+ ton bakır, ~1 ton kalay, Nefertiti skarabesi) |
 | 2026-12-05 | Uzun | Yavuz Sultan Selim neden öldü? (1520 Çorlu, şirpençe, hamam, Hasan Can/Hoca Sadeddin, zehir söylentileri, şarbon/diyabet/deri kanseri yorumları, Piri Mehmed Paşa, Süleyman'ın tahta çıkışı) |
 | 2026-12-05 | Shorts | Tarım mumyaları (Xiaohe, 2021 Nature DNA çalışması, yerel yalıtılmış köken, süt proteinleri) |
+| 2026-12-06 | Shorts | Divanü Lügati't-Türk'ün tek nüshası (1266 Sâveli Muhammed, Nazif Paşa ailesi, 1914 Ali Emirî Efendi 30 altın, Millet Kütüphanesi) |
+| 2026-12-06 | Shorts | Paskalya Adası çöküş efsanesi (Rapa Nui, Nature 2024 eski DNA, 15 birey, Amerika yerlisi karışımı, 19. yy köle baskınları) |
+| 2026-12-06 | Shorts | Zerzevan Kalesi Mithras tapınağı (Çınar/Diyarbakır, 2017, ~1700 yıl, mühürlenerek kapatılma yazıtı) |
+| 2026-12-06 | Shorts | Deniz Kavimleri ve Tunç Çağı çöküşü (Ugarit mektubu, III. Ramses, Medinet Habu) |
 
 ## Konu havuzu (fikir)
-Sea Peoples (Deniz Kavimleri)

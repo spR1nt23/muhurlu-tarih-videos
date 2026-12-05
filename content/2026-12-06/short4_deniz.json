@@ -1,0 +1,14 @@
+{"format":"short","seed":364,"scenes":[
+{"motif":"sea","heading":"DENİZ KAVİMLERİ","lines":[
+ "Tunç Çağı'nın sonunda, Akdeniz'in büyük krallıkları birkaç kuşak içinde art arda çöktü.",
+ "Mısır kayıtları, denizden gelen gizemli bir istilacı topluluktan söz eder: Deniz Kavimleri."]},
+{"motif":"document","heading":"UGARİT","lines":[
+ "Suriye kıyısındaki Ugarit şehrinden kalan bir mektupta, kral düşman gemilerinin ülkesini yaktığını yazıyor.",
+ "Şehir kısa süre sonra yıkıldı. Mektubun hiç gönderilemediği bile öne sürüldü."]},
+{"motif":"pillars","heading":"MEDİNET HABU","lines":[
+ {"say":"Firavun Üçüncü Ramses, Medinet Habu tapınağının duvarlarına, onlara karşı kazandığı savaşı işletti.","show":"Firavun III. Ramses, Medinet Habu tapınağının duvarlarına, onlara karşı kazandığı savaşı işletti."},
+ "Yazıtlarda Hitit ülkesinin de onların önünde dayanamadığı söylenir.",
+ "Ama bu kavimlerin kim olduğu, neden göç ettiği hâlâ tartışmalı. Kuraklık, kıtlık ve depremler de sorumlu tutuluyor."]},
+{"motif":"question","lines":[
+ "Sence Deniz Kavimleri çöküşün sebebi miydi, yoksa sadece bir sonucu mu?"]}
+]}

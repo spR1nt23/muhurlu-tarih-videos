@@ -1,0 +1,14 @@
+{"format":"short","seed":362,"scenes":[
+{"motif":"sea","heading":"PASKALYA ADASI","lines":[
+ "Paskalya Adası'nın dev taş heykelleri, yıllarca bir medeniyetin kendi kendini yok ettiğinin kanıtı sayıldı.",
+ "Hikâyeye göre adalılar ağaçları kesti, ada çöktü, nüfus birbirine düşerek eridi."]},
+{"motif":"ruins","heading":"MOAİLER","lines":[
+ {"say":"Ama iki bin yirmi dört yılında Nature dergisinde yayımlanan bir çalışma, bu hikâyeyi sarstı.","show":"Ama 2024 yılında Nature dergisinde yayımlanan bir çalışma, bu hikâyeyi sarstı."},
+ {"say":"Araştırmacılar, adada yaşamış on beş kişinin eski DNA'sını inceledi.","show":"Araştırmacılar, adada yaşamış 15 kişinin eski DNA'sını inceledi."},
+ "Avrupalılar gelmeden önce ani bir nüfus çöküşüne dair genetik bir iz bulamadılar. Nüfus, yavaş ama istikrarlı büyümüştü."]},
+{"motif":"map","params":{"x":0.2},"heading":"AMERİKA İZİ","lines":[
+ "Daha da şaşırtıcısı, Rapa Nui halkının genlerinde, Amerika yerlileriyle Kolomb'dan önce karıştıklarına dair izler vardı.",
+ {"say":"Asıl büyük yıkım ise sonradan geldi: on dokuzuncu yüzyılda köle tüccarları, adalıların önemli bir kısmını kaçırdı.","show":"Asıl büyük yıkım ise sonradan geldi: 19. yüzyılda köle tüccarları, adalıların önemli bir kısmını kaçırdı."}]},
+{"motif":"question","lines":[
+ "Tartışma hâlâ sürüyor. Sence tarih, kaybedenleri haksız yere suçlamış olabilir mi?"]}
+]}
