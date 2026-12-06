@@ -1,0 +1,13 @@
+{"format":"short","seed":372,"scenes":[
+{"motif":"pillars","heading":"PANTEON","lines":[
+ "Bizim betonumuz birkaç on yılda çatlıyor. Romalıların betonu ise iki bin yıldır ayakta.",
+ "Roma'daki Panteon'un kubbesi, bugün hâlâ dünyanın en büyük donatısız beton kubbesi."]},
+{"motif":"sea","heading":"DENİZ SUYU","lines":[
+ "Roma limanlarındaki beton, deniz suyunda zayıflamak yerine zamanla güçlendi.",
+ {"say":"İki bin on yedideki bir araştırmaya göre, deniz suyu volkanik külle tepkimeye girip yeni kristaller oluşturuyordu.","show":"2017'deki bir araştırmaya göre, deniz suyu volkanik külle tepkimeye girip yeni kristaller oluşturuyordu."}]},
+{"motif":"hourglass","heading":"KENDİNİ ONARAN TAŞ","lines":[
+ {"say":"İki bin yirmi üçte MIT'den bir ekip, betondaki küçük beyaz kireç parçacıklarına dikkat çekti.","show":"2023'te MIT'den bir ekip, betondaki küçük beyaz kireç parçacıklarına dikkat çekti."},
+ "Bunlar sönmemiş kireçle sıcak karıştırmanın izi olabilir. Çatlağa su girince eriyip çatlağı yeniden dolduruyorlar."]},
+{"motif":"question","lines":[
+ "Sence modern dünya, Romalıların bu tarifini neden unuttu?"]}
+]}

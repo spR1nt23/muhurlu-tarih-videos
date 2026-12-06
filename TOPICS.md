@@ -92,5 +92,9 @@
 | 2026-12-06 | Shorts | Paskalya Adası çöküş efsanesi (Rapa Nui, Nature 2024 eski DNA, 15 birey, Amerika yerlisi karışımı, 19. yy köle baskınları) |
 | 2026-12-06 | Shorts | Zerzevan Kalesi Mithras tapınağı (Çınar/Diyarbakır, 2017, ~1700 yıl, mühürlenerek kapatılma yazıtı) |
 | 2026-12-06 | Shorts | Deniz Kavimleri ve Tunç Çağı çöküşü (Ugarit mektubu, III. Ramses, Medinet Habu) |
+| 2026-12-07 | Shorts | Kültepe/Kaniş tabletleri (Kayseri, 20.000+ Eski Asur tableti, ~4000 yıl, kalay ticareti, eşek kervanları, en eski Hititçe adlar) |
+| 2026-12-07 | Shorts | Roma betonunun dayanıklılığı (Panteon kubbesi, 2017 deniz suyu/volkanik kül araştırması, MIT 2023 kireç parçacıkları ve sıcak karıştırma) |
+| 2026-12-07 | Uzun | Şehzade Mustafa neden öldürüldü? (1553 Konya Ereğlisi, Mahidevran, Manisa/Amasya, Hürrem, Rüstem Paşa, Şah'la yazışma iddiası, Busbecq, Kara Ahmed Paşa, Cihangir, Taşlıcalı Yahya mersiyesi, Bursa Muradiye) |
+| 2026-12-07 | Shorts | Lykurgos Kupası (4. yy Roma camı, British Museum, yeşilden kırmızıya, 1990 analizi, altın-gümüş nanoparçacıklar) |
 
 ## Konu havuzu (fikir)

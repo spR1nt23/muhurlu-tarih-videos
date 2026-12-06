@@ -1,0 +1,14 @@
+{"format":"short","seed":371,"scenes":[
+{"motif":"ruins","heading":"KÜLTEPE","lines":[
+ "Kayseri'nin yanı başındaki bir höyükte, Anadolu'nun bilinen en eski yazılı belgeleri çıktı.",
+ "Ve bunları yazanlar Anadolulu değil, uzak bir şehirden gelen tüccarlardı."]},
+{"motif":"document","heading":"KANİŞ TABLETLERİ","lines":[
+ {"say":"Antik Kaniş şehrinde, yirmi binden fazla kil tablet bulundu.","show":"Antik Kaniş şehrinde, 20.000'den fazla kil tablet bulundu."},
+ {"say":"Çoğu, yaklaşık dört bin yıl önce, Asurlu tüccarların aileleriyle yazıştığı mektuplar.","show":"Çoğu, yaklaşık 4000 yıl önce, Asurlu tüccarların aileleriyle yazıştığı mektuplar."},
+ "Borçlar, sözleşmeler, evlilikler, hatta eve dönmeyen kocalara sitem eden eşler."]},
+{"motif":"map","params":{"x":0.6},"heading":"KALAY YOLU","lines":[
+ "Asur'dan eşek kervanlarıyla kalay ve kumaş getirip, karşılığında gümüş ve altın götürüyorlardı.",
+ "Tabletlerdeki yerel kişi adları, Hititçe gibi dillerin bilinen en eski izleri arasında sayılıyor."]},
+{"motif":"question","lines":[
+ "Sence dört bin yıl sonra, bizim mesajlarımızdan geriye ne kalacak?"]}
+]}

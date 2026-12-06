@@ -1,0 +1,13 @@
+{"format":"short","seed":373,"scenes":[
+{"motif":"stars","heading":"LYKURGOS KUPASI","lines":[
+ "Bu cam kupa önden bakınca yeşil. Ama içine ışık tutunca kan kırmızısına dönüyor.",
+ {"say":"Yaklaşık bin yedi yüz yıllık bir Roma eseri ve bugün British Museum'da duruyor.","show":"Yaklaşık 1700 yıllık bir Roma eseri ve bugün British Museum'da duruyor."}]},
+{"motif":"forest","heading":"ÜZÜM ASMALARI","lines":[
+ "Üzerinde, şarap tanrısı Dionysos'a saldırdığı için asmalara dolanıp kalan Kral Lykurgos'un hikâyesi var."]},
+{"motif":"seal","heading":"GİZLİ TARİF","lines":[
+ {"say":"Bin dokuz yüz doksanda yapılan analiz, camın içinde gözle görülmeyecek kadar küçük altın ve gümüş parçacıkları buldu.","show":"1990'da yapılan analiz, camın içinde gözle görülmeyecek kadar küçük altın ve gümüş parçacıkları buldu."},
+ "Bugün buna nanoparçacık diyoruz. Renk değişimini bu parçacıkların ışığı saçması yapıyor.",
+ "Romalı ustaların bunu bilerek mi, yoksa tesadüfen mi başardığı hâlâ bilinmiyor."]},
+{"motif":"question","lines":[
+ "Sence bu kupa bir deha işi mi, yoksa şanslı bir kaza mı?"]}
+]}
