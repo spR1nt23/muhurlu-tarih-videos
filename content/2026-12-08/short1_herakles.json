@@ -1,0 +1,15 @@
+{"format":"short","seed":381,"scenes":[
+{"motif":"ruins","heading":"İKİYE BÖLÜNEN HEYKEL","lines":[
+ "Bir heykelin alt yarısı Antalya'da, üst yarısı ise okyanusun öte yanında, Boston'daydı.",
+ {"say":"Bu bölünmüşlük tam otuz yıl sürdü.","show":"Bu bölünmüşlük tam 30 yıl sürdü."}]},
+{"motif":"pillars","heading":"PERGE","lines":[
+ {"say":"Bin dokuz yüz seksende Perge kazısında, sopasına yaslanmış Herakles'in alt yarısı bulundu.","show":"1980'de Perge kazısında, sopasına yaslanmış Herakles'in alt yarısı bulundu."},
+ "Heykel, Yorgun Herakles adıyla bilinen ünlü bir Roma dönemi tipiydi. Ama gövdesi yoktu."]},
+{"motif":"map","params":{"x":0.25},"heading":"BOSTON","lines":[
+ {"say":"Bin dokuz yüz seksen birde, Boston Güzel Sanatlar Müzesi ve iki koleksiyoncu, Almanya'daki bir satıcıdan bir Herakles gövdesi aldı.","show":"1981'de Boston Güzel Sanatlar Müzesi ve iki koleksiyoncu, Almanya'daki bir satıcıdan bir Herakles gövdesi aldı."},
+ {"say":"Bin dokuz yüz doksan ikide iki parçanın kalıpları yan yana kondu. Kırık yüzeyler birbirine oturuyordu.","show":"1992'de iki parçanın kalıpları yan yana kondu. Kırık yüzeyler birbirine oturuyordu."}]},
+{"motif":"seal","heading":"EVE DÖNÜŞ","lines":[
+ {"say":"Türkiye yıllarca iade istedi. İki bin on bir sonbaharında gövde Antalya'ya döndü ve heykel yeniden birleşti.","show":"Türkiye yıllarca iade istedi. 2011 sonbaharında gövde Antalya'ya döndü ve heykel yeniden birleşti."}]},
+{"motif":"question","lines":[
+ "Sence yurt dışındaki müzelerde, yarısı hâlâ burada bekleyen kaç eser var?"]}
+]}

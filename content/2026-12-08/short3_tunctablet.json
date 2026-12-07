@@ -1,0 +1,14 @@
+{"format":"short","seed":383,"scenes":[
+{"motif":"ruins","heading":"HATTUŞA","lines":[
+ "Hititler binlerce tableti kilden yaptı. Ama Hattuşa'da toprağın altından bambaşka bir şey çıktı.",
+ {"say":"Bin dokuz yüz seksen altıda, Sfenksli Kapı'nın yakınında, bronzdan bir tablet bulundu.","show":"1986'da Sfenksli Kapı'nın yakınında, bronzdan bir tablet bulundu."}]},
+{"motif":"document","heading":"TUNÇ TABLET","lines":[
+ {"say":"Yaklaşık beş kilo ağırlığındaki tablet, iki yüzü boyunca çivi yazısıyla doluydu.","show":"Yaklaşık 5 kilo ağırlığındaki tablet, iki yüzü boyunca çivi yazısıyla doluydu."},
+ "Bu, Hitit dünyasından bugüne ulaşan bilinen tek metal antlaşma tableti."]},
+{"motif":"seal","heading":"KURUNTA ANTLAŞMASI","lines":[
+ "Metin, Hitit Kralı Dördüncü Tudhaliya ile kuzeni, Tarhuntaşşa Kralı Kurunta arasındaki bir antlaşma.",
+ "Hattuşa'da Kurunta'nın Büyük Kral unvanını taşıyan mühür baskıları da bulundu. Bazı araştırmacılar onun bir dönem tahtı ele geçirdiğini düşünüyor.",
+ "Böyle değerli bir tabletin neden kapı yakınında toprağa gömüldüğü hâlâ tartışılıyor."]},
+{"motif":"question","lines":[
+ "Sence bu tablet saklandı mı, yoksa bir ihanetten sonra gömüldü mü?"]}
+]}

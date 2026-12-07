@@ -96,5 +96,9 @@
 | 2026-12-07 | Shorts | Roma betonunun dayanıklılığı (Panteon kubbesi, 2017 deniz suyu/volkanik kül araştırması, MIT 2023 kireç parçacıkları ve sıcak karıştırma) |
 | 2026-12-07 | Uzun | Şehzade Mustafa neden öldürüldü? (1553 Konya Ereğlisi, Mahidevran, Manisa/Amasya, Hürrem, Rüstem Paşa, Şah'la yazışma iddiası, Busbecq, Kara Ahmed Paşa, Cihangir, Taşlıcalı Yahya mersiyesi, Bursa Muradiye) |
 | 2026-12-07 | Shorts | Lykurgos Kupası (4. yy Roma camı, British Museum, yeşilden kırmızıya, 1990 analizi, altın-gümüş nanoparçacıklar) |
+| 2026-12-08 | Shorts | Yorgun Herakles heykeli (Perge 1980 alt yarı, 1981 Boston MFA gövde, 1992 kalıp eşleşmesi, 2011 Antalya'ya iade) |
+| 2026-12-08 | Shorts | Bakır Tomar (Kumran 3. mağara 1952, metale kazınmış, Manchester'da kesilerek açılma, 64 saklama yeri, bulunamayan hazine) |
+| 2026-12-08 | Shorts | Hattuşa Tunç Tableti (1986 Sfenksli Kapı yakını, ~5 kg, IV. Tudhaliya-Kurunta antlaşması, 'Büyük Kral' Kurunta mühürleri) |
+| 2026-12-08 | Shorts | Ahit Sandığı'nın kayboluşu (Süleyman Tapınağı, MÖ 587 Babil, Yeremya/Nebo geleneği, Aksum iddiası) |
 
 ## Konu havuzu (fikir)

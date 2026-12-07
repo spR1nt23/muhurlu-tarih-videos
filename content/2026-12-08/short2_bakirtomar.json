@@ -1,0 +1,14 @@
+{"format":"short","seed":382,"scenes":[
+{"motif":"document","heading":"BAKIR TOMAR","lines":[
+ "Ölü Deniz'in yanındaki bir mağarada, bir hazine listesi bulundu. Ve içindeki altınların hiçbiri bugüne kadar bulunamadı.",
+ {"say":"Bin dokuz yüz elli iki yılında, Kumran'daki üç numaralı mağarada, iki parça halinde kıvrılmış bakır bir tomar çıktı.","show":"1952'de Kumran'daki 3 numaralı mağarada, iki parça halinde kıvrılmış bakır bir tomar çıktı."}]},
+{"motif":"parchment","heading":"AÇILAMAYAN METİN","lines":[
+ "Diğer Ölü Deniz Yazmaları deri ya da papirüs üzerindeydi. Bu ise metale kazınmıştı.",
+ "Bakır o kadar oksitlenmişti ki açılamadı. Sonunda İngiltere'de Manchester'da, şeritler halinde kesilerek okundu."]},
+{"motif":"map","params":{"x":0.6},"heading":"ALTMIŞ DÖRT YER","lines":[
+ {"say":"Metinde altmış dört saklama yeri sayılıyor. Çoğunda tonlarca altın ve gümüşten söz ediliyor.","show":"Metinde 64 saklama yeri sayılıyor. Çoğunda tonlarca altın ve gümüşten söz ediliyor."},
+ "Ama tarifler, okuyanın bölgeyi çok iyi bildiğini varsayıyor. Bugün bu yerlerin hiçbiri kesin olarak tanımlanamıyor.",
+ "Bazı araştırmacılar bunun gerçek bir tapınak hazinesi olduğunu, bazıları ise bir efsane ya da hayal ürünü olduğunu düşünüyor."]},
+{"motif":"question","lines":[
+ "Sence bu hazine gerçek miydi, yoksa sadece bakıra kazınmış bir hayal mi?"]}
+]}

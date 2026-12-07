@@ -1,0 +1,14 @@
+{"format":"short","seed":384,"scenes":[
+{"motif":"hourglass","heading":"AHİT SANDIĞI","lines":[
+ "Tarihin en ünlü kayıp eşyalarından biri, Kudüs'te bir gün sessizce ortadan kayboldu.",
+ "Tevrat'a göre Ahit Sandığı, Musa'ya verilen On Emir levhalarını taşıyordu."]},
+{"motif":"pillars","heading":"KUDÜS","lines":[
+ "Sandık, Süleyman Tapınağı'nın en iç odasında saklandığı anlatılır.",
+ {"say":"Milattan önce beş yüz seksen yedi civarında Babil ordusu Kudüs'ü yıktı. Ondan sonra kaynaklar sandık hakkında susuyor.","show":"MÖ 587 civarında Babil ordusu Kudüs'ü yıktı. Ondan sonra kaynaklar sandık hakkında susuyor."}]},
+{"motif":"mountains","heading":"NEREDE?","lines":[
+ "Bir geleneğe göre peygamber Yeremya onu Nebo Dağı'nda bir mağaraya sakladı.",
+ "Etiyopya'daki Aksum'da ise sandığın bir kilisede korunduğuna inanılıyor. Ama onu yalnızca tek bir keşiş görebiliyor ve kimse doğrulayamadı.",
+ "Birçok tarihçiye göre sandık, büyük ihtimalle yağmalandı ya da yok edildi."]},
+{"motif":"question","lines":[
+ "Sence Ahit Sandığı hâlâ bir yerde saklanıyor mu?"]}
+]}
