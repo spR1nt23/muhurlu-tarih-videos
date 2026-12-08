@@ -1,0 +1,15 @@
+{"format":"short","seed":393,"scenes":[
+{"motif":"pillars","heading":"BAŞSIZ YILANLAR","lines":[
+ "Sultanahmet Meydanı'nda, iki bin beş yüz yıllık bir anıt duruyor. Ama üç yılanın üç başı da yok."]},
+{"motif":"year","params":{"year":"479"},"heading":"DELFİ, MÖ 479","lines":[
+ {"say":"Milattan önce dört yüz yetmiş dokuzda Yunan şehirleri, Plataia'da Perslere karşı kazandıkları zaferden sonra Delfi'ye bir anıt adadı.","show":"MÖ 479'da Yunan şehirleri, Plataia'da Perslere karşı kazandıkları zaferden sonra Delfi'ye bir anıt adadı."},
+ "Birbirine sarılmış üç tunç yılanın başları, altın bir kazanı taşıyordu."]},
+{"motif":"map","params":{"x":0.6},"heading":"İSTANBUL","lines":[
+ "Dördüncü yüzyılda Büyük Konstantin, sütunu yeni başkentinin hipodromuna getirtti.",
+ "Bir rivayete göre Fatih Sultan Mehmed, bir yılanın çenesini topuzuyla kırdı. Ama bu hikâyenin sağlam bir kaynağı yok."]},
+{"motif":"seal","heading":"CEVAP","lines":[
+ {"say":"Kaynaklara göre başlar on yedinci yüzyılın sonuna kadar yerindeydi ve bin yedi yüz civarında koptu. Kimin yaptığı bilinmiyor.","show":"Kaynaklara göre başlar 17. yüzyılın sonuna kadar yerindeydi ve 1700 civarında koptu. Kimin yaptığı bilinmiyor."},
+ "Yılanlardan birinin üst çenesi bulundu. Bugün İstanbul Arkeoloji Müzesi'nde sergileniyor."]},
+{"motif":"question","lines":[
+ "Sence diğer iki yılan başı hâlâ İstanbul'un toprağı altında mı?"]}
+]}

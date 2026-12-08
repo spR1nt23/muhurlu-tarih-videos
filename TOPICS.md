@@ -100,5 +100,9 @@
 | 2026-12-08 | Shorts | Bakır Tomar (Kumran 3. mağara 1952, metale kazınmış, Manchester'da kesilerek açılma, 64 saklama yeri, bulunamayan hazine) |
 | 2026-12-08 | Shorts | Hattuşa Tunç Tableti (1986 Sfenksli Kapı yakını, ~5 kg, IV. Tudhaliya-Kurunta antlaşması, 'Büyük Kral' Kurunta mühürleri) |
 | 2026-12-08 | Shorts | Ahit Sandığı'nın kayboluşu (Süleyman Tapınağı, MÖ 587 Babil, Yeremya/Nebo geleneği, Aksum iddiası) |
+| 2026-12-09 | Shorts | Priamos'un Hazinesi (Schliemann 1873 Hisarlık, Berlin, 1945 Sovyetler, 1993 Puşkin Müzesi, katman Priamos'tan eski) |
+| 2026-12-09 | Shorts | Dorak hazinesi (Mellaart 1958, trende Anna Papastrati, 1959 çizimler, hiçbir iz yok, 2018 sahtecilik bulguları) |
+| 2026-12-09 | Uzun | Pargalı İbrahim Paşa'nın 5 sırrı (Parga kökeni, 1523 sadaret, Hatice Sultan/Muhsine Hatun tartışması, Serasker Sultan, 1535 İskender Çelebi, 14-15 Mart 1536 idamı, Makbul/Maktul, bilinmeyen mezar: Canfeda Tekkesi/Okmeydanı/Galata) |
+| 2026-12-09 | Shorts | Yılanlı Sütun'un kayıp başları (MÖ 479 Plataia, Delfi, Konstantin, Fatih topuz rivayeti, ~1700 kopma, Arkeoloji Müzesi'ndeki çene) |
 
 ## Konu havuzu (fikir)

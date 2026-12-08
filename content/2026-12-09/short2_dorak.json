@@ -1,0 +1,15 @@
+{"format":"short","seed":392,"scenes":[
+{"motif":"sea","heading":"TRENDEKİ KADIN","lines":[
+ "Bir arkeolog, trende tanıştığı gizemli bir kadının evinde muhteşem bir hazine gördüğünü söyledi. Sonra hem kadın hem hazine yok oldu."]},
+{"motif":"year","params":{"year":"1958"},"heading":"İZMİR","lines":[
+ {"say":"Bin dokuz yüz elli sekizde ünlü arkeolog James Mellaart, İzmir'e giden bir trende Anna Papastrati adlı bir kadınla tanıştığını anlattı.","show":"1958'de ünlü arkeolog James Mellaart, İzmir'e giden bir trende Anna Papastrati adlı bir kadınla tanıştığını anlattı."},
+ "Kadının evinde, Bandırma yakınındaki Dorak'tan çıktığı söylenen altın kılıçlar ve süs eşyaları gördüğünü, bunları çizdiğini söyledi."]},
+{"motif":"document","heading":"İPUCU","lines":[
+ {"say":"Çizimler bin dokuz yüz elli dokuzda bir İngiliz dergisinde yayımlandı. Türk yetkilileri hazineyi aradı ama ne eser, ne de Anna bulunabildi.","show":"Çizimler 1959'da bir İngiliz dergisinde yayımlandı. Türk yetkilileri hazineyi aradı ama ne eser, ne de Anna bulunabildi."},
+ "Fotoğraf yoktu. Tek kanıt, Mellaart'ın kendi çizimleriydi."]},
+{"motif":"seal","heading":"CEVAP","lines":[
+ {"say":"İki bin on sekizde, Mellaart'ın ölümünden sonra evindeki notlar incelendi. Araştırmacılar onun başka belgeler de uydurduğunu açıkladı.","show":"2018'de, Mellaart'ın ölümünden sonra evindeki notlar incelendi. Araştırmacılar onun başka belgeler de uydurduğunu açıkladı."},
+ "Bugün pek çok uzman, Dorak hazinesinin hiç var olmadığını düşünüyor."]},
+{"motif":"question","lines":[
+ "Sence Dorak hazinesi bir yalan mıydı, yoksa hâlâ bir yerde saklı mı?"]}
+]}

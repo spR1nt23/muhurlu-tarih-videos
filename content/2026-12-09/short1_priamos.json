@@ -1,0 +1,15 @@
+{"format":"short","seed":391,"scenes":[
+{"motif":"ruins","heading":"KAYIP ALTIN","lines":[
+ "Truva'da bulunan en ünlü altın hazine bugün ne Çanakkale'de, ne de onu götüren Almanya'da. Peki nerede?"]},
+{"motif":"year","params":{"year":"1873"},"heading":"HİSARLIK","lines":[
+ {"say":"Bin sekiz yüz yetmiş üçte Heinrich Schliemann, Hisarlık tepesinde altın taçlar, küpeler ve kaplar bulduğunu duyurdu.","show":"1873'te Heinrich Schliemann, Hisarlık tepesinde altın taçlar, küpeler ve kaplar bulduğunu duyurdu."},
+ "Ona Kral Priamos'un Hazinesi adını verdi ve eserleri Osmanlı topraklarından gizlice çıkardı."]},
+{"motif":"map","params":{"x":0.55},"heading":"BERLİN","lines":[
+ "Hazine sonunda Berlin'e ulaştı. İkinci Dünya Savaşı'nda hayvanat bahçesindeki bir sığınağa saklandı.",
+ {"say":"Bin dokuz yüz kırk beşte Sovyet askerleri şehre girdi ve altın ortadan kayboldu.","show":"1945'te Sovyet askerleri şehre girdi ve altın ortadan kayboldu."}]},
+{"motif":"seal","heading":"CEVAP","lines":[
+ {"say":"Bin dokuz yüz doksan üçte gerçek ortaya çıktı: Hazine yarım asırdır Moskova'daki Puşkin Müzesi'nin deposundaydı.","show":"1993'te gerçek ortaya çıktı: Hazine yarım asırdır Moskova'daki Puşkin Müzesi'nin deposundaydı."},
+ "Üstelik bulunduğu katman, Priamos'tan çok daha eski. Yani hazine onun bile değil."]},
+{"motif":"question","lines":[
+ "Sence Truva'nın altını sonunda hangi ülkeye dönmeli?"]}
+]}
