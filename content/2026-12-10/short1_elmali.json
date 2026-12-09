@@ -1,0 +1,16 @@
+{"format":"short","seed":391,"scenes":[
+{"motif":"seal","heading":"YÜZYILIN DEFİNESİ","lines":[
+ "Antalya'nın bir köyünde toprağın altından binlerce gümüş sikke çıktı. Ama kısa süre içinde hepsi yurt dışına kaçırıldı.",
+ {"say":"Bin dokuz yüz seksen dört baharında, Elmalı yakınlarında kaçak kazı yapanlar bir defineye rastladı.","show":"1984 baharında, Elmalı yakınlarında kaçak kazı yapanlar bir defineye rastladı."}]},
+{"motif":"hourglass","heading":"ON DÖRT DEKADRAHMİ","lines":[
+ {"say":"Definede yaklaşık iki bin antik Yunan ve Likya sikkesi vardı.","show":"Definede yaklaşık 2000 antik Yunan ve Likya sikkesi vardı."},
+ {"say":"Asıl şok ise on dört Atina dekadrahmisiydi. O güne kadar dünyada bu sikkeden sadece on üç tane biliniyordu.","show":"Asıl şok ise 14 Atina dekadrahmisiydi. O güne kadar dünyada bu sikkeden sadece 13 tane biliniyordu."}]},
+{"motif":"map","params":{"x":0.3},"heading":"AMERİKA","lines":[
+ "Sikkeler gizlice yurt dışına kaçırıldı ve Amerika'daki koleksiyoncuların eline geçti.",
+ {"say":"Bin dokuz yüz seksen sekizde bir kısmı açık artırmaya çıkacaktı. Türkiye satışı durdurdu ve bin dokuz yüz seksen dokuzda dava açtı.","show":"1988'de bir kısmı açık artırmaya çıkacaktı. Türkiye satışı durdurdu ve 1989'da dava açtı."}]},
+{"motif":"seal","heading":"EVE DÖNÜŞ","lines":[
+ {"say":"On yıl süren davanın sonunda, bin dokuz yüz doksan dokuzda sikkeler Türkiye'ye geri getirildi.","show":"10 yıl süren davanın sonunda, 1999'da sikkeler Türkiye'ye geri getirildi."},
+ "Ama sayılar tutmuyor. Bulunduğu söylenen sikkelerle geri dönenler arasında fark var; bir kısmının hâlâ kayıp olduğu düşünülüyor."]},
+{"motif":"question","lines":[
+ "Sence eksik sikkeler bugün kimin vitrininde duruyor?"]}
+]}

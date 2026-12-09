@@ -1,0 +1,16 @@
+{"format":"short","seed":392,"scenes":[
+{"motif":"pillars","heading":"TOPKAPI, 1651","lines":[
+ "Osmanlı tarihinin en güçlü kadını, kendi sarayında, bir gece yarısı boğularak öldürüldü.",
+ "Kösem Sultan, iki padişahın annesi ve bir padişahın büyükannesiydi."]},
+{"motif":"hourglass","heading":"İKİ VALİDE","lines":[
+ "Torunu Dördüncü Mehmed çocuk yaşta tahta çıkınca, sarayda iki valide vardı: Büyük valide Kösem ve çocuğun annesi Turhan Sultan.",
+ "Kaynaklara göre Kösem, Mehmed'i tahttan indirip yerine başka bir şehzadeyi geçirmeyi planlıyordu."]},
+{"motif":"document","heading":"O GECE","lines":[
+ {"say":"İki Eylül bin altı yüz elli bir gecesi, Turhan'ın adamları Kösem'in dairesine girdi.","show":"2 Eylül 1651 gecesi, Turhan'ın adamları Kösem'in dairesine girdi."},
+ "Anlatılara göre saklanmaya çalıştı ama bulundu. Kimine göre perde kordonuyla, kimine göre kendi saç örgüleriyle boğuldu.",
+ {"say":"İstanbul halkı üç gün yas tuttu.","show":"İstanbul halkı 3 gün yas tuttu."}]},
+{"motif":"seal","heading":"CEVAPSIZ SORU","lines":[
+ "Emri Turhan Sultan mı verdi, yoksa adamları kendi başına mı davrandı? Tarihçiler bu konuda hâlâ anlaşamıyor."]},
+{"motif":"question","lines":[
+ "Sence Kösem Sultan'ın ölüm emrini kim verdi?"]}
+]}

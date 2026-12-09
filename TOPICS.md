@@ -104,5 +104,9 @@
 | 2026-12-09 | Shorts | Dorak hazinesi (Mellaart 1958, trende Anna Papastrati, 1959 çizimler, hiçbir iz yok, 2018 sahtecilik bulguları) |
 | 2026-12-09 | Uzun | Pargalı İbrahim Paşa'nın 5 sırrı (Parga kökeni, 1523 sadaret, Hatice Sultan/Muhsine Hatun tartışması, Serasker Sultan, 1535 İskender Çelebi, 14-15 Mart 1536 idamı, Makbul/Maktul, bilinmeyen mezar: Canfeda Tekkesi/Okmeydanı/Galata) |
 | 2026-12-09 | Shorts | Yılanlı Sütun'un kayıp başları (MÖ 479 Plataia, Delfi, Konstantin, Fatih topuz rivayeti, ~1700 kopma, Arkeoloji Müzesi'ndeki çene) |
+| 2026-12-10 | Shorts | Elmalı Definesi (1984 kaçak kazı, ~2000 Yunan/Likya sikkesi, 14 Atina dekadrahmisi, 1988 açık artırma, 1989 dava, 1999 iade, eksik sikkeler) |
+| 2026-12-10 | Shorts | Kösem Sultan'ın öldürülmesi (2 Eylül 1651 Topkapı, Turhan Sultan, IV. Mehmed'i indirme planı, perde kordonu/saç örgüsü, 3 gün yas) |
+| 2026-12-10 | Shorts | Sokullu Mehmed Paşa suikastı (Ekim 1579, dilekçe veren derviş kılığında Bosnalı, adamlarının uzaklaştırılması, III. Murad şüphesi kanıtsız) |
+| 2026-12-10 | Shorts | Hope Elması laneti (Tavernier 1668, XIV. Louis, Fransız Mavisi, 1792 hırsızlığı, Londra, 20. yy gazete lanet hikâyeleri, 1958 Winston posta) |
 
 ## Konu havuzu (fikir)

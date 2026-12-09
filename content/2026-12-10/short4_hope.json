@@ -1,0 +1,16 @@
+{"format":"short","seed":394,"scenes":[
+{"motif":"stars","heading":"LANETLİ ELMAS","lines":[
+ "Dünyanın en ünlü lanetli elması, bir gün bir müzeye sıradan bir posta paketiyle gönderildi.",
+ "Ama önce lanet hikâyesinin nereden çıktığına bakalım."]},
+{"motif":"map","params":{"x":0.7},"heading":"HİNDİSTAN","lines":[
+ {"say":"Bin altı yüz altmış sekizde Fransız tüccar Tavernier, Hindistan'dan getirdiği büyük mavi bir elması On Dördüncü Louis'ye sattı.","show":"1668'de Fransız tüccar Tavernier, Hindistan'dan getirdiği büyük mavi bir elması XIV. Louis'ye sattı."},
+ "Efsaneye göre taş, bir heykelin gözünden sökülmüştü ve çalanı lanetliyordu. Oysa Tavernier seksenli yaşlarına kadar yaşadı."]},
+{"motif":"document","heading":"İZİ KAYBOLUYOR","lines":[
+ {"say":"Taş, Fransız tacının mavi elması oldu. Bin yedi yüz doksan ikide kraliyet mücevherleri çalınınca ortadan kayboldu.","show":"Taş, Fransız tacının mavi elması oldu. 1792'de kraliyet mücevherleri çalınınca ortadan kayboldu."},
+ "Yıllar sonra Londra'da, yontulup küçültülmüş haliyle yeniden ortaya çıktı ve Hope ailesinin adını aldı.",
+ "Lanet hikâyeleri ise yirminci yüzyılın başında, elmas satılırken gazetelerde yayıldı."]},
+{"motif":"seal","heading":"SMITHSONIAN","lines":[
+ {"say":"Bin dokuz yüz elli sekizde kuyumcu Harry Winston, elması Smithsonian'a sıradan bir posta paketiyle gönderdi.","show":"1958'de kuyumcu Harry Winston, elması Smithsonian'a sıradan bir posta paketiyle gönderdi."}]},
+{"motif":"question","lines":[
+ "Sence lanet gerçek mi, yoksa elmasın fiyatını artıran bir hikâye mi?"]}
+]}
