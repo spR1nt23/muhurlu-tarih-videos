@@ -1,0 +1,44 @@
+{"format":"long","seed":404,"intro":false,"title_card":"Osman Bey'in Mezarının 5 Sırrı","scenes":[
+{"motif":"pillars","heading":"KİLİSEDE YATAN KURUCU","lines":[
+ "Osmanlı'yı kuran adam, bir Bizans manastırının içinde yatıyor.",
+ "Üstelik ilk mezarı orası değildi.",
+ "Ölüm yılı bile kesin değil. Bugün gördüğümüz türbe de onun zamanından kalma değil.",
+ "Bu videoda Osman Bey'in mezarının beş sırrını açıyoruz. Asıl soru en sonda: Neden bir kilise?"]},
+{"motif":"year","params":{"year":"1324?"},"heading":"1. SIR: NE ZAMAN ÖLDÜ?","lines":[
+ "Osmanlı geleneğine göre Osman Bey, oğlu Orhan Bursa'yı aldığı sıralarda öldü.",
+ {"say":"Orhan, Bursa'ya bin üç yüz yirmi altı yılının Nisan ayında girdi.","show":"Orhan, Bursa'ya 1326 yılının Nisan ayında girdi."},
+ {"say":"Ama bazı tarihçiler ölümü iki yıl önceye, bin üç yüz yirmi dörde koyar.","show":"Ama bazı tarihçiler ölümü 2 yıl önceye, 1324'e koyar."},
+ "Onlara göre Orhan, beyliği o yıl devralmıştı.",
+ "Yani kurucunun ölüm tarihi bile kaynaklar arasında hâlâ bir sır."]},
+{"motif":"mountains","params":{"tent":true},"heading":"2. SIR: İLK MEZAR","lines":[
+ "Osman Bey öldüğünde Bursa ya henüz alınmamıştı ya da yeni alınmıştı.",
+ "Bu yüzden ilk olarak Söğüt'e, babası Ertuğrul Gazi'nin yanına gömüldü.",
+ "Söğüt Belediyesi'nin aktardığına göre bu ilk mezar, bugünkü Ertuğrul Gazi türbesinin birkaç metre dışındaki bahçedeydi.",
+ "Ama Osman Bey orada uzun kalmayacaktı."]},
+{"motif":"document","heading":"3. SIR: VASİYET","lines":[
+ "Kaynaklar, Osman Bey'in Bursa'ya gömülmeyi vasiyet ettiğini anlatır.",
+ "Orhan Bey şehri alınca babasının isteğini yerine getirdi.",
+ "Naaş Söğüt'teki mezardan çıkarıldı ve Bursa'ya taşındı.",
+ "Ve kale tepesindeki, Gümüşlü Kümbet denen bir yapıya konuldu."]},
+{"motif":"map","params":{"x":0.4},"heading":"4. SIR: BİR BİZANS KİLİSESİ","lines":[
+ "Gümüşlü Kümbet aslında yeni bir bina değildi.",
+ "Burası, bir Bizans manastırının şapeliydi.",
+ {"say":"Kaynaklara göre bu yerde, on birinci yüzyılda var olduğu bilinen bir Aziz İlyas manastırı bulunuyordu.","show":"Kaynaklara göre bu yerde, 11. yüzyılda var olduğu bilinen bir Aziz İlyas manastırı bulunuyordu."},
+ "Osmanlı dönemi Bursalıları bu yapıya Davullu Manastır derdi.",
+ "Orhan Bey de öldüğünde babasının yanına, aynı manastırın bir bölümüne gömüldü.",
+ "Yani Osmanlı'nın ilk iki hükümdarı, bir kilisenin taşları arasında yatıyor."]},
+{"motif":"ruins","heading":"5. SIR: YIKILAN TÜRBE","lines":[
+ {"say":"Bin sekiz yüz elli beşte Bursa'yı büyük bir deprem vurdu.","show":"1855'te Bursa'yı büyük bir deprem vurdu."},
+ "Kurucuların türbeleri ağır hasar gördü. Bazı kaynaklara göre tamamen yıkıldı.",
+ {"say":"Bin sekiz yüz altmış üçte Sultan Abdülaziz türbeleri yeniden yaptırdı.","show":"1863'te Sultan Abdülaziz türbeleri yeniden yaptırdı."},
+ {"say":"Yani bugün gördüğümüz türbe, Osman Bey'in ölümünden beş yüz yılı aşkın süre sonra yapıldı.","show":"Yani bugün gördüğümüz türbe, Osman Bey'in ölümünden 500 yılı aşkın süre sonra yapıldı."},
+ {"say":"İki bin on dörtte alan, UNESCO Dünya Mirası listesine girdi.","show":"2014'te alan, UNESCO Dünya Mirası listesine girdi."}]},
+{"motif":"seal","heading":"CEVAP: NEDEN KİLİSE?","lines":[
+ "Peki Osmanlı'nın kurucusu neden bir kilisede yatıyor?",
+ "Bursa, beyliğin aldığı ilk büyük şehirdi ve kısa sürede başkent oldu.",
+ "Kale tepesindeki bu eski yapı, şehrin en görünür ve en korunaklı noktalarından biriydi.",
+ "Bir yoruma göre kurucuyu oraya gömmek, yeni şehre hanedanın mührünü basmak gibiydi.",
+ "Bunu açıkça söyleyen bir belge yok. Ama mezar bugün hâlâ Bursa'nın Tophane semtinde duruyor."]},
+{"motif":"question","lines":[
+ "Sence Osman Bey Söğüt'te mi kalmalıydı, yoksa Bursa mı doğru yerdi? Yorumlara yaz."]}
+]}

@@ -1,0 +1,12 @@
+{"format":"short","seed":401,"scenes":[
+{"motif":"question","heading":"ŞEHRİN ALTINDA NE VAR?","lines":["Bir şehrin altında, kimsenin bilmediği ikinci bir şehir olabilir mi?"]},
+{"motif":"year","params":{"year":"2014"},"heading":"NEVŞEHİR","lines":[{"say":"İki bin on dört. Nevşehir'de eski gecekondular yıkılıyor.","show":"2014. Nevşehir'de eski gecekondular yıkılıyor."}]},
+{"motif":"mountains","heading":"İLK İPUCU","lines":["Kale eteğinde kazı yapılırken toprağın altında tüneller açılıyor."]},
+{"motif":"ruins","lines":["Tüneller birbirine bağlanıyor. Odalar, geçitler, hava bacaları çıkıyor."]},
+{"motif":"document","heading":"PROJE DURDU","lines":["Konut projesi durduruldu ve başka bir yere taşındı."]},
+{"motif":"map","params":{"x":0.55},"lines":[{"say":"Belediyeye göre alan, yaklaşık dört yüz bin metrekare.","show":"Belediyeye göre alan, yaklaşık 400 bin m²."}]},
+{"motif":"hourglass","lines":["Kimin, ne zaman kazdığı ise hâlâ tartışılıyor."]},
+{"motif":"pillars","heading":"CEVAP: KAYAŞEHİR","lines":["Bugünkü adı Kayaşehir. Derinkuyu'dan bile büyük olabileceği söyleniyor."]},
+{"motif":"seal","lines":[{"say":"İki bin yirmide ziyaretçilere açıldı.","show":"2020'de ziyaretçilere açıldı."}]},
+{"motif":"question","lines":["Sen bu tünellere iner miydin?"]}
+]}

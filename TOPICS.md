@@ -108,5 +108,9 @@
 | 2026-12-10 | Shorts | Kösem Sultan'ın öldürülmesi (2 Eylül 1651 Topkapı, Turhan Sultan, IV. Mehmed'i indirme planı, perde kordonu/saç örgüsü, 3 gün yas) |
 | 2026-12-10 | Shorts | Sokullu Mehmed Paşa suikastı (Ekim 1579, dilekçe veren derviş kılığında Bosnalı, adamlarının uzaklaştırılması, III. Murad şüphesi kanıtsız) |
 | 2026-12-10 | Shorts | Hope Elması laneti (Tavernier 1668, XIV. Louis, Fransız Mavisi, 1792 hırsızlığı, Londra, 20. yy gazete lanet hikâyeleri, 1958 Winston posta) |
+| 2026-12-12 | Shorts | Nevşehir Kayaşehir yeraltı şehri (2014 gecekondu yıkımı, TOKİ projesini taşıdı, ~400 bin m² belediye iddiası, 2020 açılış) |
+| 2026-12-12 | Shorts | III. Mehmed'in 19 kardeşi (1595, kardeş katli, Fatih kanunnamesi, Ayasofya haziresi, I. Ahmed/Mustafa ve kafes) |
+| 2026-12-12 | Uzun | Osman Bey'in mezarının 5 sırrı (1324/1326 ölüm tartışması, Söğüt'teki ilk mezar, vasiyet, Gümüşlü Kümbet/Aziz İlyas manastırı, Davullu Manastır, Orhan, 1855 depremi, 1863 Abdülaziz, 2014 UNESCO) |
+| 2026-12-12 | Shorts | Yunus Emre'nin 13 mezarı (Sarıköy, Karaman, Aksaray Ortaköy, Kula, Bursa, Erzurum, Vilâyetnâme, 1940'lar demiryolu nakli, makam/mezar) |
 
 ## Konu havuzu (fikir)

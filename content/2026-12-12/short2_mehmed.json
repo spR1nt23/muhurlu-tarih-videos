@@ -1,0 +1,12 @@
+{"format":"short","seed":402,"scenes":[
+{"motif":"seal","heading":"19 ŞEHZADE","lines":[{"say":"Bir sultan tahta çıkar çıkmaz on dokuz kardeşini öldürttü. Neden?","show":"Bir sultan tahta çıkar çıkmaz 19 kardeşini öldürttü. Neden?"}]},
+{"motif":"year","params":{"year":"1595"},"lines":[{"say":"Bin beş yüz doksan beş. Sultan Üçüncü Murad ölüyor.","show":"1595. Sultan III. Murad ölüyor."}]},
+{"motif":"pillars","lines":[{"say":"Oğlu Üçüncü Mehmed, Manisa'dan gelip tahta oturuyor.","show":"Oğlu III. Mehmed, Manisa'dan gelip tahta oturuyor."}]},
+{"motif":"document","heading":"İPUCU","lines":[{"say":"Ama sarayda babasının on dokuz oğlu daha var.","show":"Ama sarayda babasının 19 oğlu daha var."}]},
+{"motif":"hourglass","lines":["Çoğu henüz küçük çocuk."]},
+{"motif":"ruins","lines":["Hepsi saray cellatlarınca boğularak öldürülüyor."]},
+{"motif":"parchment","heading":"CEVAP","lines":["Sebep, Fatih'in kanunnamesine dayanan kardeş katli: taht kavgası çıkmasın diye."]},
+{"motif":"stars","lines":["Şehzadeler, babalarıyla birlikte Ayasofya'nın bahçesine gömüldü."]},
+{"motif":"seal","heading":"SONRASI","lines":["Bir sonraki sultan Birinci Ahmed, kardeşi Mustafa'yı öldürmedi. Kafes dönemi başladı."]},
+{"motif":"question","lines":["Sence bu kanun devleti korudu mu?"]}
+]}

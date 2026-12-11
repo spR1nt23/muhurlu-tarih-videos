@@ -1,0 +1,11 @@
+{"format":"short","seed":403,"scenes":[
+{"motif":"question","heading":"13 MEZAR","lines":[{"say":"Bir ozanın on üç ayrı yerde mezarı olduğu söyleniyor. Hangisi gerçek?","show":"Bir ozanın 13 ayrı yerde mezarı olduğu söyleniyor. Hangisi gerçek?"}]},
+{"motif":"parchment","lines":["Bu ozan, Yunus Emre."]},
+{"motif":"map","params":{"x":0.45},"lines":["Eskişehir, Karaman, Aksaray, Bursa, Kula, Erzurum..."]},
+{"motif":"document","heading":"İLK İPUCU","lines":["Eski menkıbe kitabı Vilâyetnâme, mezarını Sarıköy yakınında gösterir."]},
+{"motif":"hourglass","lines":[{"say":"Ölümünün bin üç yüz yirmi civarında olduğu kabul edilir.","show":"Ölümünün 1320 civarında olduğu kabul edilir."}]},
+{"motif":"ruins","lines":[{"say":"Sarıköy'deki mezar, bin dokuz yüz kırklarda demiryolu çalışması yüzünden taşındı.","show":"Sarıköy'deki mezar, 1940'larda demiryolu çalışması yüzünden taşındı."}]},
+{"motif":"pillars","heading":"CEVAP","lines":["Çoğu aslında mezar değil, makam: onu sevenlerin kurduğu anma yerleri."]},
+{"motif":"seal","lines":["Araştırmacıların çoğu Sarıköy'ü gösteriyor. Ama kesin kanıt hâlâ yok."]},
+{"motif":"question","lines":["Senin şehrinde de bir Yunus Emre makamı var mı?"]}
+]}
