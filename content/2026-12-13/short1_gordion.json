@@ -1,0 +1,11 @@
+{"format":"short","seed":411,"scenes":[
+{"motif":"question","heading":"ÇÖZÜLEMEYEN DÜĞÜM","lines":["Ankara'nın yanında kimsenin çözemediği bir düğüm vardı."]},
+{"motif":"ruins","lines":["Yer: Frigya'nın başkenti Gordion."]},
+{"motif":"seal","lines":["Kehanete göre onu çözen, Asya'ya hükmedecekti."]},
+{"motif":"year","params":{"year":"MÖ 333"},"lines":[{"say":"Milattan önce üç yüz otuz üçte, Büyük İskender geldi.","show":"MÖ 333'te Büyük İskender geldi."}]},
+{"motif":"document","heading":"1. RİVAYET","lines":["Bilinen anlatı: Kılıcıyla tek darbede kesti."]},
+{"motif":"parchment","heading":"2. RİVAYET","lines":["Aristobulos'a göre ise arabanın çivisini çekip düğümü gevşetti."]},
+{"motif":"hourglass","heading":"İPUCU","lines":["İki anlatıyı aktaranlar da olaydan yüzyıllar sonra yazdı."]},
+{"motif":"pillars","heading":"CEVAP","lines":["Kılıç mı, çivi mi? Kesin bilen yok. Ama İskender Asya'yı fethetti."]},
+{"motif":"question","lines":["Sen hangisini seçerdin: kılıç mı, sabır mı?"]}
+]}

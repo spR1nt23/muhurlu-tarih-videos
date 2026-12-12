@@ -1,0 +1,11 @@
+{"format":"short","seed":412,"scenes":[
+{"motif":"question","heading":"KAYIP TABUR","lines":["Çanakkale'de yüzlerce asker bir buluta girip kayboldu mu?"]},
+{"motif":"year","params":{"year":"1915"},"lines":[{"say":"Tarih, on iki Ağustos bin dokuz yüz on beş. Yer, Anafartalar.","show":"12 Ağustos 1915. Yer: Anafartalar."}]},
+{"motif":"forest","lines":["İngiliz Norfolk taburu, kralın çiftliğinden gelen askerlerle saldırdı."]},
+{"motif":"document","lines":["Komutan Hamilton'a göre bir daha haber alınamadı."]},
+{"motif":"stars","heading":"EFSANE","lines":[{"say":"Elli yıl sonra Yeni Zelandalı gaziler, askerlerin bir buluta girip yok olduğunu iddia etti.","show":"50 yıl sonra Yeni Zelandalı gaziler, askerlerin bir buluta girip yok olduğunu iddia etti."}]},
+{"motif":"ruins","heading":"İPUCU","lines":["Savaştan sonra bir papaz bölgede cesetler ve Norfolk rozetleri buldu."]},
+{"motif":"pillars","heading":"CEVAP","lines":["Tabur kaybolmadı. Türk savunmasına karşı çarpışarak düştü."]},
+{"motif":"seal","lines":["Bulut ise yarım asır sonra doğan bir efsane."]},
+{"motif":"question","lines":["Sence bu efsane neden bu kadar yayıldı?"]}
+]}

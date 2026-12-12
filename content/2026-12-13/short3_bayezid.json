@@ -1,0 +1,11 @@
+{"format":"short","seed":413,"scenes":[
+{"motif":"question","heading":"SATILAN ŞEHZADE","lines":["Düşman Şah'a sığınan Osmanlı şehzadesi neden geri verildi?"]},
+{"motif":"parchment","lines":["Bu şehzade, Kanuni'nin oğlu Bayezid."]},
+{"motif":"year","params":{"year":"1559"},"lines":[{"say":"Bin beş yüz elli dokuzda Konya'da kardeşi Selim'e yenildi.","show":"1559'da Konya'da kardeşi Selim'e yenildi."}]},
+{"motif":"mountains","params":{"tent":true},"lines":["Adamlarıyla İran'a, Şah Tahmasb'a kaçtı."]},
+{"motif":"map","params":{"x":0.7},"lines":["Kazvin'de törenle karşılandı, sonra gözaltına alındı."]},
+{"motif":"document","heading":"İPUCU","lines":["Aylarca elçiler, mektuplar ve altın pazarlığı döndü."]},
+{"motif":"pillars","heading":"CEVAP","lines":["Şah, Osmanlı'yla savaş istemedi. Barış ve altın karşılığında onu teslim etti."]},
+{"motif":"seal","lines":[{"say":"Bin beş yüz altmış birde oğullarıyla birlikte boğduruldu.","show":"1561'de oğullarıyla birlikte boğduruldu."}]},
+{"motif":"question","lines":["Sen Bayezid olsan, kime sığınırdın?"]}
+]}

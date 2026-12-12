@@ -1,0 +1,11 @@
+{"format":"short","seed":414,"scenes":[
+{"motif":"question","heading":"KAYIP TAHT","lines":["Tac Mahal'den pahalı denen bir taht iz bırakmadan kayboldu."]},
+{"motif":"year","params":{"year":"1635"},"lines":[{"say":"Şah Cihan'ın Tavus Tahtı, bin altı yüz otuz beş.","show":"Şah Cihan'ın Tavus Tahtı, 1635."}]},
+{"motif":"stars","lines":["Altın, yakut, zümrüt ve inciyle kaplıydı."]},
+{"motif":"mountains","params":{"tent":true},"lines":[{"say":"Bin yedi yüz otuz dokuzda Nadir Şah Delhi'yi yağmalayıp tahtı İran'a götürdü.","show":"1739'da Nadir Şah Delhi'yi yağmalayıp tahtı İran'a götürdü."}]},
+{"motif":"hourglass","lines":[{"say":"Bin yedi yüz kırk yedide Şah öldürüldü, taht kargaşada kayboldu.","show":"1747'de Şah öldürüldü, taht kargaşada kayboldu."}]},
+{"motif":"pillars","heading":"İPUCU","lines":["Topkapı'da Nadir Şah'tan gelen bir taht var. Bazıları onu Tavus Tahtı sanıyor."]},
+{"motif":"document","heading":"CEVAP","lines":["Ama araştırmacılara göre o başka bir taht."]},
+{"motif":"seal","lines":["Asıl taht büyük ihtimalle parçalanıp taşları dağıtıldı."]},
+{"motif":"question","lines":["Sence o taşlar bugün nerede?"]}
+]}

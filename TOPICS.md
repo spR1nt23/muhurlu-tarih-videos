@@ -112,5 +112,9 @@
 | 2026-12-12 | Shorts | III. Mehmed'in 19 kardeşi (1595, kardeş katli, Fatih kanunnamesi, Ayasofya haziresi, I. Ahmed/Mustafa ve kafes) |
 | 2026-12-12 | Uzun | Osman Bey'in mezarının 5 sırrı (1324/1326 ölüm tartışması, Söğüt'teki ilk mezar, vasiyet, Gümüşlü Kümbet/Aziz İlyas manastırı, Davullu Manastır, Orhan, 1855 depremi, 1863 Abdülaziz, 2014 UNESCO) |
 | 2026-12-12 | Shorts | Yunus Emre'nin 13 mezarı (Sarıköy, Karaman, Aksaray Ortaköy, Kula, Bursa, Erzurum, Vilâyetnâme, 1940'lar demiryolu nakli, makam/mezar) |
+| 2026-12-13 | Shorts | Gordion Düğümü (MÖ 333, Büyük İskender, kılıç anlatısı vs Aristobulos'un çivi anlatısı, Arrianos/Plutarkhos) |
+| 2026-12-13 | Shorts | Kaybolan Norfolk taburu (12 Ağustos 1915 Anafartalar, Sandringham, Hamilton raporu, 1965 Yeni Zelandalı gazilerin bulut iddiası, Pierrepont Edwards) |
+| 2026-12-13 | Shorts | Şehzade Bayezid'in İran'a sığınması ve teslimi (1559 Konya, Şah Tahmasb, Kazvin, altın pazarlığı, 1561 idam, Sivas) |
+| 2026-12-13 | Shorts | Tavus Tahtı'nın kayboluşu (Şah Cihan 1635, Nadir Şah 1739 Delhi, 1747 suikast, Topkapı'daki Nadir Şah tahtı tartışması) |
 
 ## Konu havuzu (fikir)
