@@ -1,0 +1,12 @@
+{"format":"short","seed":421,"scenes":[
+{"motif":"question","heading":"KAYIP TAÇ","lines":["Kanuni'nin dört katlı altın tacı bugün hiçbir müzede yok."]},
+{"motif":"year","params":{"year":"1532"},"lines":[{"say":"Bin beş yüz otuz ikide Venedikli kuyumcular onu Kanuni için yaptı.","show":"1532'de Venedikli kuyumcular onu Kanuni için yaptı."}]},
+{"motif":"seal","lines":["Üzerinde elmaslar, inciler ve iç içe dört taç vardı."]},
+{"motif":"document","heading":"FİYATI","lines":[{"say":"Yüz on beş bin Venedik dukası.","show":"115.000 Venedik dukası."}]},
+{"motif":"pillars","lines":["Satışta Pargalı İbrahim Paşa ve Venedikli Alvise Gritti rol oynadı."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Belki hiç takılmadı. Elçileri etkilemek için padişahın yanında sergilendi."]},
+{"motif":"hourglass","lines":["Sonra kayıtlardan sessizce kayboldu."]},
+{"motif":"stars","heading":"CEVAP","lines":["Tarihçilere göre taçlar büyük ihtimalle sökülüp eritildi."]},
+{"motif":"map","params":{"x":0.5},"lines":["Geriye yalnızca Avrupa'da basılan gravürler kaldı."]},
+{"motif":"question","lines":["Sence o taşlar bugün nerede?"]}
+]}

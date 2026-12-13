@@ -1,0 +1,12 @@
+{"format":"short","seed":423,"scenes":[
+{"motif":"question","heading":"LANETLİ TABLO","lines":["Bu tablo evleri mi yakıyordu?"]},
+{"motif":"ruins","lines":[{"say":"Bin dokuz yüz seksen beşte İngiltere'de, Rotherham'da bir ev yandı.","show":"1985'te İngiltere'de, Rotherham'da bir ev yandı."}]},
+{"motif":"parchment","lines":["Enkazda sağlam kalan şey: ağlayan bir çocuk tablosu."]},
+{"motif":"document","heading":"4 EYLÜL 1985","lines":["The Sun gazetesi bunu lanet diye manşete taşıdı."]},
+{"motif":"seal","lines":["Başka okurlar da yangın bildirdi."]},
+{"motif":"stars","lines":["Gazete Cadılar Bayramı'nda yüzlerce tabloyu toplayıp yaktı."]},
+{"motif":"hourglass","heading":"İPUCU","lines":["Bu baskılar çok satılmıştı; pek çok evde asılıydı."]},
+{"motif":"pillars","lines":["Ressamı Bruno Amadio'ydu. Bragolin takma adını kullanıyordu."]},
+{"motif":"forest","heading":"CEVAP","lines":["Uzmanlara göre lanet yok. Yangınların sıradan sebepleri vardı."]},
+{"motif":"question","lines":["Sen bu tabloyu duvarına asar mıydın?"]}
+]}

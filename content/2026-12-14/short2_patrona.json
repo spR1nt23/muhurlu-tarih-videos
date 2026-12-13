@@ -1,0 +1,12 @@
+{"format":"short","seed":422,"scenes":[
+{"motif":"question","heading":"İSTANBUL, 1730","lines":["Bir yeniçeri isyan başlattı. Günler içinde padişah tahtı bıraktı."]},
+{"motif":"year","params":{"year":"1730"},"lines":[{"say":"Tarih: yirmi sekiz Eylül, bin yedi yüz otuz.","show":"Tarih: 28 Eylül 1730."}]},
+{"motif":"map","params":{"x":0.45},"lines":["Adı Patrona Halil'di. Arnavut asıllı bir yeniçeriydi."]},
+{"motif":"ruins","lines":["Lale Devri'nin şatafatı halkı öfkelendirmişti."]},
+{"motif":"pillars","lines":["İsyancılar sadrazamın başını istedi."]},
+{"motif":"seal","heading":"İPUCU","lines":["Sultan Üçüncü Ahmed, kendi damadı İbrahim Paşa'yı boğdurdu."]},
+{"motif":"document","lines":[{"say":"Ama yetmedi. Tahtı yeğeni Birinci Mahmud'a bıraktı.","show":"Ama yetmedi. Tahtı yeğeni I. Mahmud'a bıraktı."}]},
+{"motif":"hourglass","heading":"CEVAP","lines":["Patrona'nın sonu? İki ay sonra saraya çağrıldı."]},
+{"motif":"sea","lines":[{"say":"Ve yirmi beş Kasım bin yedi yüz otuzda orada öldürüldü.","show":"Ve 25 Kasım 1730'da orada öldürüldü."}]},
+{"motif":"question","lines":["Sence Patrona kahraman mı, isyancı mı?"]}
+]}

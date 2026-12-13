@@ -116,5 +116,9 @@
 | 2026-12-13 | Shorts | Kaybolan Norfolk taburu (12 Ağustos 1915 Anafartalar, Sandringham, Hamilton raporu, 1965 Yeni Zelandalı gazilerin bulut iddiası, Pierrepont Edwards) |
 | 2026-12-13 | Shorts | Şehzade Bayezid'in İran'a sığınması ve teslimi (1559 Konya, Şah Tahmasb, Kazvin, altın pazarlığı, 1561 idam, Sivas) |
 | 2026-12-13 | Shorts | Tavus Tahtı'nın kayboluşu (Şah Cihan 1635, Nadir Şah 1739 Delhi, 1747 suikast, Topkapı'daki Nadir Şah tahtı tartışması) |
+| 2026-12-14 | Shorts | Kanuni'nin Venedik taç-miğferi (1532 Venedik kuyumcuları, dört taç, ~115.000 duka, İbrahim Paşa/Alvise Gritti, elçilere sergileme, muhtemelen eritildi, gravürler) |
+| 2026-12-14 | Shorts | Patrona Halil isyanı (28 Eylül 1730, Lale Devri, Nevşehirli İbrahim Paşa boğduruldu, III. Ahmed'in çekilmesi/I. Mahmud, 25 Kasım 1730 sarayda öldürülme) |
+| 2026-12-14 | Uzun | Sultan İbrahim'in 5 sırrı (1615 doğum, kafes, Murad IV'ün idam emri rivayeti, 1640 tek erkek varis, Deli lakabı tartışması, Cinci Hoca, Kara Mustafa Paşa 1644, samur kürk, Sünbül Ağa 1644/Girit 1645, Çanakkale ablukası, Hezarpare Ahmed Paşa, 8/18 Ağustos 1648, Kösem, Ayasofya vaftizhanesi/I. Mustafa türbesi) |
+| 2026-12-14 | Shorts | Ağlayan Çocuk tablosu laneti (1985 Rotherham yangını, The Sun 4 Eylül 1985, Cadılar Bayramı tablo yakma, Bruno Amadio/Bragolin) |
 
 ## Konu havuzu (fikir)
