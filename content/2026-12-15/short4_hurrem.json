@@ -1,0 +1,11 @@
+{"format":"short","seed":434,"scenes":[
+{"motif":"question","heading":"GERÇEK ADI?","lines":["Osmanlı'nın en güçlü kadınlarından birinin gerçek adını kimse bilmiyor."]},
+{"motif":"map","params":{"x":0.3},"lines":["Rivayete göre bugünkü Ukrayna'da, Rohatin'de doğdu."]},
+{"motif":"forest","lines":["Kırım akıncıları onu esir alıp köle pazarına götürdü."]},
+{"motif":"pillars","lines":["Saraya cariye olarak girdi ve Kanuni'nin gözdesi oldu."]},
+{"motif":"document","heading":"İPUCU","lines":["Avrupalı elçiler ona Roksolana dedi. Bu, Rutenyalı kadın demekti."]},
+{"motif":"seal","lines":["Kanuni, geleneği bozup onu azat etti ve resmen nikâhladı."]},
+{"motif":"parchment","heading":"CEVAP","lines":["Saraydaki adı Hürrem, yani güler yüzlü. Doğduğu adı belgeler söylemiyor."]},
+{"motif":"stars","lines":[{"say":"Bin beş yüz elli sekizde öldü. Süleymaniye'deki türbesi Kanuni'ninkinin hemen yanında.","show":"1558'de öldü. Süleymaniye'deki türbesi Kanuni'ninkinin hemen yanında."}]},
+{"motif":"question","lines":["Sence Hürrem'in asıl adı neydi?"]}
+]}

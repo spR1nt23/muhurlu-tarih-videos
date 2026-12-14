@@ -121,4 +121,9 @@
 | 2026-12-14 | Uzun | Sultan İbrahim'in 5 sırrı (1615 doğum, kafes, Murad IV'ün idam emri rivayeti, 1640 tek erkek varis, Deli lakabı tartışması, Cinci Hoca, Kara Mustafa Paşa 1644, samur kürk, Sünbül Ağa 1644/Girit 1645, Çanakkale ablukası, Hezarpare Ahmed Paşa, 8/18 Ağustos 1648, Kösem, Ayasofya vaftizhanesi/I. Mustafa türbesi) |
 | 2026-12-14 | Shorts | Ağlayan Çocuk tablosu laneti (1985 Rotherham yangını, The Sun 4 Eylül 1985, Cadılar Bayramı tablo yakma, Bruno Amadio/Bragolin) |
 
+| 2026-12-15 | Shorts | Topkapı Hançeri (1747 I. Mahmud'un Nadir Şah'a hediyesi, üç zümrüt ve saat, Nadir Şah'ın öldürülmesi, elçiliğin dönüşü, Hazine Dairesi) |
+| 2026-12-15 | Shorts | Hattuşa/Boğazköy sfenksi (1907 kazı, 1915-17 Berlin'e onarım, 1924 İstanbul'a dönen sfenks, Pergamon Müzesi, 2011 iade, Boğazköy Müzesi) |
+| 2026-12-15 | Shorts | Vaka-i Hayriye (II. Mahmud, Eşkinci birliği, Haziran 1826 Et Meydanı isyanı, kışlaların topa tutulması, 17 Haziran 1826 ocağın kaldırılması) |
+| 2026-12-15 | Shorts | Hürrem Sultan'ın bilinmeyen gerçek adı (Rohatin rivayeti, Kırım akıncıları, Roksolana, azat ve nikâh, 1558, Süleymaniye türbesi) |
+
 ## Konu havuzu (fikir)

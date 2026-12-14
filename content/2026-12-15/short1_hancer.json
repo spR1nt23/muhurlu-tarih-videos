@@ -1,0 +1,11 @@
+{"format":"short","seed":431,"scenes":[
+{"motif":"question","heading":"GERİ DÖNEN HEDİYE","lines":["Bir padişahın hediyesi neden yarı yoldan geri döndü?"]},
+{"motif":"year","params":{"year":"1747"},"lines":[{"say":"Bin yedi yüz kırk yedide Sultan Birinci Mahmud, İran şahına göz kamaştırıcı bir hançer yolladı.","show":"1747'de Sultan I. Mahmud, İran şahına göz kamaştırıcı bir hançer yolladı."}]},
+{"motif":"seal","lines":["Kabzasında üç iri zümrüt vardı."]},
+{"motif":"hourglass","heading":"İPUCU","lines":["Kabzanın tepesindeki kapağın altında küçük bir saat saklıydı."]},
+{"motif":"map","params":{"x":0.7},"lines":["Elçiler İran sınırına yaklaşırken korkunç bir haber geldi."]},
+{"motif":"ruins","heading":"CEVAP","lines":["Hediyenin sahibi Nadir Şah, kendi adamlarınca öldürülmüştü."]},
+{"motif":"pillars","lines":["Elçilik İstanbul'a döndü, hançer saray hazinesinde kaldı."]},
+{"motif":"stars","lines":["Bugün Topkapı Sarayı'nda sergileniyor. Adı da Topkapı Hançeri."]},
+{"motif":"question","lines":["Sence bu hançer o şaha gitseydi bugün nerede olurdu?"]}
+]}

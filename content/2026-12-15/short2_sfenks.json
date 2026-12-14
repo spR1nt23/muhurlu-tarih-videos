@@ -1,0 +1,11 @@
+{"format":"short","seed":432,"scenes":[
+{"motif":"question","heading":"KAYIP SFENKS","lines":["Hattuşa'nın sfenksi neden doksan yılı aşkın yabancı bir müzede kaldı?"]},
+{"motif":"pillars","lines":["Hitit başkentinin bir kapısını iki taş sfenks bekliyordu."]},
+{"motif":"year","params":{"year":"1907"},"lines":[{"say":"Bin dokuz yüz yedide kazılarda gün yüzüne çıktılar.","show":"1907'de kazılarda gün yüzüne çıktılar."}]},
+{"motif":"map","params":{"x":0.35},"lines":["Birinci Dünya Savaşı yıllarında onarım için Berlin'e gönderildiler."]},
+{"motif":"document","heading":"İPUCU","lines":[{"say":"Biri bin dokuz yüz yirmi dörtte İstanbul'a döndü. Diğeri ise Berlin'deki Bergama Müzesi'nde sergilendi.","show":"Biri 1924'te İstanbul'a döndü. Diğeri ise Berlin'deki Bergama Müzesi'nde sergilendi."}]},
+{"motif":"seal","lines":["Türkiye yıllarca iadesini istedi."]},
+{"motif":"year","params":{"year":"2011"},"heading":"CEVAP","lines":[{"say":"İki bin on birde iki ülke anlaştı ve sfenks yurduna döndü.","show":"2011'de iki ülke anlaştı ve sfenks yurduna döndü."}]},
+{"motif":"ruins","lines":["İki kardeş sfenks artık Hattuşa'nın yanındaki Boğazköy Müzesi'nde yan yana."]},
+{"motif":"question","lines":["Sence yurt dışındaki hangi eserimiz geri dönmeli?"]}
+]}

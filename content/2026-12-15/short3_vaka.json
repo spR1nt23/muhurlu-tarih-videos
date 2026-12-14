@@ -1,0 +1,11 @@
+{"format":"short","seed":433,"scenes":[
+{"motif":"question","heading":"HAYIRLI OLAY?","lines":["Bir padişah kendi ordusunu neden toplarla yok etti?"]},
+{"motif":"pillars","lines":["Yeniçeriler bir zamanlar Osmanlı'nın en korkulan askerleriydi."]},
+{"motif":"ruins","lines":["Ama zamanla isyan çıkaran, padişah deviren bir güce dönüştüler."]},
+{"motif":"document","heading":"İPUCU","lines":["Sultan İkinci Mahmud, Eşkinci adlı yeni bir birlik kurdu."]},
+{"motif":"year","params":{"year":"1826"},"lines":[{"say":"Haziran bin sekiz yüz yirmi altıda yeniçeriler kazanlarını Et Meydanı'na çıkarıp ayaklandı.","show":"Haziran 1826'da yeniçeriler kazanlarını Et Meydanı'na çıkarıp ayaklandı."}]},
+{"motif":"seal","lines":["Bu kez padişah hazırlıklıydı. Kışlalar top ateşine tutuldu."]},
+{"motif":"hourglass","heading":"CEVAP","lines":[{"say":"On yedi Haziran'da ocak tamamen kaldırıldı. Binlerce yeniçeri öldü.","show":"17 Haziran'da ocak tamamen kaldırıldı. Binlerce yeniçeri öldü."}]},
+{"motif":"stars","lines":["Saray buna Vaka-i Hayriye, yani hayırlı olay adını verdi."]},
+{"motif":"question","lines":["Sence bu gerçekten hayırlı bir olay mıydı?"]}
+]}
