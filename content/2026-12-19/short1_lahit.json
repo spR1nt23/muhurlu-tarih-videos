@@ -1,0 +1,12 @@
+{"format":"short","seed":431,"scenes":[
+{"motif":"question","heading":"İSKENDER LAHDİ","lines":["Adı İskender Lahdi. Ama içinde İskender hiç yatmadı."]},
+{"motif":"year","params":{"year":"1887"},"lines":[{"say":"Bin sekiz yüz seksen yedide Sayda'da bir tarlada kuyu açılır.","show":"1887'de Sayda'da bir tarlada kuyu açılır."}]},
+{"motif":"ruins","lines":["Aşağıda, taşa oyulmuş kral mezarları çıkar."]},
+{"motif":"pillars","heading":"OSMAN HAMDİ","lines":["Kazıyı Osman Hamdi Bey yönetir, lahitler İstanbul'a taşınır."]},
+{"motif":"seal","lines":["En görkemlisinde, savaşan ve aslan avlayan İskender kabartmaları var."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Ama İskender Babil'de öldü, cesedi Mısır'a götürüldü."]},
+{"motif":"map","params":{"x":0.62},"lines":["Peki bu lahit, Sayda'da kime aitti?"]},
+{"motif":"stars","heading":"CEVAP","lines":["En güçlü aday, İskender'in Sayda'ya kral yaptığı Abdalonymos."]},
+{"motif":"document","lines":["Lahit öyle büyüleyiciydi ki, İstanbul Arkeoloji Müzesi'nin binası onun için yapıldı."]},
+{"motif":"question","lines":["Sence lahde neden İskender'in adı verildi?"]}
+]}

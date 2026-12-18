@@ -1,0 +1,45 @@
+{"format":"long","seed":434,"intro":false,"title_card":"Yıldırım Bayezid'in 5 Sırrı","scenes":[
+{"motif":"seal","heading":"ESİR DÜŞEN PADİŞAH","lines":[
+ "Bir Osmanlı padişahı savaş meydanında esir düştü ve bir daha tahtına dönemedi.",
+ "Avrupa'da yüzyıllarca, onu demir bir kafeste taşındığı anlatıldı.",
+ "Peki bu kafes gerçekten var mıydı?",
+ "Bu videoda Yıldırım Bayezid'in beş sırrını açıyoruz. En büyük cevap en sonda."]},
+{"motif":"year","params":{"year":"1396"},"heading":"1. SIR: YILDIRIM LAKABI","lines":[
+ "Bayezid'e Yıldırım dendi, çünkü ordusu bir cepheden ötekine şaşırtıcı bir hızla ulaşıyordu.",
+ {"say":"Bin üç yüz doksan altıda Niğbolu'da, Avrupa'nın büyük haçlı ordusunu yendi.","show":"1396'da Niğbolu'da, Avrupa'nın büyük haçlı ordusunu yendi."},
+ "İstanbul'u yıllarca kuşattı, Boğaz'ın Anadolu yakasına Anadolu Hisarı'nı yaptırdı.",
+ "Bizans düşmek üzereydi.",
+ "Ama doğudan, kimsenin durduramadığı bir fatih geliyordu: Timur."]},
+{"motif":"map","params":{"x":0.55},"heading":"2. SIR: ANKARA'DAKİ İHANET","lines":[
+ {"say":"Bin dört yüz iki yazında iki ordu Ankara yakınlarında karşılaştı.","show":"1402 yazında iki ordu Ankara yakınlarında karşılaştı."},
+ "Savaşın ortasında Bayezid'in saflarındaki Kara Tatarlar ve Anadolu beyliklerinden gelen askerler taraf değiştirdi.",
+ "Çoğu, eski beylerini Timur'un ordusunda görünce onların yanına geçti.",
+ "Sırp kuvvetleri ve yeniçeriler sona kadar dayandı.",
+ "Oğulları dağıldı, Bayezid ise kaçarken yakalandı. Oğlu Musa da esirler arasındaydı."]},
+{"motif":"question","heading":"3. SIR: DEMİR KAFES","lines":[
+ "Avrupa'da yaygınlaşan anlatıya göre Timur, Bayezid'i demir bir kafese kapattı ve yanında gezdirdi.",
+ "Bu sahne yüzyıllar boyunca resimlere ve oyunlara konu oldu.",
+ "Ama ilk dönem kaynakların bir kısmı kafesten hiç söz etmez; zincirlerden bahseder.",
+ "Bazı Osmanlı kroniklerinde de kafes kelimesi geçer.",
+ "Birçok tarihçiye göre bu, kaçmasın diye parmaklıklarla çevrili bir taht-ı revandı.",
+ "Yani kafes belki vardı, ama efsanedeki gibi değil."]},
+{"motif":"pillars","heading":"4. SIR: KAYBOLAN ŞEHZADE","lines":[
+ "Esaret hikâyelerinin en acısı, Sırp asıllı eşi Olivera Despina üzerinedir.",
+ "Rivayete göre Timur, Bayezid'in gözü önünde onu sofrasında hizmet ettirdi.",
+ "Bu anlatı da tartışmalıdır ve sonraki yazarlarca büyütülmüştür.",
+ "Asıl gizem ise şehzade Mustafa'dır. Ankara'dan sonra izi kayboldu.",
+ "Yıllar sonra Mustafa olduğunu söyleyen biri ortaya çıktı ve tahtı istedi.",
+ "Osmanlı kroniklerinde ona Düzmece Mustafa dendi. Gerçekten şehzade miydi, bugün bile tartışılır."]},
+{"motif":"hourglass","heading":"5. SIR: İKİ MEZAR","lines":[
+ {"say":"Bayezid bin dört yüz üç Martında, Akşehir'de esir olarak öldü.","show":"Bayezid Mart 1403'te, Akşehir'de esir olarak öldü."},
+ "Kaynakların çoğu hastalıktan söz eder.",
+ "Ama yüzüğündeki zehri içerek canına kıydığı da anlatıldı. Bu iddia hiçbir zaman kanıtlanamadı.",
+ "Cenazesi önce Akşehir'de toprağa verildi.",
+ "Timur, oğlu Musa'yı babasının naaşıyla birlikte serbest bıraktı.",
+ "Bayezid sonunda Bursa'ya, yaptırdığı külliyenin yanındaki türbeye taşındı."]},
+{"motif":"stars","heading":"CEVAP","lines":[
+ "Ankara yenilgisinden sonra oğulları birbirine düştü ve on bir yıl süren Fetret Devri başladı.",
+ "Devlet neredeyse dağılıyordu, ama Çelebi Mehmed birliği yeniden kurdu.",
+ "Demir kafes ise büyük ihtimalle bir efsaneydi; asıl kafes, Bayezid'in kaybettiği taht oldu.",
+ "Sence Bayezid, Timur'la savaşmak yerine barış yapmalı mıydı? Yorumlara yaz."]}
+]}

@@ -125,5 +125,9 @@
 | 2026-12-15 | Shorts | Hattuşa/Boğazköy sfenksi (1907 kazı, 1915-17 Berlin'e onarım, 1924 İstanbul'a dönen sfenks, Pergamon Müzesi, 2011 iade, Boğazköy Müzesi) |
 | 2026-12-15 | Shorts | Vaka-i Hayriye (II. Mahmud, Eşkinci birliği, Haziran 1826 Et Meydanı isyanı, kışlaların topa tutulması, 17 Haziran 1826 ocağın kaldırılması) |
 | 2026-12-15 | Shorts | Hürrem Sultan'ın bilinmeyen gerçek adı (Rohatin rivayeti, Kırım akıncıları, Roksolana, azat ve nikâh, 1558, Süleymaniye türbesi) |
+| 2026-12-19 | Shorts | İskender Lahdi kimin? (1887 Sayda kral nekropolü, Osman Hamdi Bey, Abdalonymos, İstanbul Arkeoloji Müzesi ana binası) |
+| 2026-12-19 | Shorts | Çandarlı Halil Paşa'nın idamı (1453 fetih sonrası tutuklama, ilk idam edilen sadrazam, Bizans rüşveti söylentisi, Zağanos Paşa rekabeti, İznik) |
+| 2026-12-19 | Uzun | Yıldırım Bayezid'in 5 sırrı (Yıldırım lakabı, 1396 Niğbolu, Anadolu Hisarı, 1402 Ankara'da Kara Tatarlar/beylik askerleri, demir kafes efsanesi/taht-ı revan, Olivera Despina, Düzmece Mustafa, Mart 1403 Akşehir ölümü, zehir iddiası, Musa Çelebi, Bursa türbesi, Fetret Devri) |
+| 2026-12-19 | Shorts | I. Alaeddin Keykubad'ın zehirlenmesi (1237 Kayseri bayram ziyafeti, II. Gıyaseddin Keyhüsrev iddiası, veliaht kardeşler, Konya Alaeddin Tepesi) |
 
 ## Konu havuzu (fikir)

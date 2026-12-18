@@ -1,0 +1,12 @@
+{"format":"short","seed":433,"scenes":[
+{"motif":"question","heading":"ZEHİRLİ ZİYAFET","lines":["Selçuklu'nun en güçlü sultanı, kendi ziyafetinden sağ çıkamadı."]},
+{"motif":"seal","lines":["Birinci Alaeddin Keykubad. Alanya'yı fetheden, Kubadabad'ı yaptıran sultan."]},
+{"motif":"year","params":{"year":"1237"},"lines":[{"say":"Bin iki yüz otuz yedi, Kayseri. Bayramda elçilere sofra kurulur.","show":"1237, Kayseri. Bayramda elçilere sofra kurulur."}]},
+{"motif":"forest","lines":["Sultan yemekten sonra fenalaşır."]},
+{"motif":"hourglass","lines":["Ertesi gün ölür. Henüz kırklı yaşlarındadır."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Ölümünün hemen ardından taht, veliaht seçilmeyen oğluna geçer."]},
+{"motif":"document","lines":["Veliaht kardeşleri ve anneleri kısa süre sonra ortadan kaldırılır."]},
+{"motif":"stars","heading":"CEVAP","lines":["Rivayet, zehri oğlu İkinci Gıyaseddin Keyhüsrev'e bağlar."]},
+{"motif":"pillars","lines":["Ama bu kesin değil, sadece bir iddia."]},
+{"motif":"question","lines":["Sence zehri kim koydu?"]}
+]}

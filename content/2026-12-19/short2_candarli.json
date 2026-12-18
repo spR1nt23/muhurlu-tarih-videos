@@ -1,0 +1,70 @@
+{
+"format": "short",
+"seed": 432,
+"scenes": [
+{
+"motif": "question",
+"heading": "İLK İDAM",
+"lines": [
+"İstanbul fethedildi. Birkaç hafta sonra sadrazam idam edildi."
+]
+},
+{
+"motif": "seal",
+"lines": [
+"Adı Çandarlı Halil Paşa. Osmanlı'da idam edilen ilk sadrazam."
+]
+},
+{
+"motif": "parchment",
+"heading": "İPUCU 1",
+"lines": [
+"Kuşatma boyunca Halil Paşa savaşa karşı çıktı, barış istedi."
+]
+},
+{
+"motif": "document",
+"heading": "İPUCU 2",
+"lines": [
+"Orduda, Bizans'tan rüşvet aldığı söylentisi dolaşıyordu."
+]
+},
+{
+"motif": "year",
+"params": {
+"year": "1453"
+},
+"lines": [
+{
+"say": "Bin dört yüz elli üç. Fetihten hemen sonra görevden alınıp tutuklandı.",
+"show": "1453. Fetihten hemen sonra görevden alınıp tutuklandı."
+}
+]
+},
+{
+"motif": "hourglass",
+"lines": [
+"Birkaç hafta sonra idam edildi, cesedi İznik'e gömüldü."
+]
+},
+{
+"motif": "stars",
+"heading": "CEVAP",
+"lines": [
+"Rüşvet hiç kanıtlanmadı. Birçok tarihçiye göre asıl mesele, genç padişahla güç kavgasıydı."
+]
+},
+{
+"motif": "mountains",
+"lines": [
+"Rakibi Zağanos Paşa'ydı. Fatih artık kimsenin gölgesinde kalmak istemiyordu."
+]
+},
+{
+"motif": "question",
+"lines": [
+"Sence Halil Paşa hain miydi, kurban mı?"
+]
+}
+]
+}
