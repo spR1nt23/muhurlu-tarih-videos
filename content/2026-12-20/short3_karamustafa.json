@@ -1,0 +1,11 @@
+{"format":"short","seed":443,"scenes":[
+{"motif":"question","heading":"KAYIP KAFATASI","lines":["Bir Osmanlı sadrazamının kafatası Viyana'da sergilendi."]},
+{"motif":"year","params":{"year":"1683"},"lines":[{"say":"Bin altı yüz seksen üç. Kara Mustafa Paşa Viyana önünde yenilir.","show":"1683. Kara Mustafa Paşa Viyana önünde yenilir."}]},
+{"motif":"seal","lines":["Belgrad'da, padişahın emriyle ipek kordonla boğulur."]},
+{"motif":"ruins","lines":["Beş yıl sonra Avusturyalılar Belgrad'ı alır, mezarlar açılır."]},
+{"motif":"pillars","heading":"VİYANA","lines":["Bir kafatası Viyana'ya gider, müzede camekâna konur."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Ama Türk geleneğine göre paşanın başı Edirne'de gömülü."]},
+{"motif":"stars","heading":"CEVAP","lines":["Viyana'daki kafatasının onun olduğu hiç kanıtlanmadı."]},
+{"motif":"hourglass","lines":["Sonunda depoya kaldırıldı, sessizce toprağa verildi."]},
+{"motif":"question","lines":["Sence o kafatası onun muydu?"]}
+]}

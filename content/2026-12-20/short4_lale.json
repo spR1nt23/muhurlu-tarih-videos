@@ -1,0 +1,12 @@
+{"format":"short","seed":444,"scenes":[
+{"motif":"question","heading":"TERS LALE","lines":["Mimar Sinan, ustalık eserine neden ters bir lale işledi?"]},
+{"motif":"pillars","heading":"SELİMİYE","lines":["Edirne, Selimiye Camii. İkinci Selim için yapıldı."]},
+{"motif":"document","lines":["Müezzin mahfilinin mermer ayağında küçük bir lale var."]},
+{"motif":"seal","lines":["Ama bu lale, baş aşağı oyulmuş."]},
+{"motif":"forest","lines":["Rivayete göre caminin yerinde bir lale bahçesi vardı."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Bahçenin sahibi çok inatçıydı, yerini bir türlü vermek istemedi."]},
+{"motif":"map","params":{"x":0.35},"lines":["Sonunda tek şart koştu: camiye bir lale işlensin."]},
+{"motif":"stars","heading":"CEVAP","lines":["Sinan laleyi koydu, ama ters. İnatçı sahibine bir gönderme."]},
+{"motif":"hourglass","lines":["Bu bir rivayet. Kesin belge yok, başka hikâyeler de anlatılır."]},
+{"motif":"question","lines":["Sen Selimiye'de ters laleyi gördün mü?"]}
+]}

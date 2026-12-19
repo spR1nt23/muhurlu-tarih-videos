@@ -1,0 +1,12 @@
+{"format":"short","seed":442,"scenes":[
+{"motif":"question","heading":"KİLİTLİ TÜRBE","lines":["Kapısı kilitli bir türbe. Ama etrafında duvar yok!"]},
+{"motif":"map","params":{"x":0.5},"lines":["Burası Akşehir. Nasreddin Hoca'nın türbesi."]},
+{"motif":"year","params":{"year":"1284"},"lines":[{"say":"Kültür Bakanlığı'na göre Hoca bin iki yüz seksen dörtte burada öldü.","show":"Kültür Bakanlığı'na göre Hoca 1284'te burada öldü."}]},
+{"motif":"document","lines":["Mezarın önünde koca bir kapı, kapıda kocaman bir asma kilit."]},
+{"motif":"ruins","lines":["Ama kapının iki yanı bomboş. İsteyen yandan girer."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Halk arasında 'Nasreddin Hoca'nın türbesi gibi' diye bir söz bile var."]},
+{"motif":"hourglass","lines":["Açık, derme çatma yerler için söylenir."]},
+{"motif":"stars","heading":"CEVAP","lines":["Bu kilit, Hoca'nın son şakası olarak anlatılır."]},
+{"motif":"seal","lines":["Ama dikkat: Sivrihisar da Hoca'nın gerçek mezarı için iddialı."]},
+{"motif":"question","lines":["Sence en komik fıkrası hangisi?"]}
+]}

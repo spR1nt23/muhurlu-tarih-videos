@@ -129,5 +129,9 @@
 | 2026-12-19 | Shorts | Çandarlı Halil Paşa'nın idamı (1453 fetih sonrası tutuklama, ilk idam edilen sadrazam, Bizans rüşveti söylentisi, Zağanos Paşa rekabeti, İznik) |
 | 2026-12-19 | Uzun | Yıldırım Bayezid'in 5 sırrı (Yıldırım lakabı, 1396 Niğbolu, Anadolu Hisarı, 1402 Ankara'da Kara Tatarlar/beylik askerleri, demir kafes efsanesi/taht-ı revan, Olivera Despina, Düzmece Mustafa, Mart 1403 Akşehir ölümü, zehir iddiası, Musa Çelebi, Bursa türbesi, Fetret Devri) |
 | 2026-12-19 | Shorts | I. Alaeddin Keykubad'ın zehirlenmesi (1237 Kayseri bayram ziyafeti, II. Gıyaseddin Keyhüsrev iddiası, veliaht kardeşler, Konya Alaeddin Tepesi) |
+| 2026-12-20 | Shorts | Sultanahmet Camii'nin 6 minaresi (1609 I. Ahmed, Sedefkâr Mehmed Ağa, altın/altı efsanesi, Mescid-i Haram yedinci minare rivayeti) |
+| 2026-12-20 | Shorts | Nasreddin Hoca'nın kilitli türbesi (Akşehir, asma kilit/duvarsız kapı, 1284, "Nasreddin Hoca'nın türbesi gibi", Sivrihisar iddiası) |
+| 2026-12-20 | Shorts | Kara Mustafa Paşa'nın kafatası (1683 Viyana, 25 Aralık 1683 Belgrad, 1688 Kollonitsch, Viyana şehir müzesi, Edirne geleneği, 2000'lerde defin) |
+| 2026-12-20 | Shorts | Selimiye'nin ters lalesi (Edirne, müezzin mahfili mermer ayağı, inatçı bahçe sahibi rivayeti, torun Fatma anlatısı) |
 
 ## Konu havuzu (fikir)

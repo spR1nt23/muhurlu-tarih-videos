@@ -1,0 +1,12 @@
+{"format":"short","seed":441,"scenes":[
+{"motif":"question","heading":"ALTI MİNARE","lines":["Bir padişah altın istedi, mimar altı minare mi yaptı?"]},
+{"motif":"pillars","heading":"SULTANAHMET","lines":["İstanbul'un altı minareli camisi: Sultanahmet."]},
+{"motif":"year","params":{"year":"1609"},"lines":[{"say":"Bin altı yüz dokuzda genç Birinci Ahmed inşaatı başlatır.","show":"1609'da genç I. Ahmed inşaatı başlatır."}]},
+{"motif":"document","lines":["Mimar, Sedefkâr Mehmed Ağa."]},
+{"motif":"seal","lines":["Rivayete göre sultan altın minareler ister."]},
+{"motif":"parchment","heading":"İPUCU","lines":["Mimar 'altın' yerine 'altı' duyar, bütçe de kurtulur."]},
+{"motif":"map","params":{"x":0.7},"lines":["Ama o gün altı minare, sadece Mekke'deki Mescid-i Haram'daydı."]},
+{"motif":"ruins","lines":["Tepki büyüktür. Rivayete göre sultan Mekke'ye yedinci minareyi yaptırır."]},
+{"motif":"stars","heading":"CEVAP","lines":["Altın hikâyesini doğrulayan bir belge yok. Bu bir efsane."]},
+{"motif":"question","lines":["Sence altı minare bilerek mi yapıldı?"]}
+]}
