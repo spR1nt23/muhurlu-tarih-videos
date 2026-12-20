@@ -133,5 +133,9 @@
 | 2026-12-20 | Shorts | Nasreddin Hoca'nın kilitli türbesi (Akşehir, asma kilit/duvarsız kapı, 1284, "Nasreddin Hoca'nın türbesi gibi", Sivrihisar iddiası) |
 | 2026-12-20 | Shorts | Kara Mustafa Paşa'nın kafatası (1683 Viyana, 25 Aralık 1683 Belgrad, 1688 Kollonitsch, Viyana şehir müzesi, Edirne geleneği, 2000'lerde defin) |
 | 2026-12-20 | Shorts | Selimiye'nin ters lalesi (Edirne, müezzin mahfili mermer ayağı, inatçı bahçe sahibi rivayeti, torun Fatma anlatısı) |
+| 2026-12-21 | Shorts | II. Selim'in ölümünün gizlenmesi (Aralık 1574, Topkapı'da yeni hamamda kayma anlatısı, ateş, Nurbanu, Manisa'daki Murad, buz rivayeti, Ayasofya türbesi) |
+| 2026-12-21 | Shorts | Matiate / Midyat yeraltı şehri (2020 restorasyon, mağara-tünel, MS 2-3. yy buluntular, Gani Tarkan 1900 yıl, 70 bin tahmini, ilk Hristiyan sığınağı) |
+| 2026-12-21 | Uzun | Mihrimah Sultan'ın 5 sırrı (Mihr-ü Mah adı, 1539 Rüstem Paşa, cüzzam/bit rivayeti kehle-i ikbal, Lehistan mektupları, 1558 sonrası güç, 1564 gemi ve Malta, Üsküdar 1540'lar/Edirnekapı 1560'lar, güneş-ay efsanesi, Sinan aşkı efsanesi, 25 Ocak 1578 Eski Saray, Kanuni türbesi) |
+| 2026-12-21 | Shorts | Kubadabad Sarayı (I. Alaeddin Keykubad, Sadeddin Köpek, Beyşehir Gölü, 1949 Zeki Oral, yıldız çiniler, Karatay Müzesi) |
 
 ## Konu havuzu (fikir)

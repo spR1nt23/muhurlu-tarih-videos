@@ -1,0 +1,9 @@
+{"format":"short","seed":442,"scenes":[
+{"motif":"question","heading":"KAYIP ŞEHİR","lines":["Bir ilçenin evlerinin altında, kimsenin bilmediği koca bir şehir vardı."]},
+{"motif":"year","params":{"year":"2020"},"lines":[{"say":"İki bin yirmi. Mardin Midyat'ta eski evler restore ediliyordu.","show":"2020. Mardin Midyat'ta eski evler restore ediliyordu."}]},
+{"motif":"ruins","heading":"İPUCU 1","lines":["İşçiler bir mağara buldu. Mağara tünellere, tüneller yeni odalara açıldı."]},
+{"motif":"parchment","heading":"İPUCU 2","lines":["Kazıda, milattan sonra ikinci ve üçüncü yüzyıla ait buluntular çıktı."]},
+{"motif":"stars","heading":"CEVAP","lines":[{"say":"Şehrin adı Matiate. Kazı başkanına göre bin dokuz yüz yıldır kesintisiz kullanılıyor.","show":"Şehrin adı Matiate. Kazı başkanına göre 1900 yıldır kesintisiz kullanılıyor."}]},
+{"motif":"mountains","lines":[{"say":"Tahminlere göre burada yetmiş bin kişi yaşamış olabilir. İlk Hristiyanların sığınağı olduğu düşünülüyor.","show":"Tahminlere göre burada 70.000 kişi yaşamış olabilir. İlk Hristiyanların sığınağı olduğu düşünülüyor."}]},
+{"motif":"question","lines":["Sence bu insanlar kimden saklanıyordu?"]}
+]}

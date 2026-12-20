@@ -1,0 +1,10 @@
+{"format":"short","seed":443,"scenes":[
+{"motif":"question","heading":"KAYIP SARAY","lines":["Bir Selçuklu sultanının sarayının adı kitaplarda vardı. Ama yeri bilinmiyordu."]},
+{"motif":"seal","lines":["Sarayın adı Kubadabad. Sahibi, Sultan Birinci Alaeddin Keykubad."]},
+{"motif":"parchment","heading":"İPUCU 1","lines":["Sultan, bu sarayı veziri Sadeddin Köpek'e yaptırdı."]},
+{"motif":"sea","heading":"İPUCU 2","lines":["Saray, Konya'nın batısında, büyük bir gölün kıyısındaydı."]},
+{"motif":"year","params":{"year":"1949"},"lines":[{"say":"Bin dokuz yüz kırk dokuz. Konya Müzesi Müdürü Zeki Oral, yazılı belgelerin izini sürdü.","show":"1949. Konya Müzesi Müdürü Zeki Oral, yazılı belgelerin izini sürdü."}]},
+{"motif":"stars","heading":"CEVAP","lines":["Ve sarayı Beyşehir Gölü'nün kıyısında buldu."]},
+{"motif":"pillars","lines":["Duvarlardan yıldız biçimli çiniler çıktı: sfenksler, ejderhalar, çift başlı kartallar."]},
+{"motif":"question","lines":["Sence bu saray neden unutuldu?"]}
+]}

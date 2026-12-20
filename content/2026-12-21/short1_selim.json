@@ -1,0 +1,11 @@
+{"format":"short","seed":441,"scenes":[
+{"motif":"question","heading":"SAKLANAN ÖLÜM","lines":["Padişah öldü. Ama saray, ölümü günlerce kimseye söylemedi."]},
+{"motif":"seal","lines":["Ölen, Kanuni'nin oğlu İkinci Selim'di."]},
+{"motif":"year","params":{"year":"1574"},"heading":"İPUCU 1","lines":[{"say":"Bin beş yüz yetmiş dört, Aralık. Anlatılara göre Topkapı'daki yeni hamamda ıslak zeminde kaydı.","show":"Aralık 1574. Anlatılara göre Topkapı'daki yeni hamamda ıslak zeminde kaydı."}]},
+{"motif":"hourglass","lines":["Ardından ateşlendi ve birkaç gün içinde öldü."]},
+{"motif":"map","params":{"x":0.3},"heading":"İPUCU 2","lines":["Veliaht oğlu Murad ise çok uzakta, Manisa'daydı."]},
+{"motif":"document","lines":["Eşi Nurbanu Sultan ölümü gizledi ve oğluna gizlice haber yolladı."]},
+{"motif":"stars","heading":"CEVAP","lines":["Çünkü boş taht, yeniçeri isyanı ve kardeşler arası taht kavgası demekti."]},
+{"motif":"pillars","lines":["Murad gelip tahta çıkınca ölüm duyuruldu. Selim, Ayasofya'nın yanındaki türbeye gömüldü."]},
+{"motif":"question","lines":["Sence Nurbanu doğru olanı mı yaptı?"]}
+]}
