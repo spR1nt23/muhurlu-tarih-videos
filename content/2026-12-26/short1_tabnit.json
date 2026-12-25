@@ -1,0 +1,8 @@
+{"format":"short","seed":451,"scenes":[
+{"motif":"seal","heading":"LANETLİ LAHİT","lines":["İstanbul'da bir lahit var. Üzerinde şu yazıyor: Sakın beni açma!"]},
+{"motif":"year","params":{"year":"1887"},"lines":[{"say":"Bin sekiz yüz seksen yedi. Osman Hamdi Bey, Sayda'da bir kral mezarlığını kazıyordu.","show":"1887. Osman Hamdi Bey, Sayda'da bir kral mezarlığını kazıyordu."}]},
+{"motif":"document","heading":"İPUCU 1","lines":["Lahitteki yazı, Sayda Kralı Tabnit'e aitti. Açanı lanetliyor, içinde altın olmadığını söylüyordu."]},
+{"motif":"sea","heading":"İPUCU 2","lines":["Yine de açıldı. Anlatılana göre ceset, tuhaf bir sıvının içinde bozulmadan duruyordu.","İşçiler sıvıyı döktü. Ve ceset çürümeye başladı."]},
+{"motif":"pillars","heading":"CEVAP","lines":["Asıl sır ise kapaktaki hiyerogliflerdeydi: Lahit krala ait değildi!","Mısırlı bir komutan için yapılmıştı. Yani açma diyen kral, başkasının lahdinde yatıyordu."]},
+{"motif":"question","lines":["Sen olsan o lahdi açar mıydın?"]}
+]}

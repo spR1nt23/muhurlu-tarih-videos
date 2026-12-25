@@ -120,7 +120,7 @@ def caption_png(text, W, H, fmt, path, heading=None):
         hf = motifs.font('Cormorant.ttf', 92 if fmt == 'short' else 64, 700)
         hl = wrap(d, heading, hf, W * 0.86)
         for i, l in enumerate(hl):
-            d.text((W / 2, H * (0.2 if fmt == 'short' else 0.16) + i * 100), l, font=hf, fill=motifs.GOLD + (255,), anchor='mm')
+            d.text((W / 2, H * (0.2 if fmt == 'short' else 0.16) + i * 100), l, font=hf, fill=motifs.GOLD + (255,), anchor='mm', stroke_width=4, stroke_fill=(8, 6, 5, 255))
     img.save(path)
 
 
@@ -203,7 +203,7 @@ def main(spec_path, out_path):
             cap = os.path.join(work, f'cap{si:02d}_{li:02d}.png')
             caption_png(l.get('show', l['say']), W, H, fmt, cap, sc.get('heading') if li == 0 else None)
             o = os.path.join(work, f'seg{idx:03d}.mp4'); idx += 1
-            segment(bg, cap, W, H, t, lens[li], scene_len, o, fade_in=(li == 0), fade_out=(li == len(lines) - 1))
+            segment(bg, cap, W, H, t, lens[li], scene_len, o, fade_in=(li == 0 and si > 0), fade_out=(li == len(lines) - 1))
             segs.append(o)
             t += lens[li]
         print(f'scene {si + 1}/{len(spec["scenes"])} done ({scene_len:.1f}s)', flush=True)

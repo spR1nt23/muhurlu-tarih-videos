@@ -1,0 +1,125 @@
+{
+ "format": "long",
+ "seed": 454,
+ "intro": false,
+ "title_card": "Piri Reis Neden İdam Edildi?",
+ "scenes": [
+  {
+   "motif": "question",
+   "heading": "BİR DÂHİNİN İDAMI",
+   "lines": [
+    "Dünyanın en ünlü haritalarından birini çizdi. Sonra kendi padişahı onu idam ettirdi.",
+    "Üstelik arkasında kayıp bir harita ve yarım kalmış bir kuşatma bıraktı.",
+    "Piri Reis neden öldürüldü? Beş sırrı tek tek açıyoruz. Cevap en sonda."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "1. SIR: KAYIP HARİTA",
+   "lines": [
+    {
+     "say": "Bin dokuz yüz yirmi dokuz. Topkapı Sarayı müzeye dönüştürülürken bir parşömen bulundu.",
+     "show": "1929. Topkapı Sarayı müzeye dönüştürülürken bir parşömen bulundu."
+    },
+    {
+     "say": "Üzerindeki tarih bin beş yüz on üçtü. İmza ise Piri Reis'e aitti.",
+     "show": "Üzerindeki tarih 1513'tü. İmza ise Piri Reis'e aitti."
+    },
+    {
+     "say": "Piri Reis bu haritayı, bin beş yüz on yedide Mısır'da Yavuz Sultan Selim'e sunmuştu.",
+     "show": "Piri Reis bu haritayı, 1517'de Mısır'da Yavuz Sultan Selim'e sunmuştu."
+    },
+    "Haritada Afrika, Avrupa ve Güney Amerika kıyıları vardı.",
+    "Ama bu sadece bir parçaydı. Haritanın yaklaşık üçte ikisi kayıp.",
+    "Asya'yı gösterdiği düşünülen o büyük parça, bugüne kadar bulunamadı."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "2. SIR: KOLOMB'UN ADAMI",
+   "lines": [
+    "Peki Gelibolulu bir denizci, Amerika'yı nereden biliyordu?",
+    "Cevabı haritanın kendi notlarında: Amcası Kemal Reis'in İspanyol bir esiri vardı.",
+    "Bu esir, Kolomb'la üç kez o topraklara gittiğini söylemişti.",
+    "Haritayı çizmek için yirmi kadar eski haritayı bir araya getirmişti.",
+    "Piri Reis, kaynakları arasında Kolomb'un bir haritasını da sayar.",
+    "Kolomb'un o haritası bugün kayıp. İzi, Piri Reis'in çiziminde yaşıyor."
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "3. SIR: İBRAHİM PAŞA'NIN GEMİSİ",
+   "lines": [
+    {
+     "say": "Bin beş yüz yirmi dörtte Piri Reis, Mısır'a giden Pargalı İbrahim Paşa'nın gemisine kılavuz oldu.",
+     "show": "1524'te Piri Reis, Mısır'a giden Pargalı İbrahim Paşa'nın gemisine kılavuz oldu."
+    },
+    "Paşa, onun yolda sürekli bazı notlara baktığını fark etti.",
+    "Bu, Akdeniz'in limanlarını anlatan Kitab-ı Bahriye'nin taslağıydı.",
+    {
+     "say": "Paşa kitabı temize çekmesini istedi. Eser, bin beş yüz yirmi altıda Kanuni'ye sunuldu.",
+     "show": "Paşa kitabı temize çekmesini istedi. Eser, 1526'da Kanuni'ye sunuldu."
+    },
+    {
+     "say": "İki yıl sonra Piri Reis, padişaha ikinci bir dünya haritası daha verdi. Ondan da sadece bir parça kaldı.",
+     "show": "İki yıl sonra Piri Reis, padişaha ikinci bir dünya haritası daha verdi. Ondan da sadece bir parça kaldı."
+    },
+    "Yani Kanuni, bu adamın değerini çok iyi biliyordu. Öyleyse ne değişti?"
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": 0.7
+   },
+   "heading": "4. SIR: YARIM KALAN KUŞATMA",
+   "lines": [
+    {
+     "say": "Piri Reis, bin beş yüz kırk yedide Hint donanmasının başına geçti.",
+     "show": "Piri Reis, 1547'de Hint donanmasının başına geçti."
+    },
+    "Önce, Portekizlilere yanaşan Aden'i geri aldı ve bu zaferle ödüllendirildi.",
+    {
+     "say": "Bin beş yüz elli ikide otuz kadar gemiyle Süveyş'ten yola çıktı ve Maskat'ı Portekizlilerden aldı.",
+     "show": "1552'de 30 kadar gemiyle Süveyş'ten yola çıktı ve Maskat'ı Portekizlilerden aldı."
+    },
+    "Sonra asıl hedefe geldi: Hürmüz. Şehre girdi, ama kaleyi düşüremedi.",
+    "Kuşatmayı kaldırdı ve Basra'ya çekildi.",
+    "Portekiz donanmasının körfezi kapatmasından korkuyordu.",
+    "Ve kaderini belirleyen kararı verdi: Donanmayı Basra'da bırakıp üç kadırgayla geri döndü."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "5. SIR: ÖLÜM MEKTUPLARI",
+   "lines": [
+    "Basra Beylerbeyi Kubad Paşa, onun hakkında şikâyet mektupları gönderdi.",
+    "Suçlamalar ağırdı: Hürmüz'ü yağmalamak ve rüşvet alıp kuşatmayı kaldırmak.",
+    "Bir iddiaya göre asıl mesele, ganimetten Kubad Paşa'ya pay verilmemesiydi.",
+    "Üç kadırgadan biri yolda karaya oturdu. Piri Reis iki gemiyle Süveyş'e ulaştı.",
+    "Kahire'ye vardığında onu bir ferman bekliyordu."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "CEVAP",
+   "lines": [
+    {
+     "say": "Piri Reis, bin beş yüz elli üç sonunda ya da bin beş yüz elli dört başında, Kahire'de idam edildi.",
+     "show": "Piri Reis, 1553 sonunda ya da 1554 başında, Kahire'de idam edildi."
+    },
+    "Portekizli tarihçi Couto'ya göre sebep, padişahın emrine uymamasıydı.",
+    "Osmanlı kaynaklarında ise rüşvet ve yağma suçlaması öne çıkar. Ama bu suçlamaların doğruluğu kesin değil.",
+    "Kesin olan şu: Kaleyi alamadı, donanmasını geride bıraktı ve güçlü bir düşman kazandı.",
+    "Mallarına el konuldu. Haritası ise dört yüzyıla yakın bir süre sarayda unutuldu."
+   ]
+  },
+  {
+   "motif": "stars",
+   "lines": [
+    "Onu idam ettirenler bir kaptanı susturdu. Ama çizdiği harita bugün hâlâ konuşuyor.",
+    "Sence Piri Reis suçlu muydu, yoksa kurban mı? Yorumlara yaz."
+   ]
+  }
+ ]
+}

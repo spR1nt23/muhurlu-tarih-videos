@@ -137,5 +137,9 @@
 | 2026-12-21 | Shorts | Matiate / Midyat yeraltı şehri (2020 restorasyon, mağara-tünel, MS 2-3. yy buluntular, Gani Tarkan 1900 yıl, 70 bin tahmini, ilk Hristiyan sığınağı) |
 | 2026-12-21 | Uzun | Mihrimah Sultan'ın 5 sırrı (Mihr-ü Mah adı, 1539 Rüstem Paşa, cüzzam/bit rivayeti kehle-i ikbal, Lehistan mektupları, 1558 sonrası güç, 1564 gemi ve Malta, Üsküdar 1540'lar/Edirnekapı 1560'lar, güneş-ay efsanesi, Sinan aşkı efsanesi, 25 Ocak 1578 Eski Saray, Kanuni türbesi) |
 | 2026-12-21 | Shorts | Kubadabad Sarayı (I. Alaeddin Keykubad, Sadeddin Köpek, Beyşehir Gölü, 1949 Zeki Oral, yıldız çiniler, Karatay Müzesi) |
+| 2026-12-26 | Shorts | Tabnit Lahdi'nin laneti (1887 Sayda, Osman Hamdi Bey, Fenikece beddua, sıvı içindeki ceset, Mısırlı komutan Penptah) |
+| 2026-12-26 | Shorts | Sadeddin Köpek'in demir kafesteki cesedi (II. Gıyaseddin Keyhüsrev, sultan oğlu iddiası, Kubadabad'da öldürülme, 1238/1239) |
+| 2026-12-26 | Uzun | Piri Reis neden idam edildi? 5 sır (1513 haritası/1929 bulunuşu, kayıp parça, Kolomb'un İspanyol esiri, Kitab-ı Bahriye 1526, 1552 Maskat/Hürmüz, Basra'da bırakılan donanma, Kubad Paşa, Kahire 1553/1554) |
+| 2026-12-26 | Shorts | İznik Gölü'ndeki batık bazilika (2014 hava fotoğrafı, Aziz Neophytos, 740 depremi, 2025 Papa 14. Leo) |
 
 ## Konu havuzu (fikir)

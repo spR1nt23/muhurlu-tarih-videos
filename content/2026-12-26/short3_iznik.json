@@ -1,0 +1,9 @@
+{"format":"short","seed":453,"scenes":[
+{"motif":"sea","heading":"GÖLÜN ALTINDA","lines":["Bu gölün altında bin yıldan uzun süre koca bir kilise saklı kaldı. Peki neden battı?"]},
+{"motif":"map","params":{"x":0.3},"lines":["Yer, Bursa'daki İznik Gölü. Kıyıya uzaklığı sadece yirmi metre!"]},
+{"motif":"year","params":{"year":"2014"},"heading":"İPUCU 1","lines":[{"say":"İki bin on dört. Şehrin tarihi eserleri havadan fotoğraflanıyordu.","show":"2014. Şehrin tarihi eserleri havadan fotoğraflanıyordu."},"Bir karede, suyun altında dev bir yapının planı göründü."]},
+{"motif":"ruins","heading":"İPUCU 2","lines":[{"say":"Bu, yaklaşık bin altı yüz yıllık bir bazilikaydı. Aziz Neofitos için yapıldığı düşünülüyor.","show":"Bu, yaklaşık 1600 yıllık bir bazilikaydı. Aziz Neophytos için yapıldığı düşünülüyor."}]},
+{"motif":"hourglass","heading":"CEVAP","lines":[{"say":"Araştırmacılara göre yedi yüz kırk yılındaki büyük deprem onu yıktı, göl de üzerini örttü.","show":"Araştırmacılara göre 740'taki büyük deprem onu yıktı, göl de üzerini örttü."}]},
+{"motif":"stars","lines":[{"say":"Sonra göl çekildi. İki bin yirmi beşte Papa, bu kalıntıların başında dua etti.","show":"Sonra göl çekildi. 2025'te Papa, bu kalıntıların başında dua etti."}]},
+{"motif":"question","lines":["Sence göllerin altında başka neler saklı?"]}
+]}
