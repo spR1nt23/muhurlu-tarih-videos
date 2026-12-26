@@ -141,5 +141,9 @@
 | 2026-12-26 | Shorts | Sadeddin Köpek'in demir kafesteki cesedi (II. Gıyaseddin Keyhüsrev, sultan oğlu iddiası, Kubadabad'da öldürülme, 1238/1239) |
 | 2026-12-26 | Uzun | Piri Reis neden idam edildi? 5 sır (1513 haritası/1929 bulunuşu, kayıp parça, Kolomb'un İspanyol esiri, Kitab-ı Bahriye 1526, 1552 Maskat/Hürmüz, Basra'da bırakılan donanma, Kubad Paşa, Kahire 1553/1554) |
 | 2026-12-26 | Shorts | İznik Gölü'ndeki batık bazilika (2014 hava fotoğrafı, Aziz Neophytos, 740 depremi, 2025 Papa 14. Leo) |
+| 2026-12-27 | Shorts | Divriği Ulu Camii'ndeki namaz kılan insan gölgesi (batı kapısı, mayıs-eylül ikindi, ~4 m, 1228-29 Ahmed Şah, kasıt belgesi yok) |
+| 2026-12-27 | Shorts | Friedrich Barbarossa'nın kayıp kemikleri (10 Haziran 1190 Silifke/Göksu, Tarsus-Antakya-Sur, 1874 Alman seferi) |
+| 2026-12-27 | Shorts | Şeyh Bedreddin'in 37 yıl gömülmeyen kemikleri (Serez idamı, 1924 mübadele, Sultanahmet Camii, 1942 Topkapı deposu, 1961 II. Mahmud türbesi haziresi) |
+| 2026-12-27 | Shorts | Timur'un mezarı ve laneti (Haziran 1941 Gur-i Emir, Gerasimov, 22 Haziran saldırısı, 18 Aralık 1940 direktifi, 1942 yeniden defin) |
 
 ## Konu havuzu (fikir)

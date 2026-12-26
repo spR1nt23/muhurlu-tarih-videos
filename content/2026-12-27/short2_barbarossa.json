@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "seed": 462,
+ "scenes": [
+  {
+   "motif": "river",
+   "params": {
+    "crown": true
+   },
+   "heading": "KAYIP İMPARATOR",
+   "lines": [
+    {
+     "say": "Bir imparator Silifke'de boğuldu. Kemikleri sekiz yüz yıldır kayıp!",
+     "show": "Bir imparator Silifke'de boğuldu. Kemikleri 800 yıldır kayıp!"
+    }
+   ]
+  },
+  {
+   "motif": "crown",
+   "lines": [
+    {
+     "say": "Adı Fridrih Barbarossa'ydı. Haçlı ordusuyla Kudüs'e gidiyordu.",
+     "show": "Adı Friedrich Barbarossa'ydı. Haçlı ordusuyla Kudüs'e gidiyordu."
+    }
+   ]
+  },
+  {
+   "motif": "river",
+   "lines": [
+    {
+     "say": "Bin yüz doksan yılının haziranında, Göksu Nehri'nde can verdi.",
+     "show": "1190 yılının haziranında, Göksu Nehri'nde can verdi."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "İPUCU 1",
+   "lines": [
+    "Ordusu onu Kudüs'e gömmek istedi. Ama yol çok uzundu."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İPUCU 2",
+   "lines": [
+    "Anlatılana göre bedeni bölündü. İç organları Tarsus'a, eti Antakya'ya gömüldü."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "CEVAP",
+   "lines": [
+    "Kemikleri ise Lübnan'daki Sur kentine götürüldü. İz orada bitiyor."
+   ]
+  },
+  {
+   "motif": "document",
+   "lines": [
+    {
+     "say": "Bin sekiz yüz yetmiş dörtte Almanlar onu aramaya gitti. Kemik bulamadılar!",
+     "show": "1874'te Almanlar onu aramaya gitti. Kemik bulamadılar!"
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence imparatorun kemikleri nerede?"
+   ]
+  }
+ ]
+}

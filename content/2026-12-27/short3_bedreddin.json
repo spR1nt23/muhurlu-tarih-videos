@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "seed": 463,
+ "scenes": [
+  {
+   "motif": "chest",
+   "heading": "GÖMÜLMEYEN ŞEYH",
+   "lines": [
+    {
+     "say": "Bu kemikler İstanbul'da tam otuz yedi yıl gömülmeden bekledi!",
+     "show": "Bu kemikler İstanbul'da tam 37 yıl gömülmeden bekledi!"
+    }
+   ]
+  },
+  {
+   "motif": "parchment",
+   "params": {
+    "plant": false
+   },
+   "lines": [
+    "Şeyh Bedreddin'e aitti. Osmanlı'da kazaskerliğe yükselmiş bir âlimdi."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İPUCU 1",
+   "lines": [
+    "Büyük bir isyanla suçlandı ve Serez'de idam edildi."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "İPUCU 2",
+   "lines": [
+    {
+     "say": "Beş asır sonra, bin dokuz yüz yirmi dört mübadelesinde, kemikleri İstanbul'a getirildi.",
+     "show": "Beş asır sonra, 1924 mübadelesinde, kemikleri İstanbul'a getirildi."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "lines": [
+    "Önce Sultanahmet Camii'nde saklandı. Peki sonra nereye gitti?"
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "CEVAP",
+   "lines": [
+    "Topkapı Sarayı'na! Osmanlı'nın idam ettiği şeyh, padişahların sarayında bir depodaydı."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1961"
+   },
+   "lines": [
+    {
+     "say": "Bin dokuz yüz altmış birde gömüldü. Hem de İkinci Mahmud'un türbesinin bahçesine!",
+     "show": "1961'de gömüldü. Hem de II. Mahmud'un türbesinin bahçesine!"
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence bu, tarihin bir ironisi mi?"
+   ]
+  }
+ ]
+}

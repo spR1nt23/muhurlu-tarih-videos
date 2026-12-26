@@ -30,7 +30,7 @@ bash /home/claude/muhurlu-tarih-videos/tools/setup.sh
 
 ## 3. Spec yaz ve render et
 `content/<TARIH>/` altına JSON spec yaz (örnekler: `content/2026-11-09/`). Biçim `tools/render.py` başında anlatılıyor.
-Motifler: document, forest(carve=), hourglass, map(x=), mountains(tent=), parchment, pillars, question, ruins, sea, seal, stars, year(year=).
+Motifler: chest, crown, document, dome, forest(carve=), hourglass, map(x=), mountains(tent=), parchment, pillars, portal(shadow=), question, river(crown=), ruins, sea, seal, stars, year(year=).
 ```bash
 cd content/<TARIH>
 python3 ../../tools/render.py short1_x.json /home/claude/out/short1_x.mp4

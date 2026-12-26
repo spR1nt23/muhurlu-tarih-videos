@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "seed": 464,
+ "scenes": [
+  {
+   "motif": "dome",
+   "heading": "TİMUR'UN LANETİ",
+   "lines": [
+    "Timur'un mezarını açtılar. Günler sonra, dev bir savaş kapıya dayandı!"
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1941"
+   },
+   "lines": [
+    {
+     "say": "Haziran bin dokuz yüz kırk bir, Semerkant. Sovyet bilim insanları mezara girdi.",
+     "show": "Haziran 1941, Semerkant. Sovyet bilim insanları mezara girdi."
+    }
+   ]
+  },
+  {
+   "motif": "document",
+   "lines": [
+    "İskelet, Timur'un gerçekten topal olduğunu gösterdi."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "params": {
+    "plant": false
+   },
+   "heading": "İPUCU 1",
+   "lines": [
+    "Söylentiye göre yaşlılar uyarmıştı: Bu mezar açılırsa savaş çıkar!"
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "İPUCU 2",
+   "lines": [
+    {
+     "say": "Yirmi iki Haziran'da Almanya, Sovyetler Birliği'ne saldırdı.",
+     "show": "22 Haziran'da Almanya, Sovyetler Birliği'ne saldırdı."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEVAP",
+   "lines": [
+    "Ama mezarda lanet yazısı yoktu. Hitler saldırı planını altı ay önce imzalamıştı!"
+   ]
+  },
+  {
+   "motif": "dome",
+   "lines": [
+    {
+     "say": "Timur, bin dokuz yüz kırk ikide yeniden aynı mezara gömüldü.",
+     "show": "Timur, 1942'de yeniden aynı mezara gömüldü."
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence lanet mi, tesadüf mü?"
+   ]
+  }
+ ]
+}

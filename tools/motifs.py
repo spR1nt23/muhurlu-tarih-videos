@@ -413,6 +413,168 @@ def m_year(w, h, rnd, p):
     return img
 
 
+def m_portal(w, h, rnd, p):
+    """Carved stone portal; p['shadow'] adds a robed human-shaped shadow."""
+    img = base(w, h, (74, 56, 38), (24, 18, 14))
+    d = ImageDraw.Draw(img)
+    s = min(w, h)
+    cx, top, bot = w / 2, h * 0.27, h * 0.86
+    d.rectangle([cx - s * 0.43, top, cx + s * 0.43, bot], fill=(142, 112, 76))
+    for i in range(5):  # nested frames
+        o = s * (0.41 - i * 0.03)
+        d.rectangle([cx - o, top + s * (0.02 + i * 0.03), cx + o, bot], outline=mix((142, 112, 76), GROUND, 0.25 + 0.08 * (i % 2)), width=5)
+    step = s * 0.06  # carved rosettes on the side bands
+    y = top + s * 0.08
+    while y < bot:
+        for sx in (-1, 1):
+            x, r = cx + sx * s * 0.36, step * 0.4
+            for k in range(6):
+                a = k * math.pi / 3
+                ex, ey = x + math.cos(a) * r * 0.6, y + math.sin(a) * r * 0.6
+                d.ellipse([ex - r * 0.4, ey - r * 0.4, ex + r * 0.4, ey + r * 0.4], fill=(184, 150, 104), outline=(96, 74, 50), width=2)
+        y += step
+    def arch(r, col):
+        ay = top + s * 0.48
+        pts = [(cx - r, bot), (cx - r, ay)]
+        pts += [(cx - r + r * t / 12, ay - r * 1.15 * math.sin(math.pi / 2 * t / 12)) for t in range(13)]
+        pts += [(cx + r * t / 12, ay - r * 1.15 * math.cos(math.pi / 2 * t / 12)) for t in range(13)]
+        d.polygon(pts + [(cx + r, bot)], fill=col)
+    for i, r in enumerate((0.29, 0.26, 0.23)):
+        arch(s * r, ((110, 84, 56), (168, 134, 92), (206, 170, 118))[i])
+    if p.get('shadow'):
+        lay = Image.new('L', (w, h), 0)
+        dl = ImageDraw.Draw(lay)
+        hy, hr = top + s * 0.43, s * 0.05
+        dl.ellipse([cx - hr, hy - hr * 1.2, cx + hr, hy + hr * 1.2], fill=225)
+        dl.polygon([(cx - hr * 0.5, hy + hr), (cx + hr * 0.5, hy + hr), (cx + s * 0.12, hy + s * 0.11), (cx + s * 0.13, hy + s * 0.27),
+                    (cx + s * 0.11, bot), (cx - s * 0.11, bot), (cx - s * 0.13, hy + s * 0.27), (cx - s * 0.12, hy + s * 0.11)], fill=225)
+        lay = lay.filter(ImageFilter.GaussianBlur(s // 110))
+        img.paste(Image.new('RGB', (w, h), (30, 20, 14)), (0, 0), lay)
+        d = ImageDraw.Draw(img)  # folded arms
+        d.line([(cx - s * 0.115, hy + s * 0.15), (cx, hy + s * 0.215), (cx + s * 0.115, hy + s * 0.15)], fill=(92, 66, 42), width=7, joint='curve')
+    else:
+        d.rectangle([cx - s * 0.12, top + s * 0.5, cx + s * 0.12, bot], fill=(30, 22, 16))
+    d.rectangle([0, bot, w, h], fill=(30, 23, 18))
+    return img
+
+
+def m_dome(w, h, rnd, p):
+    """Ribbed turquoise dome mausoleum at night."""
+    img = base(w, h, (18, 22, 38), (10, 10, 16))
+    d = ImageDraw.Draw(img)
+    stars(d, w, h, rnd, 420, 0.6)
+    s = min(w, h)
+    cx, gy = w / 2, h * 0.84
+    dy = h * 0.52  # dome base
+    r = s * 0.25
+    def edge(t):  # bulbous profile, t 0 base..1 tip
+        return r * (1 + 0.10 * math.sin(math.pi * min(1, t * 2.2))) * math.sqrt(max(0, 1 - t ** 2.4))
+    H_ = r * 1.45
+    ks = [i / 11 * 2 - 1 for i in range(12)]
+    for a, b in zip(ks, ks[1:]):
+        L = [(cx + math.sin(a * math.pi / 2) * edge(t / 30), dy - H_ * t / 30) for t in range(31)]
+        R = [(cx + math.sin(b * math.pi / 2) * edge(t / 30), dy - H_ * t / 30) for t in range(31)]
+        d.polygon(L + R[::-1], fill=mix((26, 70, 80), (74, 152, 154), 0.5 + 0.5 * math.cos((a + b) / 2 * 2 - 0.5)))
+        d.line(R, fill=(18, 48, 56), width=3)
+    d.line([(cx, dy - H_), (cx, dy - H_ - s * 0.07)], fill=GOLD, width=5)
+    d.rectangle([cx - r * 0.95, dy, cx + r * 0.95, dy + s * 0.14], fill=(124, 98, 66))
+    for i in range(9):
+        x = cx - r * 0.95 + r * 1.9 * (i + 0.5) / 9
+        d.rectangle([x - s * 0.013, dy + s * 0.03, x + s * 0.013, dy + s * 0.11], fill=(40, 92, 100))
+    d.rectangle([cx - s * 0.4, dy + s * 0.14, cx + s * 0.4, gy], fill=(96, 74, 50))
+    d.rectangle([cx - s * 0.14, dy + s * 0.18, cx + s * 0.14, gy], fill=(60, 46, 32))
+    d.pieslice([cx - s * 0.1, dy + s * 0.22, cx + s * 0.1, dy + s * 0.42], 180, 360, fill=(224, 160, 80))
+    d.rectangle([cx - s * 0.1, dy + s * 0.32, cx + s * 0.1, gy], fill=(224, 160, 80))
+    for sx in (-1, 1):
+        x = cx + sx * s * 0.42
+        d.rectangle([x - s * 0.035, h * 0.4, x + s * 0.035, gy], fill=(110, 86, 58))
+        d.rectangle([x - s * 0.05, h * 0.39, x + s * 0.05, h * 0.405], fill=GOLD)
+    d.rectangle([0, gy, w, h], fill=(14, 12, 12))
+    return img
+
+
+def m_river(w, h, rnd, p):
+    """River winding out of a mountain gorge at dusk."""
+    img = base(w, h, (92, 58, 40), (22, 20, 22))
+    d = ImageDraw.Draw(img)
+    s = min(w, h)
+    hy = h * 0.46
+    for i in range(24, 0, -1):
+        r = s * 0.012 * i
+        d.ellipse([w / 2 - r, hy - s * 0.1 - r, w / 2 + r, hy - s * 0.1 + r], fill=mix((92, 58, 40), (236, 176, 96), (24 - i) / 24))
+    d.rectangle([0, hy, w, h], fill=(34, 32, 26))
+    for sx, tint in ((0, (50, 42, 38)), (1, (42, 36, 34))):
+        X = lambda v: v * w if sx == 0 else w - v * w
+        d.polygon([(X(-0.01), h * 0.24), (X(0.14), h * 0.29), (X(0.24), h * 0.36), (X(0.36), h * 0.42), (X(0.47), hy + 4), (X(-0.01), hy + h * 0.1)], fill=tint)
+        d.polygon([(X(-0.01), h * 0.40), (X(0.18), h * 0.45), (X(0.33), h * 0.52), (X(-0.01), h * 0.66)], fill=mix(tint, GROUND, 0.5))
+    L, R = [], []
+    for i in range(61):
+        t = i / 60
+        y = hy + (h - hy) * t
+        c = w / 2 + math.sin(t * 5) * s * 0.13 * t
+        hw = s * (0.015 + 0.36 * t ** 1.2)
+        L.append((c - hw, y)); R.append((c + hw, y))
+    d.polygon(L + R[::-1], fill=(48, 78, 88))
+    for i in range(110):
+        k = rnd.randrange(3, 60)
+        a, b = L[k], R[k]
+        x = a[0] + (b[0] - a[0]) * (0.08 + rnd.random() * 0.7)
+        ln = (b[0] - a[0]) * 0.14
+        d.line([(x, a[1]), (x + ln, a[1])], fill=mix((48, 78, 88), (240, 200, 140), rnd.random() * 0.55), width=2 + k // 20)
+    if p.get('crown'):
+        _crown(d, w / 2, h * 0.6, s * 0.13)
+    return img
+
+
+def _crown(d, cx, cy, r):
+    d.polygon([(cx - r, cy + r * 0.5), (cx - r * 1.1, cy - r * 0.5), (cx - r * 0.5, cy), (cx, cy - r * 0.85), (cx + r * 0.5, cy), (cx + r * 1.1, cy - r * 0.5), (cx + r, cy + r * 0.5)], fill=GOLD)
+    d.rectangle([cx - r, cy + r * 0.5, cx + r, cy + r * 0.72], fill=mix(GOLD, GROUND, 0.25))
+    for x, y in ((-1.1, -0.5), (0, -0.85), (1.1, -0.5)):
+        d.ellipse([cx + x * r - r * 0.1, cy + y * r - r * 0.1, cx + x * r + r * 0.1, cy + y * r + r * 0.1], fill=CREAM)
+    for x in (-0.55, 0, 0.55):
+        d.ellipse([cx + x * r - r * 0.09, cy + r * 0.52, cx + x * r + r * 0.09, cy + r * 0.7], fill=SEAL)
+
+
+def m_crown(w, h, rnd, p):
+    img = base(w, h)
+    d = ImageDraw.Draw(img)
+    dust(d, w, h, rnd, 240)
+    cx, cy, r = w / 2, h * 0.48, min(w, h) * 0.24
+    for i in range(24):
+        a = i * math.pi / 12
+        d.line([(cx + math.cos(a) * r * 1.45, cy + math.sin(a) * r * 1.45), (cx + math.cos(a) * r * 1.75, cy + math.sin(a) * r * 1.75)], fill=mix(GROUND, GOLD, 0.4), width=4)
+    _crown(d, cx, cy, r)
+    return img
+
+
+def m_chest(w, h, rnd, p):
+    """Sealed wooden box in a dark store room."""
+    img = base(w, h, (36, 29, 23), (12, 10, 9))
+    d = ImageDraw.Draw(img)
+    s = min(w, h)
+    cx, fy = w / 2, h * 0.62
+    for i in range(26, 0, -1):  # light pool
+        r = s * 0.022 * i
+        d.ellipse([cx - r, h * 0.5 - r, cx + r, h * 0.5 + r], fill=mix((30, 24, 20), (112, 80, 46), (26 - i) / 30))
+    d.rectangle([0, fy, w, h], fill=(24, 18, 14))
+    for i in range(1, 6):
+        d.line([(0, fy + (h - fy) * (i / 6) ** 1.4), (w, fy + (h - fy) * (i / 6) ** 1.4)], fill=(14, 11, 9), width=4)
+    bw, bh = s * 0.33, s * 0.26
+    y0, y1 = fy - bh * 0.8, fy + bh * 0.35
+    d.polygon([(cx - bw, y0), (cx - bw * 0.82, y0 - bh * 0.45), (cx + bw * 0.82, y0 - bh * 0.45), (cx + bw, y0)], fill=(146, 104, 62))
+    d.rectangle([cx - bw, y0, cx + bw, y1], fill=(104, 72, 42))
+    for i in range(1, 4):
+        y = y0 + (y1 - y0) * i / 4
+        d.line([(cx - bw, y), (cx + bw, y)], fill=(66, 44, 26), width=4)
+    for x in (-0.7, 0.7):
+        d.rectangle([cx + x * bw - s * 0.018, y0, cx + x * bw + s * 0.018, y1], fill=(72, 66, 58))
+    d.rectangle([cx - bw, y0 - 5, cx + bw, y0 + 5], fill=(56, 38, 22))
+    r = s * 0.055
+    d.ellipse([cx - r, y0 + r * 0.5, cx + r, y0 + r * 2.5], fill=SEAL, outline=GOLD, width=4)
+    d.text((cx, y0 + r * 1.5), 'MT', font=font('Cormorant.ttf', int(r * 0.9), 700), fill=GOLD, anchor='mm')
+    return img
+
+
 MOTIFS = {k[2:]: v for k, v in globals().items() if k.startswith('m_')}
 
 

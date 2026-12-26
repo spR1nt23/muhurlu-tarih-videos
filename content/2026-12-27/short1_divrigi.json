@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "seed": 461,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "TAŞTAKİ GÖLGE",
+   "lines": [
+    "Bu caminin kapısında, namaz kılan dev bir insan gölgesi beliriyor!"
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Ama kapıda kimse yok. Peki bu gölge kimin?"
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "lines": [
+    {
+     "say": "Burası Sivas'taki Divriği Ulu Camii. Yaklaşık sekiz yüz yaşında.",
+     "show": "Burası Sivas'taki Divriği Ulu Camii. Yaklaşık 800 yaşında."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "İPUCU 1",
+   "lines": [
+    "Gölge yalnızca mayıstan eylüle kadar, ikindi vaktinde görünüyor."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "İPUCU 2",
+   "lines": [
+    {
+     "say": "Boyu yaklaşık dört metre. Tam batı kapısının üstünde.",
+     "show": "Boyu yaklaşık 4 metre. Tam batı kapısının üstünde."
+    }
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "CEVAP",
+   "lines": [
+    "Onu taş çiziyor! Güneş vurunca, kabartmaların gölgesi insana benziyor."
+   ]
+  },
+  {
+   "motif": "document",
+   "lines": [
+    "Bilerek mi yapıldı? Bunu kanıtlayan bir belge bilinmiyor."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "lines": [
+    "Sence usta bunu hesaplamış mıydı?"
+   ]
+  }
+ ]
+}
