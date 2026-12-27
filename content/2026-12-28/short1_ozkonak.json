@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "seed": 461,
+ "scenes": [
+  {
+   "motif": "portal",
+   "heading": "SU NEREYE GİTTİ?",
+   "lines": [
+    "Bir çiftçinin tarlasına verdiği su sürekli kayboluyordu. Peki nereye gidiyordu?"
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1972"
+   },
+   "lines": [
+    {
+     "say": "Bin dokuz yüz yetmiş iki, Kapadokya. Latif Acar suyun izini sürdü.",
+     "show": "1972, Kapadokya. Latif Acar suyun izini sürdü."
+    },
+    "Toprağın altında kayaya oyulmuş koca bir yeraltı şehri vardı!"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "ÖZKONAK",
+   "lines": [
+    "Burası Özkonak. Derinkuyu kadar ünlü değil, ama içinde şaşırtıcı tuzaklar var."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "TUZAK",
+   "lines": [
+    "Tünelleri dev sürgü taşları kapatıyordu.",
+    "Tavandaki deliklerin, düşmana kızgın yağ dökmek için açıldığı düşünülüyor."
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "GİZLİ HAT",
+   "lines": [
+    "Katlar arasında ise ince uzun delikler var. Kapılar kapanınca içeridekiler bunlarla haberleşiyordu."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "SIR",
+   "lines": [
+    "Şehri ilk kimin kazdığı kesin bilinmiyor. Bugün sadece dört katı gezilebiliyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence kapalı katlarda ne var?"
+   ]
+  }
+ ]
+}

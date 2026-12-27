@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "seed": 463,
+ "scenes": [
+  {
+   "motif": "question",
+   "heading": "KİMİN MEZARI?",
+   "lines": [
+    "Türkiye bu mezarı askerle korudu, iki kez taşıdı. Peki içinde gerçekten kim yatıyor?"
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "RİVAYET",
+   "lines": [
+    "Osmanlı anlatısına göre Ertuğrul Gazi'nin babası Süleyman Şah, Fırat'ı geçerken boğuldu.",
+    "Caber Kalesi'nin önüne gömüldü."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "TÜRK MEZARI",
+   "lines": [
+    {
+     "say": "Bin dokuz yüz yirmi bir Ankara Antlaşması, Suriye'deki bu türbeyi Türkiye'ye bıraktı.",
+     "show": "1921 Ankara Antlaşması, Suriye'deki bu türbeyi Türkiye'ye bıraktı."
+    }
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": 0.75
+   },
+   "heading": "İKİ TAŞINMA",
+   "lines": [
+    {
+     "say": "Baraj suları yüzünden bin dokuz yüz yetmiş üçte, savaş yüzünden iki bin on beşte taşındı.",
+     "show": "Baraj suları yüzünden 1973'te, savaş yüzünden 2015'te taşındı."
+    }
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "ÇELİŞKİ",
+   "lines": [
+    "Ama bir sorun var. Bazı eski kaynaklar, Ertuğrul'un babasına Gündüz Alp diyor!"
+   ]
+  },
+  {
+   "motif": "stars",
+   "lines": [
+    {
+     "say": "Hikâyenin, bin yüz yedide Habur'da boğulan Selçuklu sultanı Kılıçarslan'la karışmış olabileceği düşünülüyor.",
+     "show": "Hikâyenin, 1107'de Habur'da boğulan Selçuklu sultanı Kılıçarslan'la karışmış olabileceği düşünülüyor."
+    }
+   ]
+  },
+  {
+   "motif": "dome",
+   "lines": [
+    "Sence o mezarda kim yatıyor?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "format": "long",
+ "seed": 464,
+ "intro": false,
+ "title_card": "Gedik Ahmed Paşa Neden Öldürüldü?",
+ "scenes": [
+  {
+   "motif": "question",
+   "heading": "SİYAH KAFTAN",
+   "lines": [
+    "Osmanlı'ya İtalya'nın kapısını açtı. İki yıl sonra, bir ziyafetin sonunda öldürüldü.",
+    "Anlatılana göre ölümünü haber veren şey, sırtına konan siyah bir kaftandı.",
+    "Gedik Ahmed Paşa neden öldürüldü? Beş sırrı tek tek açıyoruz. Cevap en sonda."
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "1. SIR: KİMDİ BU PAŞA?",
+   "lines": [
+    "Nereden geldiği bile tartışmalı. Bir araştırmaya göre, Vranje yakınlarında yaşayan soylu bir Sırp ailesindendi.",
+    "Lakabının kaynağı da kesin değil. Bir yoruma göre, kale almaktaki ustalığından geliyordu.",
+    {
+     "say": "Fatih onu bin dört yüz yetmiş dörtte sadrazam yaptı.",
+     "show": "Fatih onu 1474'te sadrazam yaptı."
+    },
+    "Ondan önceki sadrazam Mahmud Paşa, aynı yıl idam edilmişti.",
+    {
+     "say": "Bir yıl sonra donanmayla Kırım'a gitti ve Cenevizlilerin elindeki Kefe'yi aldı.",
+     "show": "Bir yıl sonra donanmayla Kırım'a gitti ve Cenevizlilerin elindeki Kefe'yi aldı."
+    },
+    "Ardından Sudak ve Azak da düştü.",
+    "Orada hapiste tutulan Mengli Giray'ı kurtardı. Kırım Hanlığı, Osmanlı'nın himayesine girdi."
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "2. SIR: FATİH'E HAYIR DEDİ",
+   "lines": [
+    "Ama Paşa, padişaha hayır diyebilen bir adamdı.",
+    "Fatih ondan İşkodra'ya yürümesini istedi. Paşa bu seferden kaçındı.",
+    "Bedeli ağır oldu: Görevinden alındı ve Rumeli Hisarı'na hapsedildi.",
+    "Anlatılana göre Hersekzade Ahmed Paşa onun için araya girdi. Affedildi ve donanmanın başına geçti."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "3. SIR: İTALYA'NIN KAPISI",
+   "lines": [
+    {
+     "say": "Bin dört yüz seksen, Ağustos. Paşa İtalya kıyısına çıktı ve Otranto'yu ele geçirdi.",
+     "show": "Ağustos 1480. Paşa İtalya kıyısına çıktı ve Otranto'yu ele geçirdi."
+    },
+    {
+     "say": "Geleneksel anlatıya göre, din değiştirmeyi reddeden sekiz yüz kadar kişi orada idam edildi.",
+     "show": "Geleneksel anlatıya göre, din değiştirmeyi reddeden 800 kadar kişi orada idam edildi."
+    },
+    "Yeni seferlere hazırlanıyordu ki, bir haber her şeyi değiştirdi: Fatih ölmüştü.",
+    "Yeni padişah İkinci Bayezid onu geri çağırdı.",
+    {
+     "say": "Desteksiz kalan Otranto, bin dört yüz seksen bir Eylül'ünde elden çıktı.",
+     "show": "Desteksiz kalan Otranto, Eylül 1481'de elden çıktı."
+    },
+    "Osmanlı'nın İtalya macerası böylece bitti."
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "4. SIR: KAÇAN ŞEHZADE",
+   "lines": [
+    "O sırada iki kardeş taht için savaşıyordu: Bayezid ve Cem Sultan.",
+    "Paşa, Yenişehir'deki savaşa Bayezid'in yanında katıldı ve zaferde büyük pay sahibi oldu.",
+    "Ardından Cem'i Ereğli'ye kadar kovaladı. Ama yakalayamadı.",
+    "Cem, Memlük topraklarına kaçtı. Söylenti hemen yayıldı: Yoksa Paşa onu bilerek mi bıraktı?",
+    "Bazı yazarlar, Paşa'nın bir zamanlar Cem'in lalası olduğunu da öne sürer."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "5. SIR: AYAKLANAN ASKERLER",
+   "lines": [
+    "Bayezid onu saraya çağırdı ve hapsettirdi.",
+    "Ama Paşa'nın büyük bir gücü vardı: Askerler onu çok seviyordu.",
+    "Hapis haberi duyulunca kapıkulu askerleri ayaklandı.",
+    "Kayınpederi İshak Paşa da onun için araya girdi. Paşa serbest kaldı, vezirliği geri verildi.",
+    "Bu olay onu kurtarmadı. Artık padişah, onun askerler üzerindeki gücünü de biliyordu."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "SON ZİYAFET",
+   "lines": [
+    {
+     "say": "On sekiz Kasım bin dört yüz seksen iki, Edirne. Padişah, vezirlerine bir ziyafet verdi.",
+     "show": "18 Kasım 1482, Edirne. Padişah, vezirlerine bir ziyafet verdi."
+    },
+    "Anlatıya göre gece sonunda herkese kaftan giydirildi. Paşa'nınki siyahtı. Yani ölüm işareti.",
+    "Kimi kaynak boğulduğunu, kimi kaynak hançerlendiğini yazar."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "CEVAP",
+   "lines": [
+    "En güçlü açıklama şu: Bayezid, onun gizlice Cem'i desteklediğinden şüpheleniyordu.",
+    "Bir başka iddiaya göre ise kin, Otlukbeli Savaşı öncesinde ikisi arasında çıkan bir tartışmaya dayanıyordu.",
+    "Yani asıl suçu, belki de hiç kanıtlanmayan bir şüpheydi."
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "MEZARI NEREDE?",
+   "lines": [
+    "Son bir soru: Mezarı nerede? Kaynaklar, Edirne'deki Sarıca Paşa Camii'ni gösterir.",
+    "Bir iddia ise mezarın bugünkü Arnavutluk'ta, Draç'ta olduğunu söyler."
+   ]
+  },
+  {
+   "motif": "stars",
+   "lines": [
+    "Bugün İstanbul'da Gedikpaşa'dan geçen binlerce insan, onun adını anıyor.",
+    "Sence Paşa gerçekten Cem'i bilerek mi bıraktı? Yorumlara yaz."
+   ]
+  }
+ ]
+}

@@ -145,5 +145,9 @@
 | 2026-12-27 | Shorts | Friedrich Barbarossa'nın kayıp kemikleri (10 Haziran 1190 Silifke/Göksu, Tarsus-Antakya-Sur, 1874 Alman seferi) |
 | 2026-12-27 | Shorts | Şeyh Bedreddin'in 37 yıl gömülmeyen kemikleri (Serez idamı, 1924 mübadele, Sultanahmet Camii, 1942 Topkapı deposu, 1961 II. Mahmud türbesi haziresi) |
 | 2026-12-27 | Shorts | Timur'un mezarı ve laneti (Haziran 1941 Gur-i Emir, Gerasimov, 22 Haziran saldırısı, 18 Aralık 1940 direktifi, 1942 yeniden defin) |
+| 2026-12-28 | Shorts | Özkonak yeraltı şehri (1972 Latif Acar, kaybolan sulama suyu, sürgü taşları, kızgın yağ ve haberleşme delikleri, 4 kat açık) |
+| 2026-12-28 | Shorts | I. Murad'ın iki mezarı (1389 Kosova, iç organlar/Meşhed-i Hüdavendigâr, Bursa Çekirge, Miloş anlatısı, Yakub Çelebi) |
+| 2026-12-28 | Uzun | Gedik Ahmed Paşa neden öldürüldü? 5 sır (Kefe 1475, İşkodra/Rumeli Hisarı hapsi, Otranto 1480, Cem Sultan takibi, kapıkulu ayaklanması, 18 Kasım 1482 Edirne, siyah kaftan, Sarıca Paşa Camii/Draç mezar tartışması) |
+| 2026-12-28 | Shorts | Süleyman Şah Türbesi'nde kim yatıyor? (Caber, 1921 Ankara Antlaşması, 1973 ve 2015 taşınmaları, Gündüz Alp, I. Kılıçarslan 1107) |
 
 ## Konu havuzu (fikir)

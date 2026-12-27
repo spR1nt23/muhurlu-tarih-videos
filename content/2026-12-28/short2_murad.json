@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "seed": 462,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "İKİ MEZARLI PADİŞAH",
+   "lines": [
+    "Bu Osmanlı padişahının iki ayrı mezarı var. Biri Kosova'da, biri Bursa'da. Neden?"
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1389"
+   },
+   "lines": [
+    {
+     "say": "Bin üç yüz seksen dokuz, Kosova Savaşı. Birinci Murad savaş meydanında öldürüldü.",
+     "show": "1389, Kosova Savaşı. I. Murad savaş meydanında öldürüldü."
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "SUİKAST",
+   "lines": [
+    "Yaygın anlatıya göre Miloş adlı bir Sırp, Müslüman olacağını söyleyip ona yaklaştı ve hançerini çekti.",
+    "Ama kaynaklar, ölümün nasıl gerçekleştiğini farklı anlatıyor."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "1. MEZAR",
+   "lines": [
+    "Bursa çok uzaktı. Naaş bozulmasın diye iç organları çıkarıldı ve Kosova'ya gömüldü."
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "2. MEZAR",
+   "lines": [
+    "Bedeni ise Bursa'ya, Çekirge'deki türbesine taşındı."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "ÜÇÜNCÜ SIR",
+   "lines": [
+    "Bir ölü daha vardı: Oğlu Yakub. Kardeşi Bayezid'in emriyle boğduruldu."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence padişahın asıl mezarı hangisi?"
+   ]
+  }
+ ]
+}
