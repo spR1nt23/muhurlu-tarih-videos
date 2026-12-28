@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "seed": 466,
+ "scenes": [
+  {
+   "motif": "seal",
+   "heading": "SUÇU NEYDİ?",
+   "lines": [
+    "Kanuni, kız kardeşinin kocasını bir divan günü aniden boğdurdu. Suçu neydi?"
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "KARA AHMED PAŞA",
+   "lines": [
+    "Adı Kara Ahmed Paşa. Fatma Sultan'ın eşi ve Osmanlı'nın sadrazamıydı."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1553"
+   },
+   "lines": [
+    {
+     "say": "Bin beş yüz elli üç. Şehzade Mustafa öldürülünce asker, Rüstem Paşa'yı suçladı. Mühür Ahmed Paşa'ya geçti.",
+     "show": "1553. Şehzade Mustafa öldürülünce asker, Rüstem Paşa'yı suçladı. Mühür Ahmed Paşa'ya geçti."
+    }
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "SON DİVAN",
+   "lines": [
+    "İki yıl sonra divan toplantısına geldi. Onu idam emri bekliyordu."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "SON İSTEK",
+   "lines": [
+    "Aktarılanlara göre cellat istemedi. Kendi seçtiği birinin elinde can verdi."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "KİM KAZANDI?",
+   "lines": [
+    "Peki yerine kim geçti? Yine Rüstem Paşa! Yani Hürrem Sultan'ın damadı."
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "CEVAP",
+   "lines": [
+    "Bu yüzden sık sık saray entrikasından söz edilir. Ama idamın kesin sebebi hâlâ bilinmiyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence paşayı kim harcadı?"
+   ]
+  }
+ ]
+}

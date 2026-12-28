@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "seed": 467,
+ "scenes": [
+  {
+   "motif": "ruins",
+   "heading": "KAYIP BAŞKENT",
+   "lines": [
+    "Hititlerin bir başkenti hâlâ kayıp. Koca bir şehir nasıl bulunamaz?"
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "KRAL GİTTİ",
+   "lines": [
+    "Mısır'la Kadeş'te savaşan Kral Muvatalli, bir gün Hattuşa'yı bıraktı."
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "TARHUNTAŞŞA",
+   "lines": [
+    "Başkenti güneye taşıdı. Yeni şehrin adı Tarhuntaşşa'ydı."
+   ]
+  },
+  {
+   "motif": "stars",
+   "heading": "KEHANET Mİ?",
+   "lines": [
+    "Neden mi? Sonradan yazılan metinler bir kehanetten söz ediyor. Kimi uzmanlar ise savaş diyor."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "UNUTULDU",
+   "lines": [
+    "Oğlu başkenti geri taşıdı. Tarhuntaşşa'nın yeri ise zamanla unutuldu."
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "İPUCU",
+   "lines": [
+    {
+     "say": "Derken iki bin on dokuzda Konya'da, bir sulama kanalında yazılı bir taş incelendi.",
+     "show": "Derken 2019'da Konya'da, bir sulama kanalında yazılı bir taş incelendi."
+    }
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "CEVAP BURADA MI?",
+   "lines": [
+    "Yanındaki dev höyük, bazı uzmanlara göre kayıp başkentin ta kendisi! Diğerleri buna karşı çıkıyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Kesin kanıt henüz yok. Sence Tarhuntaşşa Konya'da mı?"
+   ]
+  }
+ ]
+}

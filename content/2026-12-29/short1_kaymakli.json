@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "seed": 464,
+ "scenes": [
+  {
+   "motif": "portal",
+   "heading": "EVLERİN ALTINDA",
+   "lines": [
+    "Bu kasabanın evlerinin altında gizli bir şehir var. Peki tüneller nereye kadar gidiyor?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "KAYMAKLI",
+   "lines": [
+    "Burası Kapadokya'daki Kaymaklı. Evler, yüze yakın tünelin çevresine kurulmuş."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "KİLER",
+   "lines": [
+    "Köylüler bu tünelleri kiler, depo ve ahır olarak kullandı."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "DEV TAŞLAR",
+   "lines": [
+    "Ama aşağısı bir sığınaktı. Girişler, içeriden itilen dev taşlarla kapanıyordu."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "57 DELİK",
+   "lines": [
+    {
+     "say": "İçeride elli yedi delikli tuhaf bir taş bulundu. Bakır işlemek için kullanıldığı düşünülüyor.",
+     "show": "İçeride 57 delikli tuhaf bir taş bulundu. Bakır işlemek için kullanıldığı düşünülüyor."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "KAPALI KATLAR",
+   "lines": [
+    "Şehrin sekiz katlı olduğu söyleniyor. Sadece dördü ziyarete açık."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "9 KİLOMETRE",
+   "lines": [
+    "Gelelim cevaba. Anlatılana göre bir tünel, dokuz kilometre ötedeki Derinkuyu'ya uzanıyor!"
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Ama o geçit ziyarete kapalı. Sence iki şehir gerçekten bağlı mıydı?"
+   ]
+  }
+ ]
+}

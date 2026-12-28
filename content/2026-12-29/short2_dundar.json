@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "seed": 465,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "AMCA KATİLİ Mİ?",
+   "lines": [
+    "Osmanlı'nın kurucusu Osman Bey, öz amcasını okla mı öldürdü?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "DÜNDAR BEY",
+   "lines": [
+    "Amcanın adı Dündar Bey. Rivayete göre Osman, Bilecik tekfuruna saldırmak istiyordu."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "TEK OK",
+   "lines": [
+    "Dündar ise buna karşı çıktı. Osman öfkelendi, yayını çekti ve amcasını vurdu."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "Peki bunu kim yazdı? Tarihçi Neşrî. Hem de olaydan yaklaşık iki yüz yıl sonra!"
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "Ondan önceki Âşıkpaşazâde'nin tarihinde ise bu cinayet hiç yok."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İKİ MEZAR",
+   "lines": [
+    "Mezarı da tartışmalı. Kimi Köprühisar yakınını, kimi Söğüt'ü gösteriyor."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap mı? Cinayet kanıtlanmış değil. Hatta bazı tarihçiler, Dündar'ın yaşadığından bile emin değil!"
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence Neşrî bu hikâyeyi neden yazdı?"
+   ]
+  }
+ ]
+}

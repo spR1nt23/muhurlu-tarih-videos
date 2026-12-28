@@ -149,5 +149,9 @@
 | 2026-12-28 | Shorts | I. Murad'ın iki mezarı (1389 Kosova, iç organlar/Meşhed-i Hüdavendigâr, Bursa Çekirge, Miloş anlatısı, Yakub Çelebi) |
 | 2026-12-28 | Uzun | Gedik Ahmed Paşa neden öldürüldü? 5 sır (Kefe 1475, İşkodra/Rumeli Hisarı hapsi, Otranto 1480, Cem Sultan takibi, kapıkulu ayaklanması, 18 Kasım 1482 Edirne, siyah kaftan, Sarıca Paşa Camii/Draç mezar tartışması) |
 | 2026-12-28 | Shorts | Süleyman Şah Türbesi'nde kim yatıyor? (Caber, 1921 Ankara Antlaşması, 1973 ve 2015 taşınmaları, Gündüz Alp, I. Kılıçarslan 1107) |
+| 2026-12-29 | Shorts | Kaymaklı yeraltı şehri (evlerin altındaki ~100 tünel, sürgü taşları, 57 delikli bakır taşı, 8 kattan 4'ü açık, Derinkuyu'ya 9 km tünel anlatısı) |
+| 2026-12-29 | Shorts | Osman Bey amcası Dündar'ı öldürdü mü? (Neşrî rivayeti, Âşıkpaşazâde'de yok, Bilecik tekfuru, Köprühisar/Söğüt mezar tartışması) |
+| 2026-12-29 | Shorts | Kara Ahmed Paşa'nın idamı (Fatma Sultan'ın eşi, 1553 sadaret, 29 Eylül 1555 divan günü, seçtiği kişi tarafından boğulma, Rüstem Paşa'nın dönüşü) |
+| 2026-12-29 | Shorts | Hititlerin kayıp başkenti Tarhuntaşşa (II. Muvatalli, kehanet, III. Murşili, 2019 Türkmenkarahöyük yazıtı, Massa/Osborne önerisi ve Hawkins/Weeden itirazı) |
 
 ## Konu havuzu (fikir)
