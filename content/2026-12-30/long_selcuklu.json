@@ -1,0 +1,136 @@
+{
+ "format": "long",
+ "seed": 474,
+ "intro": false,
+ "title_card": "Selçuklular Neden Yıkıldı?",
+ "scenes": [
+  {
+   "motif": "question",
+   "heading": "KAYIP SULTAN",
+   "lines": [
+    "Anadolu'nun en güçlü devleti, tek bir savaşla diz çöktü. Son sultanının mezarı ise hâlâ tartışılıyor.",
+    "Selçuklular neden yıkıldı? Beş sırrı tek tek açıyoruz. Cevap en sonda."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1237"
+   },
+   "heading": "1. SIR: ZEHİRLİ ZİRVE",
+   "lines": [
+    {
+     "say": "Bin iki yüz otuz yedi, Kayseri. Tahtta, devleti zirveye taşıyan Alaeddin Keykubad vardı.",
+     "show": "1237, Kayseri. Tahtta, devleti zirveye taşıyan Alaeddin Keykubad vardı."
+    },
+    "Bir ziyafette yediği yemekten sonra aniden öldü. Zehirlendiği söylendi.",
+    "Veliaht olarak küçük oğlunu seçmişti. Ama tahta büyük oğlu Gıyaseddin Keyhüsrev çıktı.",
+    "Devletin en parlak günleri, işte o gece bitti."
+   ]
+  },
+  {
+   "motif": "map",
+   "heading": "2. SIR: İÇERİDEKİ İSYAN",
+   "lines": [
+    "İlk darbe dışarıdan değil, içeriden geldi.",
+    "Baba İlyas'ın adıyla büyüyen bir ayaklanma, Türkmenler arasında hızla yayıldı.",
+    "Sahada isyanı Baba İshak yönetiyordu. Selçuklu orduları art arda yenildi.",
+    {
+     "say": "Bin iki yüz kırkta, Kırşehir'deki Malya Ovası'nda isyan bastırıldı. Hem de ücretli Frank askerlerinin yardımıyla!",
+     "show": "1240'ta, Kırşehir'deki Malya Ovası'nda isyan bastırıldı. Hem de ücretli Frank askerlerinin yardımıyla!"
+    },
+    "Devlet kazandı, ama gücünü tüketti. Ve doğuda birileri bunu izliyordu: Moğollar."
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "3. SIR: BOŞ ÇADIRLAR",
+   "lines": [
+    {
+     "say": "Yaz, bin iki yüz kırk üç. Sivas yakınlarında, Kösedağ.",
+     "show": "Yaz 1243. Sivas yakınlarında, Kösedağ."
+    },
+    "Selçuklu öncü birliği, Baycu Noyan'ın Moğollarına saldırdı ve dağıldı.",
+    "Asıl şaşırtıcı olan sonrası: Sultan kaçtı, koca ordu çözüldü.",
+    "Moğollar karargâha geldiğinde çadırlar bomboştu. Bunu tuzak sandılar ve günlerce içeri girmediler!",
+    "Ama tuzak yoktu. Selçuklu artık her yıl Moğollara vergi ödeyecekti."
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "4. SIR: ÜÇ SULTAN, TEK TAHT",
+   "lines": [
+    "Sultan ölünce geriye üç oğlu kaldı. Üçü de çocuk yaştaydı.",
+    "Çözüm görülmemişti: Üçü birden sultan ilan edildi!",
+    {
+     "say": "Kardeşlerin en küçüğü Alaeddin, Moğol hanına gitmek için yola çıktı. Bin iki yüz ellili yıllarda, yolda öldü.",
+     "show": "Kardeşlerin en küçüğü Alaeddin, Moğol hanına gitmek için yola çıktı. 1250'lerde, yolda öldü."
+    },
+    "Dönemin yazarları zehirden söz eder. Kimin yaptığı ise kanıtlanamadı.",
+    "İkinci kardeş İzzeddin Bizans'a sığındı, orada hapsedildi. Altın Orda askerleri onu kurtardı ve Kırım'da öldü.",
+    "Üçüncü kardeş Kılıç Arslan ise Aksaray'daki bir ziyafetten sonra öldürüldü."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "5. SIR: GÖLGEDEKİ ADAM",
+   "lines": [
+    "Peki o ziyafetin arkasında kim vardı? Devletin gerçek hâkimi: Pervane Süleyman.",
+    "Kılıç Arslan'ın yerine küçücük oğlunu tahta oturttu. Artık ipler ondaydı.",
+    "Ama tehlikeli bir oyun oynuyordu. Moğollara hizmet ederken, Memlük Sultanı Baybars'la gizlice yazışıyordu.",
+    {
+     "say": "Bin iki yüz yetmiş yedide Baybars Anadolu'ya girdi ve Moğolları Elbistan'da yendi.",
+     "show": "1277'de Baybars Anadolu'ya girdi ve Moğolları Elbistan'da yendi."
+    },
+    "Baybars geri dönünce, Moğol hükümdarı Abaka Pervane'yi suçladı ve idam ettirdi.",
+    "Bir Ermeni kaynağı, etinin yendiğini bile yazar. Ama bu, doğrulanmamış bir rivayet."
+   ]
+  },
+  {
+   "motif": "river",
+   "params": {
+    "crown": true
+   },
+   "heading": "SON SULTAN",
+   "lines": [
+    "Artık sultanları Moğollar seçiyordu. Son sultan kabul edilen İkinci Mesud da böyle tahta çıktı.",
+    {
+     "say": "Bin üç yüz sekizde öldüğü kabul edilir. Ne büyük bir savaş vardı, ne de bir kuşatma.",
+     "show": "1308'de öldüğü kabul edilir. Ne büyük bir savaş vardı, ne de bir kuşatma."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "KAYIP MEZAR",
+   "lines": [
+    "Peki mezarı nerede? Bir görüşe göre Konya'daki Sultanlar Türbesi'nde.",
+    {
+     "say": "İki bin on beşte ise Samsun Vezirköprü'deki harap bir türbe gösterildi. Tartışma hâlâ bitmedi.",
+     "show": "2015'te ise Samsun Vezirköprü'deki harap bir türbe gösterildi. Tartışma hâlâ bitmedi."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEVAP",
+   "lines": [
+    "Öyleyse Selçukluları kim yıktı? Cevap tek bir düşman değil.",
+    "İç isyan orduyu yordu, Kösedağ bağımsızlığı aldı, taht kavgaları da geri kalanını bitirdi.",
+    "Ve o boşlukta, Söğüt'te küçük bir beylik büyümeye başladı: Osmanlı."
+   ]
+  },
+  {
+   "motif": "stars",
+   "lines": [
+    "Sence asıl suçlu kimdi: Moğollar mı, Pervane mi, yoksa kaçan sultan mı? Yorumlara yaz."
+   ]
+  }
+ ]
+}

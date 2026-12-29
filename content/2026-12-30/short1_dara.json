@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "seed": 471,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "EVİN ALTINDA",
+   "lines": [
+    "Bir köy evinin altında dev bir zindan mı vardı?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "DARA, MARDİN",
+   "lines": [
+    "Mardin'in Dara köyündeyiz. Halk bu karanlık yere zindan diyordu."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "İLK İPUCU",
+   "lines": [
+    {
+     "say": "İçerisi, İstanbul'daki Yerebatan Sarnıcı'ndan altı metre daha derin!",
+     "show": "İçerisi, İstanbul'daki Yerebatan Sarnıcı'ndan 6 metre daha derin!"
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "Üstünde ise bir Roma garnizon kenti vardı. Sasanilere karşı kurulmuştu."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "KUŞATMA",
+   "lines": [
+    "Kuşatılan bir kentin en çok neye ihtiyacı olur?"
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "CEVAP",
+   "lines": [
+    "Suya! Burası aslında dev bir su sarnıcıydı.",
+    {
+     "say": "Tam on bin metreküp su alıyordu.",
+     "show": "Tam 10.000 metreküp su alıyordu."
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence halk buraya neden zindan dedi?"
+   ]
+  }
+ ]
+}

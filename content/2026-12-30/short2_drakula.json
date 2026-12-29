@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "seed": 472,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "KESİK BAŞ",
+   "lines": [
+    "Drakula'nın kesik başı neden İstanbul'a getirildi?"
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "KAZIKLI VOYVODA",
+   "lines": [
+    "Romana ilham veren adın sahibi, Eflak voyvodası Vlad'dı. Çocukken Osmanlı'ya rehin verilmişti."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "DÜŞMAN",
+   "lines": [
+    "Sonra Fatih'in en korkulan düşmanlarından biri oldu. Esirleri kazığa oturtuyordu."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "SON SAVAŞ",
+   "lines": [
+    {
+     "say": "Bin dört yüz yetmiş altı kışında öldürüldü ve başı kesildi.",
+     "show": "1476 kışında öldürüldü ve başı kesildi."
+    }
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "CEVAP",
+   "lines": [
+    "Baş, Fatih'e kanıt olarak gönderildi. Anlatılana göre bir kazığın ucunda sergilendi!"
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "BOŞ MEZAR",
+   "lines": [
+    {
+     "say": "Ya bedeni? Bin dokuz yüz otuz üçte Snagov Manastırı'ndaki mezarı açtılar. Orada değildi.",
+     "show": "Ya bedeni? 1933'te Snagov Manastırı'ndaki mezarı açtılar. Orada değildi."
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Başın sonu da bilinmiyor. Sence hâlâ İstanbul'da mı?"
+   ]
+  }
+ ]
+}

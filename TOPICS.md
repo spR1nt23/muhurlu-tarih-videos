@@ -153,5 +153,9 @@
 | 2026-12-29 | Shorts | Osman Bey amcası Dündar'ı öldürdü mü? (Neşrî rivayeti, Âşıkpaşazâde'de yok, Bilecik tekfuru, Köprühisar/Söğüt mezar tartışması) |
 | 2026-12-29 | Shorts | Kara Ahmed Paşa'nın idamı (Fatma Sultan'ın eşi, 1553 sadaret, 29 Eylül 1555 divan günü, seçtiği kişi tarafından boğulma, Rüstem Paşa'nın dönüşü) |
 | 2026-12-29 | Shorts | Hititlerin kayıp başkenti Tarhuntaşşa (II. Muvatalli, kehanet, III. Murşili, 2019 Türkmenkarahöyük yazıtı, Massa/Osborne önerisi ve Hawkins/Weeden itirazı) |
+| 2026-12-30 | Shorts | Dara 'zindan' sarnıcı (Mardin, köy evinin altı, ~10.000 m³, Yerebatan'dan 6 m derin, Roma-Sasani garnizon kenti) |
+| 2026-12-30 | Shorts | Drakula / Vlad Tepeş'in kesik başı İstanbul'da (Osmanlı rehinesi, 1476-77, Bonfini, Snagov 1933 boş mezar) |
+| 2026-12-30 | Uzun | Anadolu Selçukluları neden yıkıldı? 5 sır (1237 Keykubad'ın ölümü, Babailer/Malya 1240, Kösedağ 1243 boş çadırlar, üç kardeş ortak saltanat, IV. Kılıç Arslan, Pervane/Baybars 1277, II. Mesud'un mezarı Konya/Vezirköprü) |
+| 2026-12-30 | Shorts | Sion / Kumluca Hazinesi (1963, kadın çoban, Büyük Asar, Justinianus damgaları, Zacos, Dumbarton Oaks, Antalya Müzesi) |
 
 ## Konu havuzu (fikir)

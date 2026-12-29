@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "seed": 473,
+ "scenes": [
+  {
+   "motif": "chest",
+   "heading": "KAYIP HAZİNE",
+   "lines": [
+    "Bir çobanın Antalya'da bulduğu hazine neden Amerika'da?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "KUMLUCA",
+   "lines": [
+    {
+     "say": "Bin dokuz yüz altmış üç, Kumluca. Anlatılana göre keçi otlatan bir kadının ayağı çukura girdi.",
+     "show": "1963, Kumluca. Anlatılana göre keçi otlatan bir kadının ayağı çukura girdi."
+    }
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "GÜMÜŞLER",
+   "lines": [
+    {
+     "say": "Çukurdan bin dört yüz yıllık kilise gümüşleri çıktı. Elliden fazla parça!",
+     "show": "Çukurdan 1400 yıllık kilise gümüşleri çıktı. 50'den fazla parça!"
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "Üzerlerindeki damgalar, İmparator Justinianus dönemini gösteriyordu."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "KAÇIŞ",
+   "lines": [
+    "Haber kaçakçılara ulaştı. Parçaların bir kısmı gizlice satıldı."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "CEVAP",
+   "lines": [
+    {
+     "say": "O parçalar Vaşington'daki Dambartın Oks Müzesi'ne gitti. Önemli bir bölümü ise Antalya'da.",
+     "show": "O parçalar Washington'daki Dumbarton Oaks Müzesi'ne gitti. Önemli bir bölümü ise Antalya'da."
+    }
+   ]
+  },
+  {
+   "motif": "river",
+   "lines": [
+    "Türkiye hazineyi defalarca geri istedi."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence hazine birleşmeli mi?"
+   ]
+  }
+ ]
+}
