@@ -1,0 +1,91 @@
+{
+ "format": "short",
+ "seed": 473,
+ "scenes": [
+  {
+   "motif": "question",
+   "heading": "YAŞADI MI?",
+   "lines": [
+    "Ertuğrul Gazi gerçekten yaşadı mı? Çağdaşı olan tarihçiler onu hiç anmıyor!"
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "SESSİZLİK",
+   "lines": [
+    {
+     "say": "Bizanslı Pahimeres, Osman'ı yazdı. Ertuğrul'dan söz etmedi.",
+     "show": "Bizanslı Pakhymeres, Osman'ı yazdı. Ertuğrul'dan söz etmedi."
+    }
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": false
+   },
+   "heading": "İBN BATTÛTA",
+   "lines": [
+    {
+     "say": "Gezgin İbni Battuta da öyle.",
+     "show": "Gezgin İbn Battûta da öyle."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "ÇOK GEÇ",
+   "lines": [
+    {
+     "say": "Bildiğimiz hikâyeler, ancak on beşinci yüzyılda kaleme alındı.",
+     "show": "Bildiğimiz hikâyeler, ancak 15. yüzyılda kaleme alındı."
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "EFSANE Mİ?",
+   "lines": [
+    "Yoksa Ertuğrul, sonradan uydurulmuş bir ata mıydı?"
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "İPUCU",
+   "lines": [
+    "İpucu, müzedeki küçücük bir sikkeden çıktı."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1980"
+   },
+   "lines": [
+    {
+     "say": "Bin dokuz yüz seksende yayımlandı. Osman Bey'e aitti.",
+     "show": "1980'de yayımlandı. Osman Bey'e aitti."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEVAP",
+   "lines": [
+    {
+     "say": "Ve üstünde şu yazıyordu. Osman bin Ertuğrul! Yani, Ertuğrul oğlu Osman.",
+     "show": "Ve üstünde şu yazıyordu: “Osman bin Ertuğrul!” Yani Ertuğrul oğlu Osman."
+    }
+   ]
+  },
+  {
+   "motif": "crown",
+   "lines": [
+    "Demek ki Ertuğrul büyük ihtimalle yaşadı. Sence anlatılanların ne kadarı gerçek?"
+   ]
+  }
+ ]
+}

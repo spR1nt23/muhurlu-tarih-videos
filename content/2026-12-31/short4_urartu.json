@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "seed": 474,
+ "scenes": [
+  {
+   "motif": "ruins",
+   "heading": "YOK OLDULAR",
+   "lines": [
+    {
+     "say": "Van'da dev kaleler kuran Urartular tarihten silindi. Onlara ne oldu?",
+     "show": "Van'da dev kaleler kuran Urartular tarihten silindi. Onlara ne oldu?"
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "ASUR'UN RAKİBİ",
+   "lines": [
+    "Asur'a kafa tutan bir krallıktı. Başkenti, bugünkü Van Kalesi'ydi."
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "KIZIL TEPE",
+   "lines": [
+    "İlk ipucu, Erivan yakınındaki yanmış bir kalede."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "MÜHÜRLÜ DEPO",
+   "lines": [
+    "Depolar hâlâ mühürlüydü. Eşyalar olduğu gibi kalmıştı."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "OK UÇLARI",
+   "lines": [
+    {
+     "say": "İkinci ipucu, yüz yirmiden fazla ok ucu. Çoğu İskit tipiydi!",
+     "show": "İkinci ipucu, 120'den fazla ok ucu. Çoğu İskit tipiydi!"
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "heading": "AMA...",
+   "lines": [
+    "Ama bir tuhaflık var. Yanan kentlerde çok sayıda iskelet yok."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "NEREDELER?",
+   "lines": [
+    "O zaman halk neredeydi?"
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap şu olabilir. Göçebe akınları başlayınca kentler terk edildi, sonra yağmalandı."
+   ]
+  },
+  {
+   "motif": "stars",
+   "lines": [
+    "Kesin tarih hâlâ tartışmalı. Sence Urartular nereye gitti?"
+   ]
+  }
+ ]
+}

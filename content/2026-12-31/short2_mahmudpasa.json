@@ -1,0 +1,86 @@
+{
+ "format": "short",
+ "seed": 472,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "NEDEN?",
+   "lines": [
+    {
+     "say": "Fatih, iki kez sadrazam yaptığı adamı idam ettirdi. Halk ise onu evliya saydı! Neden?",
+     "show": "Fatih, 2 kez sadrazam yaptığı adamı idam ettirdi. Halk ise onu evliya saydı! Neden?"
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "MAHMUD PAŞA",
+   "lines": [
+    "Adı Veli Mahmud Paşa."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1474"
+   },
+   "lines": [
+    {
+     "say": "Yıl bin dört yüz yetmiş dört. Paşa Yedikule'ye hapsedildi.",
+     "show": "Yıl 1474. Paşa Yedikule'ye hapsedildi."
+    }
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "ŞEHZADE ÖLDÜ",
+   "lines": [
+    "İlk ipucu, Fatih'in oğlu Şehzade Mustafa. Genç yaşta ölmüştü."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "ZEHİR Mİ?",
+   "lines": [
+    "Paşayla araları bozuktu. Şehzadeyi onun zehirlettiği söylendi."
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "KANIT YOK",
+   "lines": [
+    "Ama kanıt yok. Şehzadenin hastalıktan öldüğü de anlatılıyor."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "İkinci ipucu, dönemin yazarı Muâlî'de. O, siyasi suçlamalar sayıyor."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "RAKİPLER",
+   "lines": [
+    "Rakipleri de padişahı kışkırtmıştı."
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "CEVAP",
+   "lines": [
+    "Yani cevap, büyük ihtimalle şüphe ve saray rekabeti. Halk haksızlığa inandı, ona veli dedi."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence paşa suçlu muydu?"
+   ]
+  }
+ ]
+}

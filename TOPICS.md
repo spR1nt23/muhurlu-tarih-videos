@@ -157,5 +157,9 @@
 | 2026-12-30 | Shorts | Drakula / Vlad Tepeş'in kesik başı İstanbul'da (Osmanlı rehinesi, 1476-77, Bonfini, Snagov 1933 boş mezar) |
 | 2026-12-30 | Uzun | Anadolu Selçukluları neden yıkıldı? 5 sır (1237 Keykubad'ın ölümü, Babailer/Malya 1240, Kösedağ 1243 boş çadırlar, üç kardeş ortak saltanat, IV. Kılıç Arslan, Pervane/Baybars 1277, II. Mesud'un mezarı Konya/Vezirköprü) |
 | 2026-12-30 | Shorts | Sion / Kumluca Hazinesi (1963, kadın çoban, Büyük Asar, Justinianus damgaları, Zacos, Dumbarton Oaks, Antalya Müzesi) |
+| 2026-12-31 | Shorts | Tatlarin yeraltı şehri (1975, çöken giriş, 3 iskelet, tuvaletler, garnizon/manastır tahmini) |
+| 2026-12-31 | Shorts | Veli Mahmud Paşa'nın idamı (1474 Yedikule, Şehzade Mustafa zehir rivayeti, Muâlî'nin siyasi sebepleri, halkın veli sayması) |
+| 2026-12-31 | Shorts | Ertuğrul Gazi yaşadı mı? (Pakhymeres/İbn Battûta sessizliği, 15. yy kronikleri, Artuk 1980 'Osman bin Ertuğrul' sikkesi) |
+| 2026-12-31 | Shorts | Urartular neden yok oldu? (Karmir Blur yangını, mühürlü depolar, 120+ İskit tipi ok ucu, terk ve yağma) |
 
 ## Konu havuzu (fikir)

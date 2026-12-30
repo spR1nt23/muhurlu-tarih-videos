@@ -104,7 +104,7 @@ def caption_png(text, W, H, fmt, path, heading=None):
     band = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     db = ImageDraw.Draw(band)
     bw = max(d.textlength(l, font=f) for l in lines) + size * 1.2
-    db.rounded_rectangle([W / 2 - bw / 2, top - size * 0.45, W / 2 + bw / 2, top + lh * len(lines) + size * 0.2], radius=int(size * 0.4), fill=(8, 6, 5, 150))
+    db.rounded_rectangle([W / 2 - bw / 2, top - size * 0.45, W / 2 + bw / 2, top + lh * len(lines) + size * 0.2], radius=int(size * 0.4), fill=(8, 6, 5, 205))
     img.alpha_composite(band)
     for i, l in enumerate(lines):
         y = top + i * lh

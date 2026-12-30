@@ -1,0 +1,80 @@
+{
+ "format": "short",
+ "seed": 471,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "3 İSKELET",
+   "lines": [
+    {
+     "say": "Bu yeraltı şehrinde üç iskelet bulundu. Peki burada kim saklanıyordu?",
+     "show": "Bu yeraltı şehrinde 3 iskelet bulundu. Peki burada kim saklanıyordu?"
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "TATLARİN",
+   "lines": [
+    "Burası Kapadokya'daki Tatlarin."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "GİRİŞ ÇÖKTÜ",
+   "lines": [
+    {
+     "say": "Asıl girişi çökmüştü. Bin dokuz yüz yetmiş beşe kadar kimse fark etmedi.",
+     "show": "Asıl girişi çökmüştü. 1975'e kadar fark edilmedi."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu kapıda. Dev taş, sadece içeriden açılıyordu."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "TUZAK",
+   "lines": [
+    "İçeri giren düşmanı bir de tuzak bekliyordu."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "İkinci ipucu, dev salonlar ve yere oyulmuş erzak depoları."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "TUVALET",
+   "lines": [
+    "Üçüncüsü daha tuhaf. Yeraltı şehirlerinde çok az görülen tuvaletler!"
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap mı? Uzmanlara göre burası sıradan bir sığınak değil, garnizon ya da manastır olabilir."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    {
+     "say": "Üç iskeletin kimliği ise hâlâ bilinmiyor. Sence garnizon mu, manastır mı?",
+     "show": "3 iskeletin kimliği ise hâlâ bilinmiyor. Sence garnizon mu, manastır mı?"
+    }
+   ]
+  }
+ ]
+}
