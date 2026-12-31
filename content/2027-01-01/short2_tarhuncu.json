@@ -1,0 +1,89 @@
+{
+ "format": "short",
+ "seed": 476,
+ "scenes": [
+  {
+   "motif": "seal",
+   "heading": "NEDEN?",
+   "lines": [
+    "Bu sadrazam devletin parasını kurtarmaya çalıştı. Ödülü idam oldu! Neden?"
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "TARHUNCU",
+   "lines": [
+    "Adı Tarhuncu Ahmed Paşa."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1652"
+   },
+   "lines": [
+    {
+     "say": "Yıl bin altı yüz elli iki. Hazine zordaydı, Girit'te savaş sürüyordu.",
+     "show": "Yıl 1652. Hazine zordaydı, Girit'te savaş sürüyordu."
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "ÇOCUK PADİŞAH",
+   "lines": [
+    {
+     "say": "Tahtta ise on yaşında bir çocuk vardı.",
+     "show": "Tahtta ise 10 yaşında bir çocuk vardı."
+    }
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu, kestiği paralar. Paşa harcamaları kısmaya başladı."
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "BÜTÇE",
+   "lines": [
+    "Üstelik bir ilki denedi. Bütçeyi, yıl başlamadan hazırladı!"
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "DÜŞMANLAR",
+   "lines": [
+    "Saraydaki güçlü kişilerin çıkarı bozulmuştu."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "SÖYLENTİ",
+   "lines": [
+    "Derken bir söylenti yayıldı. Paşa, padişahı tahttan indirecekmiş!"
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "CEVAP",
+   "lines": [
+    {
+     "say": "Cevap işte bu söylentiydi. Yirmi bir Mart bin altı yüz elli üçte idam edildi.",
+     "show": "Cevap işte bu söylentiydi. 21 Mart 1653'te idam edildi."
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Suçu ihanet değil, büyük ihtimalle tasarruftu. Sence paşa haklı mıydı?"
+   ]
+  }
+ ]
+}

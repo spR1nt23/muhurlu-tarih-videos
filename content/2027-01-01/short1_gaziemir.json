@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "seed": 475,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "DEVE KEMİĞİ",
+   "lines": [
+    "Yerin altındaki bu şehirden deve kemikleri çıktı! Develerin orada ne işi vardı?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "GAZİEMİR",
+   "lines": [
+    "Burası Kapadokya'daki Gaziemir."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "2007"
+   },
+   "lines": [
+    {
+     "say": "Ziyarete ancak iki bin yedide açıldı.",
+     "show": "Ziyarete ancak 2007'de açıldı."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu duvarlarda. Kayaya, hayvan bağlamak için delikler oyulmuş."
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "İkinci ipucu, kiliseler ve bir şaraphane."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "ÜÇÜNCÜ İPUCU",
+   "lines": [
+    "Üçüncüsü daha tuhaf. Erzak depoları, fırınlar, hatta bir hamam!"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "SIĞINAK MI?",
+   "lines": [
+    "Sadece saklanmak için hamam yapılır mı?"
+   ]
+  },
+  {
+   "motif": "map",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap, yolculardaydı. Burası sonradan yeraltı kervansarayı olmuş olabilir."
+   ]
+  },
+  {
+   "motif": "stars",
+   "heading": "TEK ÖRNEK Mİ?",
+   "lines": [
+    "Belki de dünyadaki tek örnek!"
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Yani develer saklanmıyor, mola veriyordu. Sen yerin altında bir gece kalır mıydın?"
+   ]
+  }
+ ]
+}

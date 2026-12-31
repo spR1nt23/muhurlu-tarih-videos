@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "seed": 478,
+ "scenes": [
+  {
+   "motif": "ruins",
+   "heading": "KENDİ SARAYI",
+   "lines": [
+    "Osmanlı bu dev sarayı kendi eliyle havaya uçurdu! Peki neden?"
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "EDİRNE SARAYI",
+   "lines": [
+    "Burası Edirne Sarayı. Tunca Nehri'nin kıyısındaydı."
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "FATİH'İN SARAYI",
+   "lines": [
+    "Fatih Sultan Mehmed burada hüküm sürdü. Kanuni de burada kaldı."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1878"
+   },
+   "lines": [
+    {
+     "say": "Yıl bin sekiz yüz yetmiş sekiz. Rus ordusu Edirne'ye yaklaşıyordu.",
+     "show": "Yıl 1878. Rus ordusu Edirne'ye yaklaşıyordu."
+    }
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "İPUCU",
+   "lines": [
+    "İpucu, sarayın içinde saklıydı. Odalar cephaneyle doluydu!"
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "EMİR",
+   "lines": [
+    "Vali Cemil Paşa zor bir emir verdi. Ateşe verin!"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "3 GÜN",
+   "lines": [
+    {
+     "say": "Saray patladı. Yangın tam üç gün sürdü.",
+     "show": "Saray patladı. Yangın tam 3 gün sürdü."
+    }
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap buydu. Cephane düşmanın eline geçmesin diye, saray feda edildi."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "KALANLAR",
+   "lines": [
+    "Geriye birkaç yapı kaldı. Cihannüma Kasrı ise yeniden ayağa kaldırılıyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sen vali olsan, o sarayı yakar mıydın?"
+   ]
+  }
+ ]
+}

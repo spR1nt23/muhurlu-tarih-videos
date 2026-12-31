@@ -161,5 +161,9 @@
 | 2026-12-31 | Shorts | Veli Mahmud Paşa'nın idamı (1474 Yedikule, Şehzade Mustafa zehir rivayeti, Muâlî'nin siyasi sebepleri, halkın veli sayması) |
 | 2026-12-31 | Shorts | Ertuğrul Gazi yaşadı mı? (Pakhymeres/İbn Battûta sessizliği, 15. yy kronikleri, Artuk 1980 'Osman bin Ertuğrul' sikkesi) |
 | 2026-12-31 | Shorts | Urartular neden yok oldu? (Karmir Blur yangını, mühürlü depolar, 120+ İskit tipi ok ucu, terk ve yağma) |
+| 2027-01-01 | Shorts | Gaziemir yeraltı şehri (Aksaray Güzelyurt, deve kemikleri, hayvan bağlama delikleri, hamam, yeraltı kervansarayı, 2007 açılış) |
+| 2027-01-01 | Shorts | Tarhuncu Ahmed Paşa'nın idamı (1652 sadaret, IV. Mehmed, önceden hazırlanan bütçe, tahttan indirme söylentisi, 21 Mart 1653) |
+| 2027-01-01 | Shorts | Savcı Bey ve Andronikos'un ortak isyanı (1373, I. Murad, V. İoannis, kör etme cezası, 1376 tahta çıkış) |
+| 2027-01-01 | Shorts | Edirne Sarayı'nın havaya uçurulması (Ocak 1878, Vali Cemil Paşa, cephane, 3 gün yangın, Cihannüma Kasrı) |
 
 ## Konu havuzu (fikir)

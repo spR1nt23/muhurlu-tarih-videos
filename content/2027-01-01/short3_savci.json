@@ -1,0 +1,99 @@
+{
+ "format": "short",
+ "seed": 477,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "İKİ PRENS",
+   "lines": [
+    "Bir Osmanlı şehzadesi ile bir Bizans prensi, babalarına karşı birleşti! Sonları ne oldu?"
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1373"
+   },
+   "lines": [
+    {
+     "say": "Yıl bin üç yüz yetmiş üç.",
+     "show": "Yıl 1373."
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "SAVCI BEY",
+   "lines": [
+    {
+     "say": "Savcı Bey, Birinci Murad'ın oğluydu.",
+     "show": "Savcı Bey, I. Murad'ın oğluydu."
+    }
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "ANDRONİKOS",
+   "lines": [
+    "Andronikos ise Bizans imparatorunun oğlu."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "KAÇIŞ",
+   "lines": [
+    "İkisi de tahtı istiyordu. Andronikos gizlice İstanbul'dan kaçtı, Savcı'ya katıldı."
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "YENİLGİ",
+   "lines": [
+    "Ama isyan bastırıldı. Prensler yakalandı."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEZA",
+   "lines": [
+    "Murad kendi oğlunun gözlerini kör ettirdi. Savcı sonra öldürüldü."
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "MURAD'IN İSTEĞİ",
+   "lines": [
+    "Sonra imparatordan da aynısını istedi. Sen de oğlunu kör et!"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "CEVAP",
+   "lines": [
+    "İşte sır burada. İmparator oğluna kıyamadı, onu tamamen kör ettirmedi."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "1376",
+   "lines": [
+    {
+     "say": "Üç yıl sonra Andronikos geri döndü ve babasını tahttan indirdi!",
+     "show": "3 yıl sonra Andronikos geri döndü ve babasını tahttan indirdi!"
+    }
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Biri öldü, diğeri imparator oldu. Sence hangi baba haklıydı?"
+   ]
+  }
+ ]
+}
