@@ -56,7 +56,7 @@
    "motif": "pillars",
    "heading": "DÜŞMANLAR",
    "lines": [
-    "Saraydaki güçlü kişilerin çıkarı bozulmuştu."
+    "Bu, saraydaki güçlü kişileri rahatsız etti."
    ]
   },
   {
@@ -66,23 +66,24 @@
    },
    "heading": "SÖYLENTİ",
    "lines": [
-    "Derken bir söylenti yayıldı. Paşa, padişahı tahttan indirecekmiş!"
+    "Rivayete göre bir söylenti yayıldı. Paşa, padişahı tahttan indirecekmiş!"
    ]
   },
   {
    "motif": "parchment",
-   "heading": "CEVAP",
+   "heading": "İDAM",
    "lines": [
     {
-     "say": "Cevap işte bu söylentiydi. Yirmi bir Mart bin altı yüz elli üçte idam edildi.",
-     "show": "Cevap işte bu söylentiydi. 21 Mart 1653'te idam edildi."
+     "say": "Paşa, yirmi bir Mart bin altı yüz elli üçte idam edildi. Kesin sebep tartışmalı.",
+     "show": "Paşa, 21 Mart 1653'te idam edildi. Kesin sebep tartışmalı."
     }
    ]
   },
   {
    "motif": "question",
+   "heading": "CEVAP",
    "lines": [
-    "Suçu ihanet değil, büyük ihtimalle tasarruftu. Sence paşa haklı mıydı?"
+    "Belki de asıl suçu, tasarruf etmekti. Sence paşa haklı mıydı?"
    ]
   }
  ]
