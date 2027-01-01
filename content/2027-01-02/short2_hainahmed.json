@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "seed": 480,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "HAİN PAŞA",
+   "lines": [
+    "Bu paşa, Kanuni'ye karşı kendini sultan ilan etti!"
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "KIRGIN VEZİR",
+   "lines": [
+    "Ahmed Paşa sadrazam olmayı bekliyordu. Ama Kanuni, Pargalı İbrahim'i seçti."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "MISIR",
+   "lines": [
+    "O da Mısır valiliğini istedi ve Kahire'ye gitti."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1524"
+   },
+   "lines": [
+    {
+     "say": "Bin beş yüz yirmi dörtte kaleyi ele geçirdi ve adına para bastırdı!",
+     "show": "1524'te kaleyi ele geçirdi ve adına para bastırdı!"
+    }
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "HAMAM BASKINI",
+   "lines": [
+    "Sonra bir gün hamamda tıraş olurken baskına uğradı."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "YARIM TIRAŞ",
+   "lines": [
+    "Anlatılana göre başının yarısı tıraşlı kaldı. Damdan kaçtı!"
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "İHANET",
+   "lines": [
+    "Bir kabile reisine sığındı. O da paşayı yalnız bıraktı."
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "CEVAP",
+   "lines": [
+    "Yakalandı ve başı kesildi. Bir anlatıma göre başı önce Kahire'de sergilendi, sonra İstanbul'a gitti."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Tarih ona Hain dedi. Sence hain miydi, yoksa hırsının kurbanı mı?"
+   ]
+  }
+ ]
+}

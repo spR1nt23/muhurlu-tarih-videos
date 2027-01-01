@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "seed": 481,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "REDDEDİLEN TAHT",
+   "lines": [
+    "Osman Bey'in oğlu, Osmanlı tahtını neden istemedi?"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "İKİ KARDEŞ",
+   "lines": [
+    "Osman Bey öldü. Geride Orhan ve Alaeddin kaldı."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "MİRAS",
+   "lines": [
+    "Anlatılana göre hazine yoktu. Kalan birkaç at ve koyundu."
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "heading": "TEKLİF",
+   "lines": [
+    "Orhan, kardeşine beyliği teklif etti. Gel, bu ülkenin çobanı sen ol, dedi."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEVAP",
+   "lines": [
+    "Alaeddin reddetti! Babamızın duası seninledir, asker de senin emrindeydi, dedi."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "TEK İSTEĞİ",
+   "lines": [
+    "Sadece bir köy istedi: Bursa yakınındaki Fodra."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "params": {
+    "plant": false
+   },
+   "heading": "AMA DİKKAT",
+   "lines": [
+    "Yalnız bu sahneyi, Âşıkpaşazâde bir asırdan uzun süre sonra yazdı."
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "BÖLÜNMEYEN ÜLKE",
+   "lines": [
+    "Ona göre ülke, bu sayede bölünmedi."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sen olsan tahtı mı seçerdin, köyü mü?"
+   ]
+  }
+ ]
+}

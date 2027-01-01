@@ -165,5 +165,9 @@
 | 2027-01-01 | Shorts | Tarhuncu Ahmed Paşa'nın idamı (1652 sadaret, IV. Mehmed, önceden hazırlanan bütçe, tahttan indirme söylentisi, 21 Mart 1653) |
 | 2027-01-01 | Shorts | Savcı Bey ve Andronikos'un ortak isyanı (1373, I. Murad, V. İoannis, kör etme cezası, 1376 tahta çıkış) |
 | 2027-01-01 | Shorts | Edirne Sarayı'nın havaya uçurulması (Ocak 1878, Vali Cemil Paşa, cephane, 3 gün yangın, Cihannüma Kasrı) |
+| 2027-01-02 | Shorts | Aydıntepe yeraltı şehri (Bayburt, 1988/1998 inşaat kazısı, kayaya oyma galeriler, konik delikler, yaş tartışması) |
+| 2027-01-02 | Shorts | Hain Ahmed Paşa'nın isyanı (1524 Kahire, sultanlık ilanı, hamam baskını, yarım tıraş anlatısı, kesik başın İstanbul'a gönderilmesi) |
+| 2027-01-02 | Uzun | Alemdar Mustafa Paşa nasıl öldü? 5 sır (bayraktar lakabı, III. Selim, Cevri Kalfa'nın külü, Sened-i İttifak, 1808 mahzen patlaması, Yedikule kuyusu, Zeynep Sultan Camii) |
+| 2027-01-02 | Shorts | Alaeddin Bey tahtı neden reddetti? (Orhan'ın teklifi, çoban sözü, Fodra köyü, Âşıkpaşazâde) |
 
 ## Konu havuzu (fikir)

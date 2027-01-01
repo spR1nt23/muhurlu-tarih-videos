@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "seed": 479,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "EVLERİN ALTINDA",
+   "lines": [
+    "Bir inşaat kazısı, evlerin altındaki kayıp şehri ortaya çıkardı!"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "BAYBURT",
+   "lines": [
+    "Burası Kapadokya değil. Bayburt'un Aydıntepe ilçesi."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1988"
+   },
+   "lines": [
+    {
+     "say": "Bin dokuz yüz seksen sekizde, bir temel kazısında tesadüfen bulundu.",
+     "show": "1988'de, bir temel kazısında tesadüfen bulundu."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "Yerin sadece birkaç metre altında odalar, salonlar ve uzun galeriler vardı."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "Tek bir taş bile örülmemişti. Hepsi ana kayaya oyulmuştu!"
+   ]
+  },
+  {
+   "motif": "stars",
+   "heading": "ÜÇÜNCÜ İPUCU",
+   "lines": [
+    "Tavanda ise koni biçimli delikler var. Hava almak için mi, gözetlemek için mi?"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "KAÇ YAŞINDA?",
+   "lines": [
+    {
+     "say": "Üç bin yıllık diyenler var. Bazı kaynaklar ise Bizans dönemini gösteriyor.",
+     "show": "3.000 yıllık diyenler var. Bazı kaynaklar ise Bizans dönemini gösteriyor."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "CEVAP",
+   "lines": [
+    "Peki kim yaptı, neden yaptı? Cevap hâlâ bilinmiyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence sığınak mıydı, yoksa gizli bir şehir mi?"
+   ]
+  }
+ ]
+}

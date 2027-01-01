@@ -1,0 +1,214 @@
+{
+ "format": "long",
+ "seed": 482,
+ "intro": false,
+ "title_card": "Alemdar Mustafa Paşa Nasıl Öldü?",
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "KUYUDAKİ SADRAZAM",
+   "lines": [
+    "Bir sadrazam, konağıyla birlikte havaya uçtu. Cesedi ise kör bir kuyuya atıldı.",
+    "Üstelik bu adam, daha birkaç ay önce bir padişahı tahta çıkarmıştı."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Alemdar Mustafa Paşa nasıl öldü? Beş sırrı tek tek açıyoruz. Mezarın sırrı en sonda."
+   ]
+  },
+  {
+   "motif": "river",
+   "heading": "1. SIR: BAYRAKTAR",
+   "lines": [
+    "İlk sır, adında saklı. Alemdar, bayrak taşıyan demek.",
+    "Genç yaşta Yeniçeri Ocağı'na girdi. Savaşta bayraktarlık yaptı ve lakabı oradan kaldı."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "lines": [
+    "Sonra Tuna kıyısındaki Rusçuk'un en güçlü adamı oldu.",
+    "Şunu unutma: Onu yok edecek olanlar da yeniçerilerdi."
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "2. SIR: GEÇ KALAN ORDU",
+   "lines": [
+    {
+     "say": "Bin sekiz yüz yedide yenilikçi padişah Üçüncü Selim, bir isyanla tahttan indirildi.",
+     "show": "1807'de yenilikçi padişah III. Selim, bir isyanla tahttan indirildi."
+    },
+    {
+     "say": "Yerine Dördüncü Mustafa geçti. Selim ise sarayda kapalı tutuluyordu.",
+     "show": "Yerine IV. Mustafa geçti. Selim ise sarayda kapalı tutuluyordu."
+    }
+   ]
+  },
+  {
+   "motif": "mountains",
+   "params": {
+    "tent": true
+   },
+   "lines": [
+    {
+     "say": "Alemdar onu kurtarmaya karar verdi. Yaklaşık on beş bin askerle İstanbul'a yürüdü.",
+     "show": "Alemdar onu kurtarmaya karar verdi. Yaklaşık 15.000 askerle İstanbul'a yürüdü."
+    },
+    {
+     "say": "Yirmi sekiz Temmuz bin sekiz yüz sekizde, Topkapı Sarayı'nın kapısına dayandı.",
+     "show": "28 Temmuz 1808'de, Topkapı Sarayı'nın kapısına dayandı."
+    }
+   ]
+  },
+  {
+   "motif": "seal",
+   "lines": [
+    "Ama içeride korkunç bir emir verilmişti: Selim de, Şehzade Mahmud da öldürülecekti.",
+    "Kapılar açıldığında Alemdar, Selim'in cansız bedeniyle karşılaştı. Geç kalmıştı."
+   ]
+  },
+  {
+   "motif": "stars",
+   "heading": "3. SIR: BİR AVUÇ KÜL",
+   "lines": [
+    "Peki Şehzade Mahmud nasıl kurtuldu? Cevap, Cevri Kalfa adında bir kadında.",
+    "Anlatılana göre katillerin yüzüne kül savurdu. Şehzade de o sırada dama kaçtı!"
+   ]
+  },
+  {
+   "motif": "river",
+   "params": {
+    "crown": true
+   },
+   "lines": [
+    {
+     "say": "Alemdar onu hemen padişah ilan etti: İkinci Mahmud.",
+     "show": "Alemdar onu hemen padişah ilan etti: II. Mahmud."
+    },
+    "Kendisi de sadrazam oldu. Rusçuk'un bayraktarı, artık imparatorluğun en güçlü veziriydi."
+   ]
+  },
+  {
+   "motif": "parchment",
+   "params": {
+    "plant": false
+   },
+   "heading": "4. SIR: TEHLİKELİ İMZA",
+   "lines": [
+    "Alemdar, taşranın güçlü beylerini İstanbul'a çağırdı.",
+    {
+     "say": "Eylül bin sekiz yüz sekizde Sened-i İttifak imzalandı. Padişah, beyleri bir bakıma ortak kabul ediyordu.",
+     "show": "Eylül 1808'de Sened-i İttifak imzalandı. Padişah, beyleri bir bakıma ortak kabul ediyordu."
+    }
+   ]
+  },
+  {
+   "motif": "pillars",
+   "lines": [
+    "Bir de yeni bir ordu kurdu: Sekban-ı Cedid. Yeniçeriler bunu kendi sonları olarak gördü.",
+    "Tam o günlerde, Rumeli'den gelen birlikleri dağıldı. Alemdar başkentte korumasız kaldı."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "5. SIR: PATLAYAN MAHZEN",
+   "lines": [
+    "Kasım ortası, bir Ramazan gecesi. Yeniçeriler kışlalarından çıktı ve sadrazamın konağını kuşattı.",
+    "Alemdar, adamlarıyla birlikte barut dolu mahzene sığındı."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1808"
+   },
+   "lines": [
+    "Ve İstanbul sarsıldı. Barut fıçıları patladı!",
+    {
+     "say": "Alemdar öldü. Yanında yüzlerce yeniçeri de can verdi. Kaynaklar dört yüz ile altı yüz arası sayılar verir.",
+     "show": "Alemdar öldü. Yanında yüzlerce yeniçeri de can verdi. Kaynaklar 400 ile 600 arası sayılar verir."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "lines": [
+    "Birçok anlatıma göre barutu bizzat kendisi ateşledi. Ama kesin bir kanıt yok.",
+    "Peki padişah neden yardım etmedi? Bir kaynağa göre Mahmud, asker göndermedi."
+   ]
+  },
+  {
+   "motif": "crown",
+   "lines": [
+    "Mahmud aynı günlerde, tahttan indirilen kardeşi Mustafa'yı öldürttü.",
+    "Artık hanedanın hayattaki tek erkeğiydi. Yeniçeriler ona dokunamadı."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "KUYUDAKİ CESET",
+   "lines": [
+    "Alemdar'ın cesedi ise Yedikule dışında, kör bir kuyuya atıldı.",
+    {
+     "say": "Orada yaklaşık on sekiz yıl kaldı. Ta ki bin sekiz yüz yirmi altıya kadar.",
+     "show": "Orada yaklaşık 18 yıl kaldı. Ta ki 1826'ya kadar."
+    }
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1826"
+   },
+   "lines": [
+    {
+     "say": "O yıl İkinci Mahmud, kışlaları topa tutturdu ve Yeniçeri Ocağı'nı kaldırdı.",
+     "show": "O yıl II. Mahmud, kışlaları topa tutturdu ve Yeniçeri Ocağı'nı kaldırdı."
+    },
+    "Alemdar'ın kemikleri de ancak bundan sonra kuyudan çıkarıldı ve surların yanına gömüldü."
+   ]
+  },
+  {
+   "motif": "map",
+   "heading": "MEZARIN SIRRI",
+   "lines": [
+    "Ama yolculuk bitmedi. Mezarının yeri, sonradan demiryoluna denk geldi.",
+    {
+     "say": "Kemikler bin dokuz yüz on bir civarında bir kez daha taşındı.",
+     "show": "Kemikler 1911 civarında bir kez daha taşındı."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "CEVAP",
+   "lines": [
+    "Bugün Gülhane Parkı'nın karşısında, Zeynep Sultan Camii'nin bahçesinde yatıyor."
+   ]
+  },
+  {
+   "motif": "seal",
+   "lines": [
+    "Onu bir patlama öldürdü. Ama asıl sebep, yeniçerilerin korkusu ve dağılan ordusuydu."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence padişah, Alemdar'ı bilerek mi yalnız bıraktı? Yorumlara yaz."
+   ]
+  }
+ ]
+}
