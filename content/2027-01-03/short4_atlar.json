@@ -1,0 +1,99 @@
+{
+ "format": "short",
+ "seed": 486,
+ "scenes": [
+  {
+   "motif": "chest",
+   "heading": "ÇALINAN ATLAR",
+   "lines": [
+    "Venedik'in en ünlü dört atı, aslında İstanbul'dan çalındı!"
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "SAN MARCO",
+   "lines": [
+    {
+     "say": "Bugün San Marko Bazilikası'ndalar. Peki oraya nasıl gittiler?",
+     "show": "Bugün San Marco Bazilikası'ndalar. Peki oraya nasıl gittiler?"
+    }
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu Sultanahmet'te. Atlar muhtemelen Hipodrom'da duruyordu."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1204"
+   },
+   "lines": [
+    {
+     "say": "Yıl bin iki yüz dört. Haçlılar İstanbul'u yağmaladı.",
+     "show": "Yıl 1204. Haçlılar İstanbul'u yağmaladı."
+    }
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "GANİMET",
+   "lines": [
+    "Venedikliler dört atı gemiyle götürdü."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "İkinci ipucu boyunlarında. Dördünde de tasma var!"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "KESİK İZİ",
+   "lines": [
+    "Anlatılana göre başlar taşınırken kesildi. Tasmalar o izi gizliyor."
+   ]
+  },
+  {
+   "motif": "crown",
+   "heading": "NAPOLYON",
+   "lines": [
+    {
+     "say": "Hikâye bitmedi. Bin yedi yüz doksan yedide, atları bu kez Napolyon aldı!",
+     "show": "Hikâye bitmedi. 1797'de, atları bu kez Napolyon aldı!"
+    }
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "PARİS",
+   "lines": [
+    {
+     "say": "Paris'e gittiler. Bin sekiz yüz on beşte geri döndüler. Ama İstanbul'a değil, Venedik'e!",
+     "show": "Paris'e gittiler. 1815'te geri döndüler. Ama İstanbul'a değil, Venedik'e!"
+    }
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "SON SIR",
+   "lines": [
+    "Son sır ise bazilikanın cephesinde. Oradaki atlar kopya! Gerçekleri içeride."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence bu atlar İstanbul'a dönmeli mi?"
+   ]
+  }
+ ]
+}

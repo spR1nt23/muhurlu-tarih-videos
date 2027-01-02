@@ -1,0 +1,96 @@
+{
+ "format": "short",
+ "seed": 485,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "SON PADİŞAH",
+   "lines": [
+    "Son Osmanlı padişahının mezarı Türkiye'de değil. Şam'da! Peki neden?"
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "SÜRGÜN",
+   "lines": [
+    {
+     "say": "Sultan Vahdettin, bin dokuz yüz yirmi ikide İstanbul'dan ayrıldı.",
+     "show": "Sultan Vahdettin, 1922'de İstanbul'dan ayrıldı."
+    }
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "SAN REMO",
+   "lines": [
+    "Son yıllarını İtalya'da, San Remo'da geçirdi."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1926"
+   },
+   "lines": [
+    {
+     "say": "Bin dokuz yüz yirmi altının Mayıs ayında orada öldü.",
+     "show": "1926'nın Mayıs ayında orada öldü."
+    }
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu, borçlar. Anlatılanlara göre alacaklılar eve haciz getirdi."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "TABUT",
+   "lines": [
+    "Tabutun bile haciz altında kaldığı söylenir!"
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "HAFTALARCA",
+   "lines": [
+    "Cenaze haftalarca bekledi. Türkiye de naaşı kabul etmedi."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "İkinci ipucu Suriye'de. Devletin başında tanıdık biri vardı."
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "ESKİ DAMAT",
+   "lines": [
+    {
+     "say": "Ahmed Nami Bey. İkinci Abdülhamid'in eski damadı!",
+     "show": "Ahmed Nami Bey. II. Abdülhamid'in eski damadı!"
+    }
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap buydu. Kapıyı o açtı. Padişah, Kanuni'nin yaptırdığı külliyeye gömüldü."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Mezarı bugün hâlâ Şam'da. Sen bunu biliyor muydun?"
+   ]
+  }
+ ]
+}

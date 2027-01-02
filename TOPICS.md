@@ -169,5 +169,9 @@
 | 2027-01-02 | Shorts | Hain Ahmed Paşa'nın isyanı (1524 Kahire, sultanlık ilanı, hamam baskını, yarım tıraş anlatısı, kesik başın İstanbul'a gönderilmesi) |
 | 2027-01-02 | Uzun | Alemdar Mustafa Paşa nasıl öldü? 5 sır (bayraktar lakabı, III. Selim, Cevri Kalfa'nın külü, Sened-i İttifak, 1808 mahzen patlaması, Yedikule kuyusu, Zeynep Sultan Camii) |
 | 2027-01-02 | Shorts | Alaeddin Bey tahtı neden reddetti? (Orhan'ın teklifi, çoban sözü, Fodra köyü, Âşıkpaşazâde) |
+| 2027-01-03 | Shorts | Mazı yeraltı şehri (Ürgüp, Mataza, ahırların yanından girilen kilise, üzüm bacaları, sürgü taşı, üst katlara çıkan gizli baca) |
+| 2027-01-03 | Shorts | Nasuh Paşa'nın idamı (I. Ahmed'in damadı, 1614 Sinop Kazak baskını, rüşvet/Kırım Hanı iddiaları, 17 Ekim 1614, 1 milyon duka anlatısı) |
+| 2027-01-03 | Shorts | Son padişah Vahdettin neden Şam'a gömüldü? (San Remo 1926, haciz altındaki tabut anlatısı, Damat Ahmed Nami, Süleymaniye Külliyesi) |
+| 2027-01-03 | Shorts | San Marco atları (1204 Haçlı yağması, Hipodrom, tasmalardaki kesik izi, Napolyon 1797, 1815 iade, kopyalar) |
 
 ## Konu havuzu (fikir)

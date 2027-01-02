@@ -1,0 +1,91 @@
+{
+ "format": "short",
+ "seed": 483,
+ "scenes": [
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "NASIL KAÇILIRDI?",
+   "lines": [
+    "Düşman kapıya dayansa, bu yeraltı kilisesinden nasıl kaçılırdı?"
+   ]
+  },
+  {
+   "motif": "mountains",
+   "heading": "MAZI",
+   "lines": [
+    "Burası Kapadokya'daki Mazı yeraltı şehri."
+   ]
+  },
+  {
+   "motif": "map",
+   "params": {
+    "x": true
+   },
+   "heading": "ESKİ ADI: MATAZA",
+   "lines": [
+    {
+     "say": "Bugün dört girişi biliniyor. Kaymaklı'ya sadece on kilometre.",
+     "show": "Bugün 4 girişi biliniyor. Kaymaklı'ya sadece 10 kilometre."
+    }
+   ]
+  },
+  {
+   "motif": "ruins",
+   "heading": "İLK İPUCU",
+   "lines": [
+    "İlk ipucu ana girişte. Geçidin iki yanında ahırlar var."
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "ÜZÜM BACALARI",
+   "lines": [
+    "Arkada ise şırahaneler. Üzümler, tavandaki bacalardan aşağı dökülüyordu!"
+   ]
+  },
+  {
+   "motif": "dome",
+   "heading": "İKİNCİ İPUCU",
+   "lines": [
+    "Ahırların yanındaki kısa koridorlar, bir kiliseye çıkıyor."
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "TAŞ KAPI",
+   "lines": [
+    "Üstelik kilisenin girişi, sürgü taşıyla kapanabiliyordu."
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "TUZAK MI?",
+   "lines": [
+    "Ama kapıyı kapatan, içeride sıkışmaz mıydı?"
+   ]
+  },
+  {
+   "motif": "portal",
+   "heading": "CEVAP",
+   "lines": [
+    "Cevap, kilisenin yanında gizli. Kayanın içinde saklı bir baca var!"
+   ]
+  },
+  {
+   "motif": "stars",
+   "heading": "GİZLİ ÇIKIŞ",
+   "lines": [
+    "Tırmanmak için oyuklar açılmış. Üst katlara geçmek için yapıldığı düşünülüyor."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Yani kilise, belki de kaçış yoluydu. Sen o karanlık bacaya tırmanır mıydın?"
+   ]
+  }
+ ]
+}

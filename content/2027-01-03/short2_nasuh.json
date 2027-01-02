@@ -1,0 +1,99 @@
+{
+ "format": "short",
+ "seed": 484,
+ "scenes": [
+  {
+   "motif": "crown",
+   "heading": "NEDEN?",
+   "lines": [
+    "Padişahın damadıydı, sadrazamdı. Yine de boğduruldu! Neden?"
+   ]
+  },
+  {
+   "motif": "seal",
+   "heading": "NASUH PAŞA",
+   "lines": [
+    "Adı Nasuh Paşa."
+   ]
+  },
+  {
+   "motif": "year",
+   "params": {
+    "year": "1611"
+   },
+   "lines": [
+    {
+     "say": "Bin altı yüz on birde sadrazam oldu. Sonra Birinci Ahmed'in kızıyla evlendi.",
+     "show": "1611'de sadrazam oldu. Sonra I. Ahmed'in kızıyla evlendi."
+    }
+   ]
+  },
+  {
+   "motif": "document",
+   "heading": "BARIŞ",
+   "lines": [
+    "İran'la yapılan barış bile onun adıyla anıldı."
+   ]
+  },
+  {
+   "motif": "sea",
+   "heading": "İLK İPUCU",
+   "lines": [
+    {
+     "say": "İlk ipucu Karadeniz'de. Bin altı yüz on dörtte Kazaklar, Sinop'u bastı!",
+     "show": "İlk ipucu Karadeniz'de. 1614'te Kazaklar, Sinop'u bastı!"
+    }
+   ]
+  },
+  {
+   "motif": "hourglass",
+   "heading": "KÜÇÜK BİR OLAY MI?",
+   "lines": [
+    "Paşa, baskını önemsiz bir olay gibi gösterdi. Padişahın güveni sarsıldı."
+   ]
+  },
+  {
+   "motif": "portal",
+   "params": {
+    "shadow": true
+   },
+   "heading": "SUÇLAMALAR",
+   "lines": [
+    "Sonra suçlamalar geldi. Kimi rüşvet dedi, kimi tahta Kırım Hanı'nı geçirecek dedi."
+   ]
+  },
+  {
+   "motif": "pillars",
+   "heading": "17 EKİM 1614",
+   "lines": [
+    {
+     "say": "On yedi Ekimde, bostancıbaşı onu boğdu.",
+     "show": "17 Ekim'de, bostancıbaşı onu boğdu."
+    }
+   ]
+  },
+  {
+   "motif": "chest",
+   "heading": "HAZİNE",
+   "lines": [
+    {
+     "say": "Anlatılanlara göre, hazinesinden bir milyon altın çıktı!",
+     "show": "Anlatılanlara göre, hazinesinden 1 milyon altın çıktı!"
+    }
+   ]
+  },
+  {
+   "motif": "parchment",
+   "heading": "CEVAP",
+   "lines": [
+    "Kesin sebep hâlâ tartışmalı. Ama sonunu, o küçümsediği baskın başlattı."
+   ]
+  },
+  {
+   "motif": "question",
+   "lines": [
+    "Sence paşa suçlu muydu, yoksa harcandı mı?"
+   ]
+  }
+ ]
+}
